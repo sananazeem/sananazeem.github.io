@@ -1,0 +1,1027 @@
+{
+  "tvc-gimbal": [
+    {
+      "file": "assets/images/tvc-gimbal/assembly.webp",
+      "orig": "Assembly.JPG",
+      "size": 18538
+    },
+    {
+      "file": "assets/images/tvc-gimbal/real-time-data.webp",
+      "orig": "Real Time Data.JPG",
+      "size": 86564
+    },
+    {
+      "file": "assets/images/tvc-gimbal/simulink-analysis.webp",
+      "orig": "Simulink analysis.JPG",
+      "size": 42024
+    },
+    {
+      "file": "assets/images/tvc-gimbal/thruster.webp",
+      "orig": "Thruster.JPG",
+      "size": 26430
+    },
+    {
+      "file": "assets/images/tvc-gimbal/connector-2.webp",
+      "orig": "connector 2.JPG",
+      "size": 24062
+    },
+    {
+      "file": "assets/images/tvc-gimbal/connector-3.webp",
+      "orig": "connector 3.JPG",
+      "size": 15886
+    },
+    {
+      "file": "assets/images/tvc-gimbal/connector.webp",
+      "orig": "connector.JPG",
+      "size": 13394
+    },
+    {
+      "file": "assets/images/tvc-gimbal/servo-angle.webp",
+      "orig": "servo angle.png",
+      "size": 19680
+    },
+    {
+      "file": "assets/images/tvc-gimbal/servo-motor.webp",
+      "orig": "servo motor.JPG",
+      "size": 16954
+    },
+    {
+      "file": "assets/images/tvc-gimbal/tilt-angle.webp",
+      "orig": "tilt angle.png",
+      "size": 21218
+    },
+    {
+      "file": "assets/images/tvc-gimbal/tvc-rig-front-prototype.webp",
+      "orig": "WhatsApp Image 2026-12-18 at 12.52.21 PM.jpeg",
+      "size": 85168
+    },
+    {
+      "file": "assets/images/tvc-gimbal/tvc-rig-tilted-prototype.webp",
+      "orig": "WhatsApp Image 2026-12-18 at 12.52.21 PM (1).jpeg",
+      "size": 130358
+    }
+  ],
+  "aeroquest-dart": [
+    {
+      "file": "assets/images/aeroquest-dart/aeroquest-dart.webp",
+      "orig": "AeroQuest Dart.JPG",
+      "size": 24504
+    },
+    {
+      "file": "assets/images/aeroquest-dart/cdvscl.png",
+      "orig": "CdvsCl.png",
+      "size": 31767
+    },
+    {
+      "file": "assets/images/aeroquest-dart/clvsaoa.png",
+      "orig": "Clvsaoa.png",
+      "size": 37263
+    },
+    {
+      "file": "assets/images/aeroquest-dart/fea-mesh.webp",
+      "orig": "FEA mesh.PNG",
+      "size": 47182
+    },
+    {
+      "file": "assets/images/aeroquest-dart/vonmisses.webp",
+      "orig": "Vonmisses.PNG",
+      "size": 57194
+    },
+    {
+      "file": "assets/images/aeroquest-dart/whatsapp-image-2026-10-05-at-1-01-37-am.webp",
+      "orig": "WhatsApp Image 2026-10-05 at 1.01.37 AM.jpeg",
+      "size": 138654
+    },
+    {
+      "file": "assets/images/aeroquest-dart/whatsapp-image-2026-10-05-at-1-01-38-am.webp",
+      "orig": "WhatsApp Image 2026-10-05 at 1.01.38 AM.jpeg",
+      "size": 168964
+    },
+    {
+      "file": "assets/images/aeroquest-dart/whatsapp-image-2026-10-05-at-1-01-39-am.jpg",
+      "orig": "WhatsApp Image 2026-10-05 at 1.01.39 AM.jpeg",
+      "size": 194224
+    },
+    {
+      "file": "assets/images/aeroquest-dart/block.webp",
+      "orig": "block.png",
+      "size": 32308
+    },
+    {
+      "file": "assets/images/aeroquest-dart/cfdmesh.webp",
+      "orig": "cfdmesh.PNG",
+      "size": 70446
+    },
+    {
+      "file": "assets/images/aeroquest-dart/displacement.webp",
+      "orig": "displacement.PNG",
+      "size": 56066
+    },
+    {
+      "file": "assets/images/aeroquest-dart/drawing-img.webp",
+      "orig": "drawing img.PNG",
+      "size": 30134
+    },
+    {
+      "file": "assets/images/aeroquest-dart/graph1.png",
+      "orig": "graph1.png",
+      "size": 46132
+    },
+    {
+      "file": "assets/images/aeroquest-dart/image-png-2k-20261003163222.webp",
+      "orig": "image.png_2K_20261003163222.jpg",
+      "size": 13878
+    },
+    {
+      "file": "assets/images/aeroquest-dart/imp-graph.png",
+      "orig": "imp graph.png",
+      "size": 66355
+    },
+    {
+      "file": "assets/images/aeroquest-dart/meshcfdconvergence1.webp",
+      "orig": "meshcfdconvergence1.PNG",
+      "size": 33902
+    },
+    {
+      "file": "assets/images/aeroquest-dart/meshcfdconvergence2.webp",
+      "orig": "meshcfdconvergence2.PNG",
+      "size": 38934
+    },
+    {
+      "file": "assets/images/aeroquest-dart/meshlogfea.png",
+      "orig": "meshlogfea.PNG",
+      "size": 18428
+    },
+    {
+      "file": "assets/images/aeroquest-dart/meshqualitycfd.png",
+      "orig": "meshqualitycfd.PNG",
+      "size": 5256
+    },
+    {
+      "file": "assets/images/aeroquest-dart/meshqualitycfd2.webp",
+      "orig": "meshqualitycfd2.PNG",
+      "size": 52944
+    },
+    {
+      "file": "assets/images/aeroquest-dart/payload-dropping-mechanism.webp",
+      "orig": "payload dropping mechanism.PNG",
+      "size": 34662
+    },
+    {
+      "file": "assets/images/aeroquest-dart/perfomance-3.webp",
+      "orig": "perfomance 3.PNG",
+      "size": 13798
+    },
+    {
+      "file": "assets/images/aeroquest-dart/performance-log.webp",
+      "orig": "performance log.PNG",
+      "size": 16362
+    },
+    {
+      "file": "assets/images/aeroquest-dart/performance1.webp",
+      "orig": "performance1.PNG",
+      "size": 44950
+    },
+    {
+      "file": "assets/images/aeroquest-dart/plane-cad.webp",
+      "orig": "plane cad.PNG",
+      "size": 15874
+    },
+    {
+      "file": "assets/images/aeroquest-dart/plane-performance.webp",
+      "orig": "plane performance.PNG",
+      "size": 51666
+    },
+    {
+      "file": "assets/images/aeroquest-dart/pressure-on-plane.webp",
+      "orig": "pressure on plane.PNG",
+      "size": 62046
+    },
+    {
+      "file": "assets/images/aeroquest-dart/pressurefield.webp",
+      "orig": "pressurefield.PNG",
+      "size": 49276
+    },
+    {
+      "file": "assets/images/aeroquest-dart/stability-analysis.webp",
+      "orig": "stability analysis.PNG",
+      "size": 44036
+    },
+    {
+      "file": "assets/images/aeroquest-dart/strain.webp",
+      "orig": "strain.PNG",
+      "size": 51384
+    },
+    {
+      "file": "assets/images/aeroquest-dart/turbulence-kinetic-energy-plane.webp",
+      "orig": "turbulence kinetic energy plane.PNG",
+      "size": 65666
+    },
+    {
+      "file": "assets/images/aeroquest-dart/turbulence-kinetic-energy.webp",
+      "orig": "turbulence kinetic energy.PNG",
+      "size": 51448
+    },
+    {
+      "file": "assets/images/aeroquest-dart/velocity-field.webp",
+      "orig": "velocity field.PNG",
+      "size": 50672
+    }
+  ],
+  "d2c-l2a-rig": [
+    {
+      "file": "assets/images/d2c-l2a-rig/dtc-rig-assembly.webp",
+      "orig": "DTC Rig Assembly.jpeg",
+      "size": 97650
+    },
+    {
+      "file": "assets/images/d2c-l2a-rig/d2c-l2a-pid-schematic.webp",
+      "orig": "d2c_l2a_pid_schematic.png",
+      "size": 85578
+    }
+  ],
+  "fluid-mech-rainwater": [
+    {
+      "file": "assets/images/fluid-mech-rainwater/capture.webp",
+      "orig": "Capture.PNG",
+      "size": 18634
+    },
+    {
+      "file": "assets/images/fluid-mech-rainwater/heads.webp",
+      "orig": "Heads.jpg",
+      "size": 25552
+    },
+    {
+      "file": "assets/images/fluid-mech-rainwater/hydrostatic-force-on-flood-gate-vs-basin-water-level-1.webp",
+      "orig": "Hydrostatic Force on Flood Gate vs Basin Water Level (1).png",
+      "size": 17002
+    },
+    {
+      "file": "assets/images/fluid-mech-rainwater/hydrostatic-force-on-flood-gate-vs-basin-water-level.webp",
+      "orig": "Hydrostatic Force on flood gate vs basin water level.png",
+      "size": 17102
+    },
+    {
+      "file": "assets/images/fluid-mech-rainwater/landing-height-at-x-4-3-vs-orfice-dia.webp",
+      "orig": "Landing height at x=4.3 vs orfice dia.png",
+      "size": 24108
+    },
+    {
+      "file": "assets/images/fluid-mech-rainwater/modular-design.webp",
+      "orig": "Modular Design.PNG",
+      "size": 19420
+    },
+    {
+      "file": "assets/images/fluid-mech-rainwater/table.png",
+      "orig": "Table.PNG",
+      "size": 70667
+    },
+    {
+      "file": "assets/images/fluid-mech-rainwater/theoretical-horizontal-range-to-ground-vs-orfice-dia.webp",
+      "orig": "Theoretical horizontal range to ground vs orfice dia.png",
+      "size": 23574
+    },
+    {
+      "file": "assets/images/fluid-mech-rainwater/vertical-position-vs-horizontal-distance.webp",
+      "orig": "Vertical Position vs Horizontal distance.png",
+      "size": 22982
+    },
+    {
+      "file": "assets/images/fluid-mech-rainwater/p1.png",
+      "orig": "p1.PNG",
+      "size": 3603
+    }
+  ],
+  "md-project": [
+    {
+      "file": "assets/images/md-project/config-a-socket-joint-in-out-fillets.webp",
+      "orig": "Config A Socket Joint (In+Out Fillets).png",
+      "size": 19358
+    },
+    {
+      "file": "assets/images/md-project/config-a.webp",
+      "orig": "Config A.png",
+      "size": 17744
+    },
+    {
+      "file": "assets/images/md-project/config-b-full-pen-groove-backing-ring.webp",
+      "orig": "Config B Full Pen Groove Backing Ring.png",
+      "size": 19294
+    },
+    {
+      "file": "assets/images/md-project/config-b.webp",
+      "orig": "Config B.png",
+      "size": 17534
+    },
+    {
+      "file": "assets/images/md-project/config-c-gusset-tip-sensitivity.webp",
+      "orig": "Config C Gusset Tip Sensitivity.png",
+      "size": 26450
+    },
+    {
+      "file": "assets/images/md-project/config-c-slip-resistance-preload-scatter-sensitivity.webp",
+      "orig": "Config C Slip Resistance & preload-Scatter sensitivity.png",
+      "size": 52578
+    },
+    {
+      "file": "assets/images/md-project/config-c-socket-and-4-triangular-gussets.webp",
+      "orig": "Config C Socket  and 4 Triangular Gussets.png",
+      "size": 22672
+    },
+    {
+      "file": "assets/images/md-project/config-c.webp",
+      "orig": "Config C.png",
+      "size": 22976
+    },
+    {
+      "file": "assets/images/md-project/decision-matrix-cost-weight-sensitivity.webp",
+      "orig": "Decision Matrix Cost Weight Sensitivity.png",
+      "size": 33460
+    },
+    {
+      "file": "assets/images/md-project/decision-matrix-weight-sensitivity.webp",
+      "orig": "Decision Matrix Weight Sensitivity.png",
+      "size": 39102
+    },
+    {
+      "file": "assets/images/md-project/decision-matrix.webp",
+      "orig": "Decision Matrix.png",
+      "size": 29056
+    },
+    {
+      "file": "assets/images/md-project/infinte-life-fatigue-safety-factors.webp",
+      "orig": "Infinte Life Fatigue Safety Factors.png",
+      "size": 26658
+    },
+    {
+      "file": "assets/images/md-project/local-peak-alternating-stress.webp",
+      "orig": "Local Peak alternating stress.png",
+      "size": 28774
+    },
+    {
+      "file": "assets/images/md-project/repeated-pulstaing-load-history.webp",
+      "orig": "Repeated Pulstaing Load History.png",
+      "size": 42588
+    },
+    {
+      "file": "assets/images/md-project/sfcomparison.webp",
+      "orig": "SFComparison.png",
+      "size": 27566
+    },
+    {
+      "file": "assets/images/md-project/selected-model-cad.webp",
+      "orig": "Selected Model CAD.JPG",
+      "size": 20890
+    },
+    {
+      "file": "assets/images/md-project/selected-p3.webp",
+      "orig": "Selected P3.JPG",
+      "size": 54774
+    },
+    {
+      "file": "assets/images/md-project/servicestresscomparison.webp",
+      "orig": "ServiceStressComparison.png",
+      "size": 29508
+    },
+    {
+      "file": "assets/images/md-project/weighted-decision-matrix-p3.webp",
+      "orig": "Weighted Decision Matrix p3.png",
+      "size": 29052
+    },
+    {
+      "file": "assets/images/md-project/fluctuating-wind-bending-history.webp",
+      "orig": "fluctuating wind bending history.png",
+      "size": 51018
+    },
+    {
+      "file": "assets/images/md-project/internet1.webp",
+      "orig": "internet1.JPG",
+      "size": 81414
+    }
+  ],
+  "cd-nozzle-matlab": [
+    {
+      "file": "assets/images/cd-nozzle-matlab/3d-mach-number-spatiotemporal-map.webp",
+      "orig": "3D Mach Number Spatiotemporal Map.png",
+      "size": 46316
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/axial-mach-evolution-pm.webp",
+      "orig": "Axial Mach Evolution PM.png",
+      "size": 16840
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/axial-mach-velocity-distribution.webp",
+      "orig": "Axial Mach Velocity Distribution.png",
+      "size": 31698
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/error-in-pm.png",
+      "orig": "Error in PM.png",
+      "size": 63995
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/final-flow-characterstics.png",
+      "orig": "Final Flow characterstics.PNG",
+      "size": 7841
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/geometry-mach-distribution.webp",
+      "orig": "Geometry & Mach Distribution.png",
+      "size": 31216
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/isentropic-calc-1.png",
+      "orig": "Isentropic Calc 1.PNG",
+      "size": 6289
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/isentropic-preussre-evolution-oblique.webp",
+      "orig": "Isentropic Preussre Evolution Oblique.png",
+      "size": 28988
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/isentropic-thermodynamic-ratios.webp",
+      "orig": "Isentropic Thermodynamic Ratios.png",
+      "size": 30330
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/mach-field-2d-normal-shock.webp",
+      "orig": "Mach Field 2D Normal Shock.png",
+      "size": 33196
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/mach-no-to-axial-v-in-pm.webp",
+      "orig": "Mach No to Axial V in PM.png",
+      "size": 17744
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/mach-number-field-2d-view.webp",
+      "orig": "Mach Number Field 2D View.png",
+      "size": 26110
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/mach-pressure-distribution-shock.webp",
+      "orig": "Mach Pressure Distribution Shock.png",
+      "size": 20084
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/mach-spatio-temporal-shock.webp",
+      "orig": "Mach Spatio-Temporal Shock.png",
+      "size": 53186
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/mach-velocity-profile-shock.webp",
+      "orig": "Mach Velocity Profile Shock.png",
+      "size": 20858
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/newton-raphson-error-oblique.webp",
+      "orig": "Newton Raphson error oblique.png",
+      "size": 80208
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/newton-raphson-convergence-residuals.png",
+      "orig": "Newton-Raphson Convergence (Residuals).png",
+      "size": 73537
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/oblique-shock-wave.webp",
+      "orig": "Oblique Shock wave.png",
+      "size": 34488
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/oblique-data.png",
+      "orig": "Oblique data.PNG",
+      "size": 7783
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/pm-calc.png",
+      "orig": "PM calc.PNG",
+      "size": 11049
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/prandtl-meyer-expansion-structure.webp",
+      "orig": "Prandtl Meyer Expansion Structure.png",
+      "size": 31036
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/pressure-distribution-in-pm.webp",
+      "orig": "Pressure Distribution in PM.png",
+      "size": 12714
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/shock-wave-interaction.png",
+      "orig": "Shock Wave Interaction.PNG",
+      "size": 8521
+    },
+    {
+      "file": "assets/images/cd-nozzle-matlab/area-mach-relation-oblique.webp",
+      "orig": "area Mach Relation oblique.png",
+      "size": 11604
+    }
+  ],
+  "mom-storm-surge": [
+    {
+      "file": "assets/images/mom-storm-surge/drawing-with-pratt-sheet.webp",
+      "orig": "Drawing WIth pratt.JPG",
+      "size": 42862
+    },
+    {
+      "file": "assets/images/mom-storm-surge/drawing-with-pratt.png",
+      "orig": "Drawing WIth pratt.PNG",
+      "size": 16857
+    },
+    {
+      "file": "assets/images/mom-storm-surge/final-design.webp",
+      "orig": "Final Design.JPG",
+      "size": 46700
+    },
+    {
+      "file": "assets/images/mom-storm-surge/final-frame.webp",
+      "orig": "Final Frame.JPG",
+      "size": 43038
+    },
+    {
+      "file": "assets/images/mom-storm-surge/front-view.webp",
+      "orig": "Front View.PNG",
+      "size": 27958
+    },
+    {
+      "file": "assets/images/mom-storm-surge/isometric-view.webp",
+      "orig": "Isometric View.PNG",
+      "size": 39960
+    },
+    {
+      "file": "assets/images/mom-storm-surge/side-view.webp",
+      "orig": "Side View.PNG",
+      "size": 18638
+    },
+    {
+      "file": "assets/images/mom-storm-surge/top-view.webp",
+      "orig": "Top View.PNG",
+      "size": 23600
+    },
+    {
+      "file": "assets/images/mom-storm-surge/drawing-with-warren.webp",
+      "orig": "drawing with warren].JPG",
+      "size": 38086
+    }
+  ],
+  "team-salam-auv": [
+    {
+      "file": "assets/images/team-salam-auv/schedule.webp",
+      "orig": "Schedule.png",
+      "size": 17800
+    },
+    {
+      "file": "assets/images/team-salam-auv/capture.webp",
+      "orig": "CAD Modelling\\Capture.PNG",
+      "size": 7866
+    },
+    {
+      "file": "assets/images/team-salam-auv/capture2.webp",
+      "orig": "CAD Modelling\\Capture2.PNG",
+      "size": 5978
+    },
+    {
+      "file": "assets/images/team-salam-auv/matlab-controls-layout.webp",
+      "orig": "CAD Modelling\\Matlab Controls layout.PNG",
+      "size": 54302
+    },
+    {
+      "file": "assets/images/team-salam-auv/screenshot-2041.webp",
+      "orig": "CAD Modelling\\Screenshot (2041).png",
+      "size": 44628
+    },
+    {
+      "file": "assets/images/team-salam-auv/screenshot-2042.webp",
+      "orig": "CAD Modelling\\Screenshot (2042).png",
+      "size": 63988
+    },
+    {
+      "file": "assets/images/team-salam-auv/screenshot-2043.webp",
+      "orig": "CAD Modelling\\Screenshot (2043).png",
+      "size": 40206
+    },
+    {
+      "file": "assets/images/team-salam-auv/whatsapp-image-2026-08-08-at-11-10-41-pm.webp",
+      "orig": "CAD Modelling\\WhatsApp Image 2026-08-08 at 11.10.41 PM.jpeg",
+      "size": 5008
+    },
+    {
+      "file": "assets/images/team-salam-auv/whatsapp-image-2026-08-08-at-11-10-42-pm-1.webp",
+      "orig": "CAD Modelling\\WhatsApp Image 2026-08-08 at 11.10.42 PM (1).jpeg",
+      "size": 30044
+    },
+    {
+      "file": "assets/images/team-salam-auv/whatsapp-image-2026-08-08-at-11-10-42-pm-2.webp",
+      "orig": "CAD Modelling\\WhatsApp Image 2026-08-08 at 11.10.42 PM (2).jpeg",
+      "size": 26492
+    },
+    {
+      "file": "assets/images/team-salam-auv/whatsapp-image-2026-08-08-at-11-10-42-pm-3.webp",
+      "orig": "CAD Modelling\\WhatsApp Image 2026-08-08 at 11.10.42 PM (3).jpeg",
+      "size": 21824
+    },
+    {
+      "file": "assets/images/team-salam-auv/whatsapp-image-2026-08-08-at-11-10-42-pm-4.webp",
+      "orig": "CAD Modelling\\WhatsApp Image 2026-08-08 at 11.10.42 PM (4).jpeg",
+      "size": 36034
+    },
+    {
+      "file": "assets/images/team-salam-auv/whatsapp-image-2026-08-08-at-11-10-42-pm.webp",
+      "orig": "CAD Modelling\\WhatsApp Image 2026-08-08 at 11.10.42 PM.jpeg",
+      "size": 88102
+    },
+    {
+      "file": "assets/images/team-salam-auv/whatsapp-image-2026-08-08-at-11-24-32-am.webp",
+      "orig": "CAD Modelling\\WhatsApp Image 2026-08-08 at 11.24.32 AM.jpeg",
+      "size": 17536
+    },
+    {
+      "file": "assets/images/team-salam-auv/whatsapp-image-2026-08-08-at-11-25-23-am.webp",
+      "orig": "CAD Modelling\\WhatsApp Image 2026-08-08 at 11.25.23 AM.jpeg",
+      "size": 17148
+    },
+    {
+      "file": "assets/images/team-salam-auv/whatsapp-image-2026-08-08-at-11-29-18-am.webp",
+      "orig": "CAD Modelling\\WhatsApp Image 2026-08-08 at 11.29.18 AM.jpeg",
+      "size": 15246
+    },
+    {
+      "file": "assets/images/team-salam-auv/whatsapp-image-2026-08-08-at-6-57-25-pm.webp",
+      "orig": "CAD Modelling\\WhatsApp Image 2026-08-08 at 6.57.25 PM.jpeg",
+      "size": 24586
+    },
+    {
+      "file": "assets/images/team-salam-auv/whatsapp-image-2026-08-08-at-6-57-25-pm2.webp",
+      "orig": "CAD Modelling\\WhatsApp Image 2026-08-08 at 6.57.25 PM2.jpeg",
+      "size": 44142
+    },
+    {
+      "file": "assets/images/team-salam-auv/whatsapp-image-2026-08-08-at-6-57-25-pm3.webp",
+      "orig": "CAD Modelling\\WhatsApp Image 2026-08-08 at 6.57.25 PM3.jpeg",
+      "size": 29436
+    },
+    {
+      "file": "assets/images/team-salam-auv/actual-model.webp",
+      "orig": "CAD Modelling\\actual model.PNG",
+      "size": 74354
+    },
+    {
+      "file": "assets/images/team-salam-auv/sim.webp",
+      "orig": "CAD Modelling\\sim.PNG",
+      "size": 77926
+    }
+  ],
+  "brayton-cycle": [
+    {
+      "file": "assets/images/brayton-cycle/capture.webp",
+      "orig": "Capture.PNG",
+      "size": 38418
+    },
+    {
+      "file": "assets/images/brayton-cycle/capture1.webp",
+      "orig": "Capture1.PNG",
+      "size": 3696
+    },
+    {
+      "file": "assets/images/brayton-cycle/core-appliance-parameters.webp",
+      "orig": "Core Appliance Parameters.PNG",
+      "size": 24676
+    },
+    {
+      "file": "assets/images/brayton-cycle/detailed-daily-energy-consumption-2.webp",
+      "orig": "Detailed Daily Energy Consumption 2.PNG",
+      "size": 13974
+    },
+    {
+      "file": "assets/images/brayton-cycle/detailed-daily-energy-consumption.webp",
+      "orig": "Detailed Daily Energy Consumption.PNG",
+      "size": 41294
+    },
+    {
+      "file": "assets/images/brayton-cycle/gemini-generated-image-rn18tnrn18tnrn18.webp",
+      "orig": "Gemini_Generated_Image_rn18tnrn18tnrn18.png",
+      "size": 40346
+    },
+    {
+      "file": "assets/images/brayton-cycle/gemini-generated-image-yt30d1yt30d1yt30.webp",
+      "orig": "Gemini_Generated_Image_yt30d1yt30d1yt30.png",
+      "size": 49568
+    },
+    {
+      "file": "assets/images/brayton-cycle/power-distribution.webp",
+      "orig": "Power Distribution.jpg",
+      "size": 88310
+    },
+    {
+      "file": "assets/images/brayton-cycle/realestic-appliance-usage.webp",
+      "orig": "Realestic Appliance Usage.PNG",
+      "size": 24744
+    },
+    {
+      "file": "assets/images/brayton-cycle/schematic-for-actual-case.webp",
+      "orig": "Schematic for Actual Case.PNG",
+      "size": 36158
+    },
+    {
+      "file": "assets/images/brayton-cycle/schematic-for-ideal-case.webp",
+      "orig": "Schematic for Ideal Case.PNG",
+      "size": 27396
+    },
+    {
+      "file": "assets/images/brayton-cycle/screenshot-777.webp",
+      "orig": "Screenshot (777).png",
+      "size": 59688
+    },
+    {
+      "file": "assets/images/brayton-cycle/t-s-actual-brayton-with-reg.webp",
+      "orig": "T-s Actual Brayton with Reg.jpg",
+      "size": 43386
+    },
+    {
+      "file": "assets/images/brayton-cycle/t-s-graph-actual-brayton-cycle-non-reg.webp",
+      "orig": "T-s graph actual Brayton Cycle non reg.jpg",
+      "size": 45174
+    },
+    {
+      "file": "assets/images/brayton-cycle/t-s-graph-ideal-brayton-cycle.webp",
+      "orig": "T-s graph ideal brayton cycle.jpg",
+      "size": 42900
+    },
+    {
+      "file": "assets/images/brayton-cycle/dload.webp",
+      "orig": "dload.png",
+      "size": 25614
+    },
+    {
+      "file": "assets/images/brayton-cycle/formula.webp",
+      "orig": "formula.PNG",
+      "size": 3034
+    },
+    {
+      "file": "assets/images/brayton-cycle/results-for-actual-brayton-with-regenerator.webp",
+      "orig": "results for actual brayton with regenerator.PNG",
+      "size": 46928
+    },
+    {
+      "file": "assets/images/brayton-cycle/results-for-actual-brayton-without-regeneration.webp",
+      "orig": "results for actual brayton without regeneration.PNG",
+      "size": 45748
+    },
+    {
+      "file": "assets/images/brayton-cycle/results-for-ideal-brayton-cycle-without-regeneration.webp",
+      "orig": "results for ideal brayton cycle without regeneration.PNG",
+      "size": 39144
+    },
+    {
+      "file": "assets/images/brayton-cycle/w-net.webp",
+      "orig": "w_net.PNG",
+      "size": 2844
+    }
+  ],
+  "uas-challenge": [
+    {
+      "file": "assets/images/uas-challenge/external-payload-dropping-mechanism.webp",
+      "orig": "9g-servo-motor-1.snapshot.2\\External Payload Dropping Mechanism.PNG",
+      "size": 36140
+    },
+    {
+      "file": "assets/images/uas-challenge/internal-payload-dropping-mechanism.webp",
+      "orig": "9g-servo-motor-1.snapshot.2\\Internal Payload Dropping Mechanism.PNG",
+      "size": 40678
+    },
+    {
+      "file": "assets/images/uas-challenge/servo-motor-assembley.webp",
+      "orig": "9g-servo-motor-1.snapshot.2\\servo motor assembley.png",
+      "size": 32882
+    },
+    {
+      "file": "assets/images/uas-challenge/servo-motor.webp",
+      "orig": "9g-servo-motor-1.snapshot.2\\servo motor.png",
+      "size": 41338
+    },
+    {
+      "file": "assets/images/uas-challenge/g-bd.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\G bd.png",
+      "size": 22736
+    },
+    {
+      "file": "assets/images/uas-challenge/g-only-2.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\G only 2.png",
+      "size": 38976
+    },
+    {
+      "file": "assets/images/uas-challenge/g-only-3.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\G only 3.png",
+      "size": 36696
+    },
+    {
+      "file": "assets/images/uas-challenge/g-only-4.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\G only 4.png",
+      "size": 98074
+    },
+    {
+      "file": "assets/images/uas-challenge/g-only.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\G only.png",
+      "size": 46460
+    },
+    {
+      "file": "assets/images/uas-challenge/ltow1fos.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\LTOW1FOS.png",
+      "size": 43364
+    },
+    {
+      "file": "assets/images/uas-challenge/ltow1bd.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\LTOW1bd.png",
+      "size": 25766
+    },
+    {
+      "file": "assets/images/uas-challenge/ltow1d.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\LTOW1d.png",
+      "size": 54834
+    },
+    {
+      "file": "assets/images/uas-challenge/ltow1es.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\LTOW1es.png",
+      "size": 54818
+    },
+    {
+      "file": "assets/images/uas-challenge/ltow1rf.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\LTOW1rf.png",
+      "size": 107234
+    },
+    {
+      "file": "assets/images/uas-challenge/ltow1s.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\LTOW1s.png",
+      "size": 45892
+    },
+    {
+      "file": "assets/images/uas-challenge/ltow2fos.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\LTOW2FOS.png",
+      "size": 44818
+    },
+    {
+      "file": "assets/images/uas-challenge/ltow2bd.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\LTOW2bd.png",
+      "size": 33302
+    },
+    {
+      "file": "assets/images/uas-challenge/ltow2d.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\LTOW2d.png",
+      "size": 54558
+    },
+    {
+      "file": "assets/images/uas-challenge/ltow2es.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\LTOW2es.png",
+      "size": 54898
+    },
+    {
+      "file": "assets/images/uas-challenge/ltow2rf.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\LTOW2rf.jpeg",
+      "size": 30204
+    },
+    {
+      "file": "assets/images/uas-challenge/ltow2s.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\LTOW2s.png",
+      "size": 46460
+    },
+    {
+      "file": "assets/images/uas-challenge/mtow1fos.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\MTOW1FOS.png",
+      "size": 43674
+    },
+    {
+      "file": "assets/images/uas-challenge/mtow1bd.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\MTOW1bd.png",
+      "size": 32840
+    },
+    {
+      "file": "assets/images/uas-challenge/mtow1d.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\MTOW1d.png",
+      "size": 54674
+    },
+    {
+      "file": "assets/images/uas-challenge/mtow1es.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\MTOW1es.png",
+      "size": 54334
+    },
+    {
+      "file": "assets/images/uas-challenge/mtow1rf.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\MTOW1rf.png",
+      "size": 106368
+    },
+    {
+      "file": "assets/images/uas-challenge/mtow1s.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\MTOW1s.png",
+      "size": 47298
+    },
+    {
+      "file": "assets/images/uas-challenge/mtow2fos.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\MTOW2FOS.png",
+      "size": 45092
+    },
+    {
+      "file": "assets/images/uas-challenge/mtow2bd.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\MTOW2bd.png",
+      "size": 32492
+    },
+    {
+      "file": "assets/images/uas-challenge/mtow2d.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\MTOW2d.png",
+      "size": 54676
+    },
+    {
+      "file": "assets/images/uas-challenge/mtow2es.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\MTOW2es.png",
+      "size": 54636
+    },
+    {
+      "file": "assets/images/uas-challenge/mtow2rf.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\MTOW2rf.png",
+      "size": 107520
+    },
+    {
+      "file": "assets/images/uas-challenge/mtow2s.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\MTOW2s.png",
+      "size": 46618
+    },
+    {
+      "file": "assets/images/uas-challenge/mesh-metric-3.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\Mesh metric 3.png",
+      "size": 46804
+    },
+    {
+      "file": "assets/images/uas-challenge/mesh-metric2.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\Mesh metric2.png",
+      "size": 43598
+    },
+    {
+      "file": "assets/images/uas-challenge/mesh.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\Mesh.png",
+      "size": 52632
+    },
+    {
+      "file": "assets/images/uas-challenge/reaction-force-at-wing-root-vs-pressure.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\Reaction force at wing root vs pressure.jpg",
+      "size": 16206
+    },
+    {
+      "file": "assets/images/uas-challenge/strain-vs-deformation-vs-applied-pressure.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\Strain vs deformation vs applied pressure.jpg",
+      "size": 35142
+    },
+    {
+      "file": "assets/images/uas-challenge/mesh-metric-4.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\mesh metric 4.png",
+      "size": 39704
+    },
+    {
+      "file": "assets/images/uas-challenge/mesh-metric1.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\mesh metric1.png",
+      "size": 48116
+    },
+    {
+      "file": "assets/images/uas-challenge/n1bd.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\n1bd.png",
+      "size": 97608
+    },
+    {
+      "file": "assets/images/uas-challenge/n1d.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\n1d.png",
+      "size": 53840
+    },
+    {
+      "file": "assets/images/uas-challenge/n1es.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\n1es.png",
+      "size": 52696
+    },
+    {
+      "file": "assets/images/uas-challenge/n1s.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\n1s.png",
+      "size": 45336
+    },
+    {
+      "file": "assets/images/uas-challenge/nrd.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\nrd.png",
+      "size": 105146
+    },
+    {
+      "file": "assets/images/uas-challenge/pressure-vs-wing-tip-deformation.webp",
+      "orig": "UAS FEA plots\\UAS Plots\\pressure vs wing tip deformation.jpg",
+      "size": 17506
+    },
+    {
+      "file": "assets/images/uas-challenge/servomotor.webp",
+      "orig": "servomotor-arduino-1.snapshot.5\\ServoMotor.jpg",
+      "size": 7762
+    },
+    {
+      "file": "assets/images/uas-challenge/servomotor2.webp",
+      "orig": "servomotor-arduino-1.snapshot.5\\ServoMotor2.JPEG",
+      "size": 18238
+    }
+  ]
+}
