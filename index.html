@@ -55,76 +55,60 @@
   </header>
 
   <main>
-    <!-- Hero / Title Block -->
-    <section class="hero" id="overview">
+    <!-- Hero: Editorial Portrait-Left / Punchy Engineering Intro-Right -->
+    <section class="hero hero-editorial" id="overview">
       <div class="drafting-grid" aria-hidden="true"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="hero-eyebrow">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            <span>B.E. MECHANICAL ENGINEERING · SMME · NUST ISLAMABAD</span>
-          </div>
+      <div class="container">
+        <div class="hero-split">
+          <!-- Left: Portrait with subtle machined drafting ticks -->
+          <figure class="hero-portrait-frame">
+            <img src="assets/images/profile-sanan.webp" alt="Muhammad Sanan Azeem — Mechanical Engineering Student at NUST Islamabad" class="hero-portrait" loading="eager">
+            <span class="tick tick-tl" aria-hidden="true"></span>
+            <span class="tick tick-tr" aria-hidden="true"></span>
+            <span class="tick tick-bl" aria-hidden="true"></span>
+            <span class="tick tick-br" aria-hidden="true"></span>
+            <figcaption class="portrait-tag mono-label">FIG 00 · SMME / NUST · PK</figcaption>
+          </figure>
 
-          <h1 class="hero-title">Muhammad<br>Sanan <span class="accent-text">Azeem</span></h1>
+          <!-- Right: Clean, compact, punchy introduction with direct project links -->
+          <div class="hero-intro">
+            <div class="hero-eyebrow">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>MECHANICAL ENGINEERING · NUST ISLAMABAD · ME-16</span>
+            </div>
 
-          <p class="hero-lead">
-            Mechanical Engineering student at the <strong>National University of Sciences and Technology (NUST), Islamabad</strong>,
-            from <strong>Sheikhupura District, Punjab, Pakistan</strong>. Focused on building and validating real hardware across
-            <strong>autonomous underwater vehicles (AUV)</strong>, <strong>fixed-wing UAVs (AeroQuest)</strong>, and
-            <strong>1-DOF gimbal thrust vectoring control (TVC)</strong>, alongside compressible flow, CFD/FEA, and thermal power cycles.
-          </p>
+            <h1 class="hero-greeting">Hey, I'm Sanan.</h1>
 
-          <div class="hero-meta-row">
-            <span class="meta-chip">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              Sheikhupura, Punjab · Islamabad, PK
-            </span>
-            <span class="meta-chip">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-              SMME, Class ME-16 (UG 2024)
-            </span>
-            <a class="meta-chip link-chip" href="https://github.com/sananazeem" target="_blank" rel="noopener noreferrer">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.93c-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.26 5.67.42.36.78 1.07.78 2.15v3.19c0 .31.21.66.79.55C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5z"/></svg>
-              github.com/sananazeem ↗
-            </a>
-          </div>
+            <p class="hero-p">
+              I'm <strong>Muhammad Sanan Azeem</strong>, a Mechanical Engineering student at NUST from Sheikhupura, Punjab.
+              I design, simulate, and build hardware—mostly chasing the tradeoffs between mass, power, stability, and manufacturability.
+            </p>
 
-          <div class="hero-cta">
-            <a href="#flagship" class="btn btn-primary">
-              Explore Flagship Rigs
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </a>
-            <a href="#gallery" class="btn btn-secondary">Browse Visual Archive</a>
-            <a href="#contact" class="btn btn-ghost">Contact Info</a>
+            <p class="hero-p">
+              I lead <button type="button" class="inline-proj-link" data-open-project="team-salam-auv">Team Salam</button>,
+              a 6-thruster autonomous underwater vehicle balancing positive buoyancy against vertical thruster load and drag.
+              On the aero side, I built <button type="button" class="inline-proj-link" data-open-project="aeroquest-dart">AeroQuest Dart</button>,
+              trading aspect ratio, airfoil drag, and spar mass through SolidWorks, SimScale, and ANSYS FEA.
+            </p>
+
+            <p class="hero-p">
+              On the controls bench, I iterate on a <button type="button" class="inline-proj-link" data-open-project="tvc-gimbal">1-DOF Gimbal TVC Rig</button>
+              running locked 50 Hz Arduino PID/LQR/LQI firmware—cutting actuator saturation from <strong>65.3% to 1.7%</strong>
+              and RMS error from <strong>12.75° to 8.31°</strong> through gain, filter, and throttle tradeoffs.
+            </p>
+
+            <div class="hero-cta hero-cta-compact">
+              <a href="#flagship" class="btn btn-primary">
+                Flagship Rigs &amp; Tradeoffs
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+              <a href="#gallery" class="btn btn-secondary">Visual Archive</a>
+              <a href="https://github.com/sananazeem" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
+            </div>
           </div>
         </div>
 
-        <!-- Featured Interactive Drafting Showcase -->
-        <aside class="hero-showcase" aria-label="Featured engineering highlights">
-          <div class="sheet-bar">
-            <span class="mono-label" id="showcaseCode">FIG 01 · SAVD-2026</span>
-            <span class="sheet-tag" id="showcaseDiscipline">MARINE &amp; ROBOTICS</span>
-          </div>
-          <button class="showcase-media" id="showcaseOpenBtn" type="button" aria-label="Open featured project details">
-            <img id="showcaseImg" src="assets/images/team-salam-auv/actual-model.webp" alt="Team Salam fabricated 6-thruster autonomous underwater vehicle prototype">
-            <span class="showcase-overlay-cta">Inspect Case Study ↗</span>
-          </button>
-          <div class="showcase-caption">
-            <h2 id="showcaseTitle">Team Salam 6-Thruster AUV</h2>
-            <p id="showcaseSub">Fabricated waterproof hull, acrylic camera dome, NCNN/OpenCV gate navigation FSM, Gazebo &amp; Simulink 6-DOF control.</p>
-          </div>
-          <div class="showcase-progress" aria-hidden="true"><span id="showcaseProgressBar"></span></div>
-          <div class="showcase-tabs" role="tablist" aria-label="Select featured showcase">
-            <button type="button" class="showcase-tab active" data-index="0" role="tab" aria-selected="true">01 AUV</button>
-            <button type="button" class="showcase-tab" data-index="1" role="tab" aria-selected="false">02 AeroQuest</button>
-            <button type="button" class="showcase-tab" data-index="2" role="tab" aria-selected="false">03 1-DOF TVC</button>
-            <button type="button" class="showcase-tab" data-index="3" role="tab" aria-selected="false">04 C-D Nozzle</button>
-          </div>
-        </aside>
-      </div>
-
-      <!-- Quantitative Strip -->
-      <div class="container">
+        <!-- Quantitative Strip -->
         <div class="stats-strip" role="list" aria-label="Portfolio summary metrics">
           <div class="stat-cell" role="listitem">
             <span class="stat-value" data-count="8">8</span>
@@ -132,15 +116,15 @@
           </div>
           <div class="stat-cell" role="listitem">
             <span class="stat-value" id="statImageCount" data-count="178">178</span>
-            <span class="stat-label">Technical Visuals &amp; Renders</span>
+            <span class="stat-label">Technical Visuals</span>
           </div>
           <div class="stat-cell" role="listitem">
             <span class="stat-value" data-count="3">3</span>
-            <span class="stat-label">Pinned Flagship Hardware Rigs</span>
+            <span class="stat-label">Pinned Flagship Rigs</span>
           </div>
           <div class="stat-cell" role="listitem">
             <span class="stat-value" data-count="10" data-suffix="+">10+</span>
-            <span class="stat-label">CAD / CAE / Code Platforms</span>
+            <span class="stat-label">CAD / CAE / Code Tools</span>
           </div>
         </div>
       </div>

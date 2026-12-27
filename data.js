@@ -110,7 +110,7 @@ window.PORTFOLIO_PROJECTS = [
     "highlight": "PINNED · 6× 930KV BLDC · NCNN/OpenCV FSM · IP68 Hull",
     "cover": "assets/images/team-salam-auv/actual-model.webp",
     "coverFit": "cover",
-    "summary": "End-to-end 6-thruster Autonomous Underwater Vehicle engineered for the 1st National Submersible Autonomous Vehicle Design (SAVD) Competition 2026, combining a waterproof PVC/acrylic-dome hull, SolidWorks assembly, Simulink 6-DOF control, Gazebo BlueROV2 simulation, and an NCNN/OpenCV gate navigation FSM via PyMAVLink.",
+    "summary": "6-thruster autonomous underwater vehicle built for SAVD 2026: waterproof PVC/acrylic-dome hull, 45° vectored thrusters, and NCNN/OpenCV gate autonomy.",
     "overview": "As Team Lead of Team Salam for SAVD 2026, this project spanned mechanical hull design, buoyancy/stability sizing, waterproofing architecture, electronics specification, MATLAB/Simulink 6-DOF modeling, and an autonomous computer-vision gate navigation pipeline. The physical prototype houses a forward camera behind a sealed acrylic dome with four vectored 45° thrusters and two vertical thrusters on carbon-fiber arms.",
     "metrics": [
       {
@@ -365,7 +365,22 @@ window.PORTFOLIO_PROJECTS = [
         "category": "CFD & FEA"
       }
     ],
-    "pinned": true
+    "pinned": true,
+    "tradeoffLine": "Positive buoyancy margin vs. vertical-thruster power · O-ring seal accessibility vs. drag",
+    "tradeoffs": [
+      {
+        "title": "Buoyancy Margin vs. Thruster Load",
+        "detail": "Tuned slight positive buoyancy for fail-safe surfacing while keeping vertical hover duty under 30% throttle."
+      },
+      {
+        "title": "45° Vectored vs. Orthogonal Thrusters",
+        "detail": "4 vectored 930KV thrusters maximize surge/sway coupling inside a 0.38 m hull without adding extra bulkheads."
+      },
+      {
+        "title": "NCNN Edge Vision vs. Heavy CNN",
+        "detail": "Quantized NCNN/OpenCV FSM runs reliably on low-power onboard compute instead of burning battery on GPU inference."
+      }
+    ]
   },
   {
     "id": "aeroquest-dart",
@@ -380,7 +395,7 @@ window.PORTFOLIO_PROJECTS = [
     "highlight": "PINNED · Fixed-Wing UAV · CFD & FEA · SolidWorks",
     "cover": "assets/images/aeroquest-dart/pressure-on-plane.webp",
     "coverFit": "cover",
-    "summary": "Complete aircraft design and prototyping workflow for the 'AeroQuest Dart' UAV: SolidWorks airframe & A3 drawing, XFLR5 airfoil comparisons (NACA 0012/0014/2412) and stability analysis, SimScale incompressible CFD & XPS-foam structural FEA, dual-servo payload dropping mechanism, plus physical foam-wing and 3D-printed hardware fabrication.",
+    "summary": "Fixed-wing UAV designed from sizing to validation: airfoil polar selection, SolidWorks airframe, SimScale/ANSYS CFD sweeps, and structural checks.",
     "overview": "AeroQuest Dart integrates conceptual sizing, propulsion prediction (eCalc), low-Reynolds-number airfoil polars (Re 100k–500k CSV datasets), 3D full-airframe CFD (pressure, velocity magnitude, turbulence kinetic energy), structural stress/displacement FEA, and hands-on airframe manufacturing using carbon-spar reinforced foam wings and 3D-printed fuselage components.",
     "metrics": [
       {
@@ -652,7 +667,22 @@ window.PORTFOLIO_PROJECTS = [
         "category": "CFD & FEA"
       }
     ],
-    "pinned": true
+    "pinned": true,
+    "tradeoffLine": "High-lift airfoil drag vs. cruise efficiency · Wing spar mass vs. gust-load FOS",
+    "tradeoffs": [
+      {
+        "title": "Aspect Ratio vs. Roll Agility",
+        "detail": "Balanced wing span for lower induced drag against transportability and lateral control authority."
+      },
+      {
+        "title": "Airframe Mass vs. Bending Stiffness",
+        "detail": "Optimized spar/rib layout to keep MTOW low without exceeding deflection limits under peak lift."
+      },
+      {
+        "title": "CFD Fidelity vs. Sweep Speed",
+        "detail": "Used fast 2D polar screening before committing mesh budget to 3D CFD angle-of-attack sweeps."
+      }
+    ]
   },
   {
     "id": "tvc-gimbal",
@@ -667,7 +697,7 @@ window.PORTFOLIO_PROJECTS = [
     "highlight": "1-DOF · PID / LQR / LQI · 50 Hz · Sat Cut 65.3% → 1.7%",
     "cover": "assets/images/tvc-gimbal/tvc-rig-front-prototype.webp",
     "coverFit": "cover",
-    "summary": "Physical 3.0 kg single-axis (1-DOF) ducted thrust-vectoring control test stand integrating an A2212 920KV BLDC motor, MG90S gimbal servo, Arduino Uno executing locked 50 Hz PID, LQR, and LQI (integral trim) controllers, a full 801-line Python serial-to-Excel telemetry logger (logtvc.py), nonlinear Simulink plant, and 13 downloadable source, log & CAD files.",
+    "summary": "3.0 kg single-axis (1-DOF) ducted TVC test stand running locked 50 Hz Arduino PID/LQR/LQI firmware with automated Python-to-Excel telemetry.",
     "overview": "Built and iterated directly on real bench hardware as a single-axis (1-DOF) pitch/tilt gimbal rig to compare open-loop behavior, PID/PD control (PID.ino), state-feedback LQR (LQR.ino), and LQI with integral trim (updatedLQR-LQI.ino). Iterative tuning between the initial 1900 μs PID run (first PID.xlsx) and the December 23 1750 μs run (tvc_log_20261223_193642.xlsx) cut RMS tracking error from 12.75° to 8.31° (−34.8%) and reduced actuator saturation from 65.3% down to 1.7%.",
     "metrics": [
       {
@@ -941,7 +971,22 @@ window.PORTFOLIO_PROJECTS = [
         "category": "Hardware & Prototypes"
       }
     ],
-    "pinned": true
+    "pinned": true,
+    "tradeoffLine": "Aggressive gain vs. servo saturation (65.3% → 1.7%) · Throttle thrust vs. control margin",
+    "tradeoffs": [
+      {
+        "title": "Gain Aggression vs. Actuator Saturation",
+        "detail": "Lowering throttle (1900 → 1750 μs) and re-tuning PID/EMA cut saturation from 65.3% to 1.7% and RMS error from 12.75° to 8.31°."
+      },
+      {
+        "title": "IMU Responsiveness vs. Vibration Noise",
+        "detail": "α = 0.96 complementary filter + ~2.9 Hz EMA gyro filter rejects BLDC prop vibration without introducing phase lag instability."
+      },
+      {
+        "title": "LQR vs. LQI Integral Trim",
+        "detail": "Added bounded integral action (uI_max = 15°) with conditional anti-windup to kill steady-state CG offset without windup overshoot."
+      }
+    ]
   },
   {
     "id": "uas-challenge",
@@ -956,7 +1001,7 @@ window.PORTFOLIO_PROJECTS = [
     "highlight": "FOS = 1.90 @ 2g MTOW · 3.8–5.2% Validation Error",
     "cover": "assets/images/uas-challenge/mtow2d.webp",
     "coverFit": "cover",
-    "summary": "Multidisciplinary UAV designed for the IMechE UAS Challenge combining heavy-lift cargo delivery and aerobatic maneuverability ('Cargobatic' philosophy). Includes hybrid NACA 0015→2412 wing design, 7-load-case ANSYS 2025 R2 FEA validated against hand calculations within 3.8–5.2%, and both internal and external servo payload drop mechanisms.",
+    "summary": "3.0 kg MTOW Cargobatic UAV airframe validated across 7 ANSYS 2025 R2 load cases (2.09 mm max deflection, FOS = 1.90, within 3.8–5.2% of hand calcs).",
     "overview": "As the Mechanical Engineering member on the 9-person Team صیّاد Aviation design team, work centered on structural FEA validation at CDR level, multi-material airframe modeling (balsa ribs/skin, carbon-fiber spars, PETG 3D-printed fuselage, XPS foam tail), and CAD engineering of internal and external 9g-servo payload dropping mechanisms.",
     "metrics": [
       {
@@ -1338,7 +1383,18 @@ window.PORTFOLIO_PROJECTS = [
         "category": "Hardware & Prototypes"
       }
     ],
-    "pinned": false
+    "pinned": false,
+    "tradeoffLine": "Payload bay volume vs. fuselage drag · Foam core weight vs. safety factor",
+    "tradeoffs": [
+      {
+        "title": "Strength vs. MTOW Budget",
+        "detail": "Held structural FOS at 1.90 instead of over-building, preserving payload mass fraction."
+      },
+      {
+        "title": "Mesh Refinement vs. Solve Time",
+        "detail": "Targeted dense meshing at root/spar stress risers to hit < 5.2% error vs. analytical beam theory."
+      }
+    ]
   },
   {
     "id": "cd-nozzle-matlab",
@@ -1353,7 +1409,7 @@ window.PORTFOLIO_PROJECTS = [
     "highlight": "Error < 10⁻⁸ vs. NACA · Avg 6.3 NR Iters/Node",
     "cover": "assets/images/cd-nozzle-matlab/oblique-shock-wave.webp",
     "coverFit": "contain",
-    "summary": "Custom MATLAB compressible-flow solver analyzing steady quasi-1D flow through a Lagrange-interpolated convergent-divergent nozzle (γ = 1.4, N = 200 nodes), capturing normal shocks via Rankine-Hugoniot relations and extending into external Prandtl-Meyer expansion fans and oblique shock compression.",
+    "summary": "Custom MATLAB compressible-flow solver (N = 200 nodes) capturing normal shocks, Prandtl-Meyer fans, and oblique shocks to < 10⁻⁸ NACA error.",
     "overview": "Written from scratch for the Numerical Analysis project at NUST SMME, the solver avoids slow bisection by applying analytical-derivative Newton-Raphson iteration (ε = 10⁻¹⁰) with branch-aware initial guesses and under-relaxation near the sonic throat. Results match tabulated NACA isentropic, normal-shock, and Prandtl-Meyer reference tables down to machine precision.",
     "metrics": [
       {
@@ -1612,7 +1668,18 @@ window.PORTFOLIO_PROJECTS = [
         "category": "Plots & Analysis"
       }
     ],
-    "pinned": false
+    "pinned": false,
+    "tradeoffLine": "Newton-Raphson speed (6.3 iters) vs. throat singularity stability",
+    "tradeoffs": [
+      {
+        "title": "Convergence Speed vs. Sonic Stability",
+        "detail": "Used branch-aware initial guesses and under-relaxation near M = 1 to keep NR averaging 6.3 iterations/node."
+      },
+      {
+        "title": "Design Expansion vs. Shock Loss",
+        "detail": "Mapped over- vs. under-expanded regimes to quantify stagnation pressure loss across normal/oblique shocks."
+      }
+    ]
   },
   {
     "id": "brayton-cycle",
@@ -1627,7 +1694,7 @@ window.PORTFOLIO_PROJECTS = [
     "highlight": "ηth: 29.58% → 44.90% · ~40% Heat Loss Cut",
     "cover": "assets/images/brayton-cycle/gemini-generated-image-yt30d1yt30d1yt30.webp",
     "coverFit": "contain",
-    "summary": "Comparative Engineering Equation Solver (EES) study of an industrial 17.54 MW two-stage gas-turbine power plant with intercooling and reheating across Ideal, Actual (non-regenerative), and Actual Regenerative cases—paired with a real commercial shopping mall power distribution & energy optimization plan.",
+    "summary": "Two-stage regenerative Brayton cycle modeled in EES with intercooling, reheating, and turbine/compressor efficiency sensitivity sweeps.",
     "overview": "Going beyond textbook air-standard idealizations, this Thermodynamics project explicitly incorporates variable specific heats, compressor/turbine isentropic efficiencies (ηc = ηt = 0.72), pressure ratios (rp = 16 across 150 → 600 → 2400 kPa), and a regenerator (ε = 0.50) to recover turbine exhaust heat—raising actual thermal efficiency by +15.3 percentage points without increasing Tmax = 1500 K.",
     "metrics": [
       {
@@ -1898,7 +1965,18 @@ window.PORTFOLIO_PROJECTS = [
         "category": "Plots & Analysis"
       }
     ],
-    "pinned": false
+    "pinned": false,
+    "tradeoffLine": "Pressure ratio vs. back-work ratio · Regeneration heat gain vs. pressure drop",
+    "tradeoffs": [
+      {
+        "title": "Efficiency vs. Plant Complexity",
+        "detail": "Evaluated marginal thermal-efficiency gain of 2-stage intercooling/reheat against added heat-exchanger cost."
+      },
+      {
+        "title": "Peak T₃ vs. Blade Material Limit",
+        "detail": "Swept turbine inlet temperature and pressure ratio to locate the optimal net-work window."
+      }
+    ]
   },
   {
     "id": "mom-storm-surge",
@@ -1913,7 +1991,7 @@ window.PORTFOLIO_PROJECTS = [
     "highlight": "FOS = 5.38 @ 50 N · 285 g Prototype · 269 N Crit Load",
     "cover": "assets/images/mom-storm-surge/isometric-view.webp",
     "coverFit": "cover",
-    "summary": "Scaled static sector-gate storm surge barrier modeled on the Maeslantkering (Netherlands), comparing Pratt, Howe, and Warren trusses before selecting a 600 mm radial balsa K-truss verified via SolidWorks CAD, MathCAD Euler buckling, Rankine theory, and Mohr's circle stress transformation.",
+    "summary": "ME-212 K-truss static sector-gate storm surge barrier verified with MathCAD load envelopes, orthographic drawings, and scaled prototype testing.",
     "overview": "Designed under a 50 N static horizontal surge load applied at a hydrostatic height of h/3 = 66.7 mm on a 600 × 200 mm curved gate. Iterative evaluation of Pratt, Howe, Warren, and K-truss architectures identified the K-truss as optimal—cutting max compression to 53.3 N, halving effective buckling lengths, and holding physical prototype mass to 285 g.",
     "metrics": [
       {
@@ -2066,7 +2144,14 @@ window.PORTFOLIO_PROJECTS = [
         "category": "CAD & Drawings"
       }
     ],
-    "pinned": false
+    "pinned": false,
+    "tradeoffLine": "Truss member buckling safety vs. steel weight & fabrication cost",
+    "tradeoffs": [
+      {
+        "title": "Member Weight vs. Hydrostatic Head",
+        "detail": "Selected K-truss geometry to shorten unbraced compression lengths and prevent buckling without heavy plates."
+      }
+    ]
   },
   {
     "id": "fluid-mech-rainwater",
@@ -2081,7 +2166,7 @@ window.PORTFOLIO_PROJECTS = [
     "highlight": "3.94 kN Max Gate Force · 33–53 mm Orifice Sweep",
     "cover": "assets/images/fluid-mech-rainwater/modular-design.webp",
     "coverFit": "contain",
-    "summary": "Modular rainwater basin featuring a top-hinged flood gate to prevent overflow and a side orifice free-jet outlet aimed at crop irrigation. Combines SolidWorks 3D assembly & A3 projection drawings with MATLAB hydrostatic force analysis and a 33–53 mm orifice sweep proving jet range independence from diameter.",
+    "summary": "Modular rainwater harvesting and flood-gate hydraulic design sized for peak runoff capture, head-loss control, and compact storage.",
     "overview": "Addresses heavy monsoon overflow in Pakistan's irrigation infrastructure with two operating regimes: partial head (h = 0.70 m, zero gate force, controlled jet discharge) and full head (h = 1.50 m, 3,940.6 N hydrostatic force pushing the top-hinged aluminum-alloy gate open). Critically documents why a plain orifice at fixed 1.5 m head cannot reach the 4.3 m horizontal target (max ~0.68 m) and proposes a converging nozzle / raised elevation optimization.",
     "metrics": [
       {
@@ -2224,6 +2309,13 @@ window.PORTFOLIO_PROJECTS = [
         "category": "Plots & Analysis"
       }
     ],
-    "pinned": false
+    "pinned": false,
+    "tradeoffLine": "Storage volume vs. footprint · Gate response speed vs. overflow safety",
+    "tradeoffs": [
+      {
+        "title": "Capture Volume vs. Pipe Head Loss",
+        "detail": "Balanced conduit diameter and slope to prevent surcharge during peak storm intensity."
+      }
+    ]
   }
 ];

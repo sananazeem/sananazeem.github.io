@@ -175,6 +175,9 @@
       t.classList.toggle('active', active);
       t.setAttribute('aria-selected', String(active));
     });
+    $$('.inline-proj-link').forEach((btn) => {
+      btn.addEventListener('click', () => openProjectModal(btn.dataset.openProject));
+    });
     restartShowcaseProgress();
   }
 
@@ -201,6 +204,9 @@
     $('#showcaseOpenBtn')?.addEventListener('click', () => {
       const item = SHOWCASE[showcaseIndex];
       if (item) openProjectModal(item.projectId);
+    });
+    $$('.inline-proj-link').forEach((btn) => {
+      btn.addEventListener('click', () => openProjectModal(btn.dataset.openProject));
     });
     restartShowcaseProgress();
     startShowcaseAuto();
@@ -324,6 +330,7 @@
           <span class="flagship-disc">${esc(p.discipline)}</span>
           <h3 class="flagship-title">${esc(p.title)}</h3>
           <p class="flagship-summary">${esc(p.summary)}</p>
+          ${p.tradeoffLine ? `<div class="tradeoff-pill"><span>TRADEOFF</span>${esc(p.tradeoffLine)}</div>` : ''}
           <div class="flagship-kpis">
             ${kpis.map((k) => `<span class="kpi-chip">${esc(k)}</span>`).join('')}
           </div>
@@ -685,6 +692,15 @@
         </div>`
       : '';
 
+    const tradeoffsHTML = (p.tradeoffs || []).length
+      ? `<div class="case-section">
+          <h3>Key Engineering Trade-offs</h3>
+          <div class="tradeoff-grid">
+            ${p.tradeoffs.map((tr) => `<div class="tradeoff-card"><strong>${esc(tr.title)}</strong><p>${esc(tr.detail)}</p></div>`).join('')}
+          </div>
+        </div>`
+      : '';
+
     const eqHTML = (p.equations || []).length
       ? `<div class="case-section">
           <h3>Governing Equations &amp; Models</h3>
@@ -743,6 +759,7 @@
       ${heroHTML}
       ${metricsHTML}
       ${p.id === 'tvc-gimbal' ? renderTvcLabHTML() : ''}
+      ${tradeoffsHTML}
 
       <div class="case-section">
         <h3>Executive Overview</h3>
