@@ -697,8 +697,8 @@ window.PORTFOLIO_PROJECTS = [
     "highlight": "PINNED · Inherently Unstable · New CG Redesign Underway",
     "cover": "assets/images/tvc-gimbal/tvc-rig-front-prototype.webp",
     "coverFit": "cover",
-    "summary": "3.0 kg 1-DOF ducted TVC stand running 50 Hz Arduino PID/LQR/LQI. Inherently unstable; controlled with minor manual interference and now being redesigned with a new CG position.",
-    "overview": "This single-axis (1-DOF) gimbal TVC rig is inherently unstable because thrust acts below a pivoting airframe. Using 50 Hz PID/LQR/LQI firmware and Python-to-Excel telemetry, we controlled the rig with minor manual interference, cutting RMS error from 12.75° to 8.31° and saturation from 65.3% to 1.7%. We are now updating the mechanical design with a new CG position to improve passive stability and reduce manual intervention.",
+    "summary": "3.0 kg 1-DOF ducted TVC stand running 50 Hz Arduino PID/LQR/LQI. Tilts off-center due to inherently unstable CG selection and low BLDC 930KV thrust; being redesigned with a new CG.",
+    "overview": "This single-axis (1-DOF) gimbal TVC rig tilts off its optimal centralized vertical position for two physical reasons: (1) an inherently unstable CG selection relative to the pivot, and (2) insufficient thrust from the BLDC 930KV motor to generate enough restoring torque under full gimbal deflection. With minor manual interference during 50 Hz PID/LQR/LQI bench runs, we cut RMS error from 12.75° to 8.31° and saturation from 65.3% to 1.7%, and are now updating the design with a relocated CG position.",
     "metrics": [
       {
         "value": "3.00 kg",
@@ -972,19 +972,19 @@ window.PORTFOLIO_PROJECTS = [
       }
     ],
     "pinned": true,
-    "tradeoffLine": "Inherently unstable · Manual assist during runs · New CG redesign",
+    "tradeoffLine": "Unstable CG + low 930KV thrust prevent self-centering · New CG redesign",
     "tradeoffs": [
       {
-        "title": "CG Position vs. Inherent Instability",
-        "detail": "The current rig is inherently unstable and needed minor manual interference to stay controlled. Relocating CG in the updated design reduces torque demand."
+        "title": "Unstable CG vs. Gravity Torque",
+        "detail": "Current CG placement makes the rig inherently unstable, causing it to tip off-center and demanding higher restoring torque than the pivot geometry passively provides."
+      },
+      {
+        "title": "BLDC 930KV Thrust vs. Centering Authority",
+        "detail": "Low thrust from the 930KV motor limits the horizontal force component T·sin(δ), preventing the rig from reliably pulling itself back to its optimal centralized vertical position."
       },
       {
         "title": "Gain Aggression vs. Actuator Saturation",
         "detail": "Lowering throttle (1900 to 1750 μs) and re-tuning PID/EMA cut saturation from 65.3% to 1.7% and RMS error from 12.75° to 8.31°."
-      },
-      {
-        "title": "IMU Responsiveness vs. Vibration Noise",
-        "detail": "α = 0.96 complementary filter plus ~2.9 Hz EMA gyro filter rejects BLDC prop vibration without destabilizing phase lag."
       }
     ]
   },
