@@ -107,11 +107,11 @@ window.PORTFOLIO_PROJECTS = [
     "role": "Team Lead (CAD, Buoyancy, Hull Design & Vision Pipeline)",
     "institution": "SAVD 2026 · UOL Chapter / NUST SMME",
     "team": "5 Members (M. Sanan Azeem, S. Fakhar Abbas, A. Moiz Bin Shahid, O. Abdullah, U. Munir Choudary)",
-    "highlight": "PINNED · 6× 930KV BLDC · NCNN/OpenCV FSM · IP68 Hull",
+    "highlight": "PINNED · Wet Test Passed · 6-DOF AUV in Progress",
     "cover": "assets/images/team-salam-auv/actual-model.webp",
     "coverFit": "cover",
-    "summary": "6-thruster autonomous underwater vehicle built for SAVD 2026: waterproof PVC/acrylic-dome hull, 45° vectored thrusters, and NCNN/OpenCV gate autonomy.",
-    "overview": "As Team Lead of Team Salam for SAVD 2026, this project spanned mechanical hull design, buoyancy/stability sizing, waterproofing architecture, electronics specification, MATLAB/Simulink 6-DOF modeling, and an autonomous computer-vision gate navigation pipeline. The physical prototype houses a forward camera behind a sealed acrylic dome with four vectored 45° thrusters and two vertical thrusters on carbon-fiber arms.",
+    "summary": "6-DOF underwater vehicle for SAVD 2026. Currently passed wet testing and actively integrating autonomy, balancing buoyancy margin against thruster load.",
+    "overview": "As Team Lead of Team Salam for SAVD 2026, we designed and waterproofed a 6-thruster hull with an acrylic camera dome. Right now the 6-DOF platform has passed wet testing, and work continues on full autonomous gate navigation using NCNN/OpenCV and PyMAVLink.",
     "metrics": [
       {
         "value": "< 400 mm",
@@ -366,7 +366,7 @@ window.PORTFOLIO_PROJECTS = [
       }
     ],
     "pinned": true,
-    "tradeoffLine": "Positive buoyancy margin vs. vertical-thruster power · O-ring seal accessibility vs. drag",
+    "tradeoffLine": "Wet test passed · Positive buoyancy vs. vertical thruster load",
     "tradeoffs": [
       {
         "title": "Buoyancy Margin vs. Thruster Load",
@@ -392,11 +392,11 @@ window.PORTFOLIO_PROJECTS = [
     "role": "Aerospace Design, CFD/FEA & Prototyping",
     "institution": "NUST Islamabad · AeroQuest",
     "team": "AeroQuest Project Team",
-    "highlight": "PINNED · Fixed-Wing UAV · CFD & FEA · SolidWorks",
+    "highlight": "PINNED · Flight Test Crash Lesson · 25% MAC CG Rule",
     "cover": "assets/images/aeroquest-dart/pressure-on-plane.webp",
     "coverFit": "cover",
-    "summary": "Fixed-wing UAV designed from sizing to validation: airfoil polar selection, SolidWorks airframe, SimScale/ANSYS CFD sweeps, and structural checks.",
-    "overview": "AeroQuest Dart integrates conceptual sizing, propulsion prediction (eCalc), low-Reynolds-number airfoil polars (Re 100k–500k CSV datasets), 3D full-airframe CFD (pressure, velocity magnitude, turbulence kinetic energy), structural stress/displacement FEA, and hands-on airframe manufacturing using carbon-spar reinforced foam wings and 3D-printed fuselage components.",
+    "summary": "Fixed-wing UAV designed in SolidWorks, SimScale, and ANSYS FEA. Crashed during flight due to high launch angle of attack and poor CG placement missing the 25% mean chord rule.",
+    "overview": "AeroQuest Dart covered airfoil selection, CAD sizing, CFD sweeps, and structural validation. During flight testing, the aircraft crashed because it was launched at too high an angle of attack and its center of gravity sat off the 25% mean aerodynamic chord (MAC) target, causing loss of pitch stability. That failure drove a sharper focus on static margin, ballast balancing, and launch-angle discipline.",
     "metrics": [
       {
         "value": "1.77 m",
@@ -668,19 +668,19 @@ window.PORTFOLIO_PROJECTS = [
       }
     ],
     "pinned": true,
-    "tradeoffLine": "High-lift airfoil drag vs. cruise efficiency · Wing spar mass vs. gust-load FOS",
+    "tradeoffLine": "High launch AoA + missed 25% MAC CG rule caused flight crash",
     "tradeoffs": [
       {
+        "title": "CG Placement vs. 25% Mean Chord Rule",
+        "detail": "Missing the 25% MAC target eroded longitudinal pitch stability. Future builds lock static margin and balance CG physically before launch."
+      },
+      {
+        "title": "Launch Angle of Attack vs. Stall Margin",
+        "detail": "Launching at an excessively high AoA pushed the wing past stall right off the hand launch, compounding the CG imbalance into a crash."
+      },
+      {
         "title": "Aspect Ratio vs. Roll Agility",
-        "detail": "Balanced wing span for lower induced drag against transportability and lateral control authority."
-      },
-      {
-        "title": "Airframe Mass vs. Bending Stiffness",
-        "detail": "Optimized spar/rib layout to keep MTOW low without exceeding deflection limits under peak lift."
-      },
-      {
-        "title": "CFD Fidelity vs. Sweep Speed",
-        "detail": "Used fast 2D polar screening before committing mesh budget to 3D CFD angle-of-attack sweeps."
+        "detail": "Balanced wing span for lower induced drag against transportability, structural weight, and lateral control authority."
       }
     ]
   },
@@ -694,11 +694,11 @@ window.PORTFOLIO_PROJECTS = [
     "role": "Controls, Embedded Firmware, CAD, Build & DAQ",
     "institution": "NUST Islamabad · Independent / Course Rig",
     "team": "Individual / Controls Lab Rig",
-    "highlight": "1-DOF · PID / LQR / LQI · 50 Hz · Sat Cut 65.3% → 1.7%",
+    "highlight": "PINNED · Inherently Unstable · New CG Redesign Underway",
     "cover": "assets/images/tvc-gimbal/tvc-rig-front-prototype.webp",
     "coverFit": "cover",
-    "summary": "3.0 kg single-axis (1-DOF) ducted TVC test stand running locked 50 Hz Arduino PID/LQR/LQI firmware with automated Python-to-Excel telemetry.",
-    "overview": "Built and iterated directly on real bench hardware as a single-axis (1-DOF) pitch/tilt gimbal rig to compare open-loop behavior, PID/PD control (PID.ino), state-feedback LQR (LQR.ino), and LQI with integral trim (updatedLQR-LQI.ino). Iterative tuning between the initial 1900 μs PID run (first PID.xlsx) and the December 23 1750 μs run (tvc_log_20261223_193642.xlsx) cut RMS tracking error from 12.75° to 8.31° (−34.8%) and reduced actuator saturation from 65.3% down to 1.7%.",
+    "summary": "3.0 kg 1-DOF ducted TVC stand running 50 Hz Arduino PID/LQR/LQI. Inherently unstable; controlled with minor manual interference and now being redesigned with a new CG position.",
+    "overview": "This single-axis (1-DOF) gimbal TVC rig is inherently unstable because thrust acts below a pivoting airframe. Using 50 Hz PID/LQR/LQI firmware and Python-to-Excel telemetry, we controlled the rig with minor manual interference, cutting RMS error from 12.75° to 8.31° and saturation from 65.3% to 1.7%. We are now updating the mechanical design with a new CG position to improve passive stability and reduce manual intervention.",
     "metrics": [
       {
         "value": "3.00 kg",
@@ -972,19 +972,19 @@ window.PORTFOLIO_PROJECTS = [
       }
     ],
     "pinned": true,
-    "tradeoffLine": "Aggressive gain vs. servo saturation (65.3% → 1.7%) · Throttle thrust vs. control margin",
+    "tradeoffLine": "Inherently unstable · Manual assist during runs · New CG redesign",
     "tradeoffs": [
       {
+        "title": "CG Position vs. Inherent Instability",
+        "detail": "The current rig is inherently unstable and needed minor manual interference to stay controlled. Relocating CG in the updated design reduces torque demand."
+      },
+      {
         "title": "Gain Aggression vs. Actuator Saturation",
-        "detail": "Lowering throttle (1900 → 1750 μs) and re-tuning PID/EMA cut saturation from 65.3% to 1.7% and RMS error from 12.75° to 8.31°."
+        "detail": "Lowering throttle (1900 to 1750 μs) and re-tuning PID/EMA cut saturation from 65.3% to 1.7% and RMS error from 12.75° to 8.31°."
       },
       {
         "title": "IMU Responsiveness vs. Vibration Noise",
-        "detail": "α = 0.96 complementary filter + ~2.9 Hz EMA gyro filter rejects BLDC prop vibration without introducing phase lag instability."
-      },
-      {
-        "title": "LQR vs. LQI Integral Trim",
-        "detail": "Added bounded integral action (uI_max = 15°) with conditional anti-windup to kill steady-state CG offset without windup overshoot."
+        "detail": "α = 0.96 complementary filter plus ~2.9 Hz EMA gyro filter rejects BLDC prop vibration without destabilizing phase lag."
       }
     ]
   },
