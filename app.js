@@ -9,15 +9,15 @@
   const SHOWCASE = window.PORTFOLIO_SHOWCASE || [];
   const TOOLKIT = window.PORTFOLIO_TOOLKIT || [];
   const PROJECTS = window.PORTFOLIO_PROJECTS || [];
+  const TVC_TELEMETRY = window.TVC_TELEMETRY || { runs: [] };
 
   const DISCIPLINES = [
     'All',
-    'Aerospace & UAV',
     'Marine & Robotics',
+    'Aerospace & UAV',
+    'Controls & Embedded',
     'Thermal & Fluids',
     'Structures & FEA',
-    'Controls & Embedded',
-    'Machine Design',
   ];
 
   const ARCHIVE_CATEGORIES = [
@@ -118,7 +118,7 @@
       });
     });
 
-    const sections = ['overview', 'projects', 'gallery', 'capabilities', 'contact']
+    const sections = ['overview', 'flagship', 'projects', 'gallery', 'capabilities', 'contact']
       .map((id) => document.getElementById(id))
       .filter(Boolean);
 
@@ -141,8 +141,20 @@
   }
 
   // =========================================================================
-  // HERO SHOWCASE
+  // HERO SHOWCASE (Auto-rotate with crossfade & progress bar)
   // =========================================================================
+  let showcaseTimer = null;
+  let showcasePaused = false;
+  const prefersReducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+
+  function restartShowcaseProgress() {
+    const bar = $('#showcaseProgressBar');
+    if (!bar || prefersReducedMotion) return;
+    bar.classList.remove('is-running');
+    void bar.offsetWidth;
+    bar.classList.add('is-running');
+  }
+
   function renderShowcase(idx) {
     if (!SHOWCASE.length) return;
     showcaseIndex = (idx + SHOWCASE.length) % SHOWCASE.length;
@@ -150,8 +162,12 @@
     $('#showcaseCode').textContent = item.code;
     $('#showcaseDiscipline').textContent = item.discipline;
     const img = $('#showcaseImg');
-    img.src = item.img;
-    img.alt = item.title;
+    img.classList.add('is-swapping');
+    setTimeout(() => {
+      img.src = item.img;
+      img.alt = item.title;
+      img.classList.remove('is-swapping');
+    }, 120);
     $('#showcaseTitle').textContent = item.title;
     $('#showcaseSub').textContent = item.sub;
     $$('.showcase-tab').forEach((t, i) => {
@@ -159,17 +175,176 @@
       t.classList.toggle('active', active);
       t.setAttribute('aria-selected', String(active));
     });
+    restartShowcaseProgress();
+  }
+
+  function startShowcaseAuto() {
+    if (prefersReducedMotion || SHOWCASE.length < 2) return;
+    clearInterval(showcaseTimer);
+    showcaseTimer = setInterval(() => {
+      if (!showcasePaused && document.visibilityState === 'visible') {
+        renderShowcase(showcaseIndex + 1);
+      }
+    }, 5500);
   }
 
   function initShowcase() {
     $$('.showcase-tab').forEach((tab) => {
       tab.addEventListener('click', () => {
         renderShowcase(Number(tab.dataset.index));
+        startShowcaseAuto();
       });
     });
+    const card = $('.hero-showcase');
+    card?.addEventListener('mouseenter', () => { showcasePaused = true; });
+    card?.addEventListener('mouseleave', () => { showcasePaused = false; });
     $('#showcaseOpenBtn')?.addEventListener('click', () => {
       const item = SHOWCASE[showcaseIndex];
       if (item) openProjectModal(item.projectId);
+    });
+    restartShowcaseProgress();
+    startShowcaseAuto();
+  }
+
+  // =========================================================================
+  // ANIMATED COUNTERS & SCROLL REVEAL
+  // =========================================================================
+  function initCounters() {
+    const els = $$('.stat-value[data-count]');
+    if (!els.length || prefersReducedMotion) return;
+    const animate = (el) => {
+      if (el.dataset.counted) return;
+      el.dataset.counted = '1';
+      const target = Number(el.dataset.count) || 0;
+      const suffix = el.dataset.suffix || '';
+      const dur = 900;
+      const t0 = performance.now();
+      const tick = (now) => {
+        const p = Math.min(1, (now - t0) / dur);
+        const eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = `${Math.round(target * eased)}${suffix}`;
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    };
+    if ('IntersectionObserver' in window) {
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            animate(e.target);
+            obs.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.4 });
+      els.forEach((el) => obs.observe(el));
+    } else {
+      els.forEach(animate);
+    }
+  }
+
+  function observeReveals() {
+    const targets = $$('.reveal:not(.is-visible)');
+    if (!targets.length) return;
+    if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+      targets.forEach((el) => el.classList.add('is-visible'));
+      return;
+    }
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          e.target.classList.add('is-visible');
+          obs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+    targets.forEach((el) => obs.observe(el));
+  }
+
+  // =========================================================================
+  // DYNAMIC VISUAL HIGHLIGHT FILMSTRIP
+  // =========================================================================
+  function renderVisualMarquee() {
+    const track = $('#visualMarqueeTrack');
+    if (!track) return;
+    const picks = [];
+    // Prioritize flagship projects (AUV, AeroQuest, 1-DOF TVC), then sample others
+    ['team-salam-auv', 'aeroquest-dart', 'tvc-gimbal', 'uas-challenge', 'cd-nozzle-matlab', 'brayton-cycle', 'mom-storm-surge', 'fluid-mech-rainwater']
+      .forEach((pid) => {
+        const p = PROJECTS.find((x) => x.id === pid);
+        if (!p || !(p.images || []).length) return;
+        const limit = p.pinned ? 3 : 1;
+        p.images.slice(0, limit).forEach((im) => {
+          picks.push({
+            ...im,
+            projectId: p.id,
+            projectCode: p.code,
+            projectTitle: p.title,
+          });
+        });
+      });
+
+    const dup = [...picks, ...picks];
+    track.innerHTML = dup.map((m, idx) => `
+      <button type="button" class="marquee-item" data-midx="${idx % picks.length}" title="${esc(m.caption)}">
+        <img src="${esc(m.src)}" alt="${esc(m.caption)}" loading="lazy" decoding="async">
+        <span class="marquee-label">${esc(m.projectTitle.split('—')[0].trim())}</span>
+      </button>
+    `).join('');
+
+    track.querySelectorAll('.marquee-item').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        openLightbox(picks, Number(btn.dataset.midx));
+      });
+    });
+  }
+
+  // =========================================================================
+  // PINNED FLAGSHIP SPOTLIGHT (AUV, AeroQuest, 1-DOF TVC Rig)
+  // =========================================================================
+  function renderFlagshipSpotlight() {
+    const grid = $('#flagshipGrid');
+    if (!grid) return;
+    const pinned = PROJECTS.filter((p) => p.pinned);
+    const kpiMap = {
+      'team-salam-auv': ['6× BLDC', 'IP68 Hull', 'NCNN / OpenCV', 'SAVD 2026'],
+      'aeroquest-dart': ['Fixed-Wing UAV', 'CFD Sweeps', 'FEA Checks', 'SolidWorks'],
+      'tvc-gimbal': ['1-DOF Gimbal', '50 Hz Loop', 'RMS 8.31°', '13 Downloads'],
+    };
+
+    grid.innerHTML = pinned.map((p, i) => {
+      const kpis = kpiMap[p.id] || [];
+      const imgCount = (p.images || []).length;
+      return `<button type="button" class="flagship-card reveal" data-id="${esc(p.id)}" style="transition-delay:${i * 70}ms">
+        <div class="flagship-media">
+          <img src="${esc(p.cover)}" alt="${esc(p.title)}" loading="eager" decoding="async">
+          <span class="flagship-pin">PINNED 0${i + 1}</span>
+          <span class="flagship-count">${imgCount} visual${imgCount === 1 ? '' : 's'}</span>
+        </div>
+        <div class="flagship-body">
+          <span class="flagship-disc">${esc(p.discipline)}</span>
+          <h3 class="flagship-title">${esc(p.title)}</h3>
+          <p class="flagship-summary">${esc(p.summary)}</p>
+          <div class="flagship-kpis">
+            ${kpis.map((k) => `<span class="kpi-chip">${esc(k)}</span>`).join('')}
+          </div>
+          <span class="flagship-cta">${p.id === 'tvc-gimbal' ? 'Open 1-DOF Lab & Telemetry ↗' : 'Inspect Full Case Study ↗'}</span>
+        </div>
+      </button>`;
+    }).join('');
+
+    grid.querySelectorAll('.flagship-card').forEach((card) => {
+      card.addEventListener('click', () => openProjectModal(card.dataset.id));
+      if (!prefersReducedMotion && window.matchMedia('(pointer:fine)').matches) {
+        card.addEventListener('mousemove', (e) => {
+          const r = card.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width - 0.5;
+          const y = (e.clientY - r.top) / r.height - 0.5;
+          card.style.transform = `perspective(900px) rotateY(${x * 5}deg) rotateX(${-y * 4}deg) translateY(-4px)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = '';
+        });
+      }
     });
   }
 
@@ -327,9 +502,9 @@
       const tagsHTML = (p.tools || []).slice(0, 4).map((t) => `<span class="tag">${esc(t)}</span>`).join('');
       const more = (p.tools || []).length > 4 ? `<span class="tag">+${p.tools.length - 4}</span>` : '';
 
-      return `<button type="button" class="project-card" data-id="${esc(p.id)}">
+      return `<button type="button" class="project-card reveal ${p.pinned ? 'is-pinned' : ''}" data-id="${esc(p.id)}">
         <div class="card-topbar">
-          <span class="card-code">${esc(p.code)} · ${esc(p.year)}</span>
+          <span class="card-code">${p.pinned ? '<span class="pin-inline">PIN</span>' : ''}${esc(p.code)} · ${esc(p.year)}</span>
           <span class="card-cat">${esc(p.discipline)}</span>
         </div>
         ${mediaHTML}
@@ -345,6 +520,7 @@
     grid.querySelectorAll('.project-card').forEach((card) => {
       card.addEventListener('click', () => openProjectModal(card.dataset.id));
     });
+    observeReveals();
   }
 
   function initProjectControls() {
@@ -390,6 +566,7 @@
     });
 
     $('#statImageCount').textContent = String(ALL_MEDIA.length);
+    $('#statImageCount').dataset.count = String(ALL_MEDIA.length);
     $('#archiveTotalInline').textContent = String(ALL_MEDIA.length);
     renderArchiveCategoryFilters();
     renderArchive();
@@ -565,6 +742,7 @@
 
       ${heroHTML}
       ${metricsHTML}
+      ${p.id === 'tvc-gimbal' ? renderTvcLabHTML() : ''}
 
       <div class="case-section">
         <h3>Executive Overview</h3>
@@ -607,6 +785,10 @@
         openLightbox(items, 0);
       });
       renderModalGallery(p);
+    }
+
+    if (p.id === 'tvc-gimbal') {
+      initTvcLab();
     }
 
     const modal = $('#projectModal');
@@ -664,7 +846,220 @@
     });
   }
 
+  // =========================================================================
+  // INTERACTIVE 1-DOF GIMBAL LAB & REAL BENCH TELEMETRY CHART
+  // =========================================================================
+  let tvcSimAnim = null;
+
+  function renderTvcLabHTML() {
+    if (!TVC_TELEMETRY.runs?.length) return '';
+    return `
+      <div class="tvc-lab" id="tvcLab">
+        <div class="tvc-panel">
+          <div class="tvc-panel-head">
+            <span class="tvc-panel-title">Interactive 1-DOF Gimbal Simulator</span>
+            <button type="button" class="tvc-toggle-btn active" id="tvcAutoBtn">Auto-Stabilize</button>
+          </div>
+          <div class="tvc-svg-stage">
+            <svg viewBox="0 0 320 230" id="tvcRigSvg" aria-label="Interactive 1-DOF Gimbal Thrust Vectoring Diagram">
+              <defs>
+                <pattern id="tvcgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+                  <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(92,168,255,0.10)" stroke-width="0.6"/>
+                </pattern>
+                <marker id="thrustArrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 0 L 10 5 L 0 10 z" fill="#f28c38"/>
+                </marker>
+              </defs>
+              <rect width="320" height="230" fill="url(#tvcgrid)"/>
+              <line x1="160" y1="16" x2="160" y2="214" stroke="rgba(238,242,246,0.22)" stroke-dasharray="5 4" stroke-width="1"/>
+              <text x="166" y="28" fill="rgba(238,242,246,0.55)" font-size="8" font-family="JetBrains Mono,monospace">VERTICAL REF (θ = 0°)</text>
+              <!-- Pivot mount -->
+              <rect x="132" y="18" width="56" height="8" rx="2" fill="#2b3a4f" stroke="#5ca8ff" stroke-width="1"/>
+              <g id="tvcBodyGroup" transform="rotate(12 160 72)">
+                <!-- Airframe tube -->
+                <rect x="142" y="42" width="36" height="106" rx="5" fill="#182638" stroke="#7bb9ff" stroke-width="1.8"/>
+                <rect x="147" y="54" width="26" height="16" rx="2" fill="#0d4f82" stroke="#5ca8ff" stroke-width="1"/>
+                <text x="160" y="65" fill="#eef2f6" font-size="6.8" text-anchor="middle" font-family="JetBrains Mono,monospace">IMU/PID</text>
+                <!-- Gimbal pivot ring -->
+                <circle cx="160" cy="148" r="10" fill="#0d1624" stroke="#f28c38" stroke-width="1.8"/>
+                <g id="tvcNozzleGroup" transform="rotate(-7.2 160 148)">
+                  <!-- Ducted thruster shroud -->
+                  <path d="M144 150 L176 150 L171 174 L149 174 Z" fill="#223247" stroke="#eef2f6" stroke-width="1.5"/>
+                  <line x1="160" y1="174" x2="160" y2="212" stroke="#f28c38" stroke-width="3" marker-end="url(#thrustArrow)"/>
+                </g>
+              </g>
+              <circle cx="160" cy="72" r="5" fill="#0d1624" stroke="#5ca8ff" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="tvc-controls">
+            <div class="tvc-slider-wrap">
+              <label for="tvcTiltSlider"><span>Body Tilt Disturbance (θ)</span><span id="tvcTiltVal">+12.0°</span></label>
+              <input type="range" id="tvcTiltSlider" min="-25" max="25" step="0.5" value="12">
+            </div>
+          </div>
+          <div class="tvc-readouts">
+            <div class="tvc-ro"><span class="tvc-ro-val" id="tvcRoTheta">+12.0°</span><span class="tvc-ro-lbl">Tilt θ</span></div>
+            <div class="tvc-ro"><span class="tvc-ro-val" id="tvcRoDelta">-7.2°</span><span class="tvc-ro-lbl">Gimbal δ</span></div>
+            <div class="tvc-ro"><span class="tvc-ro-val" id="tvcRoServo">82.8°</span><span class="tvc-ro-lbl">Servo Pos</span></div>
+          </div>
+        </div>
+
+        <div class="tvc-panel">
+          <div class="tvc-panel-head">
+            <span class="tvc-panel-title">Measured Bench Telemetry (θ vs Time)</span>
+            <div class="tvc-run-toggles" id="tvcRunToggles">
+              <button type="button" class="tvc-toggle-btn active" data-mode="both">Both</button>
+              <button type="button" class="tvc-toggle-btn" data-mode="dec23">Dec 23</button>
+              <button type="button" class="tvc-toggle-btn" data-mode="first">Initial</button>
+            </div>
+          </div>
+          <div class="tvc-chart-box">
+            <svg viewBox="0 0 460 220" id="tvcChartSvg" aria-label="Measured PID tilt angle comparison chart"></svg>
+            <div class="tvc-tooltip hidden" id="tvcTooltip"></div>
+          </div>
+          <div class="tvc-legend">
+            <span class="tvc-legend-item"><span class="tvc-swatch" style="background:#5ca8ff;"></span>Dec 23 · 1750 μs (RMS 8.31°, sat 1.7%)</span>
+            <span class="tvc-legend-item"><span class="tvc-swatch" style="background:#f28c38;"></span>Initial · 1900 μs (RMS 12.75°, sat 65.3%)</span>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function initTvcLab() {
+    cancelAnimationFrame(tvcSimAnim);
+    const slider = $('#tvcTiltSlider');
+    const bodyG = $('#tvcBodyGroup');
+    const nozG = $('#tvcNozzleGroup');
+    const autoBtn = $('#tvcAutoBtn');
+    if (!slider || !bodyG || !nozG) return;
+
+    const Kp = 0.60;
+    const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+
+    function updateRig(theta, deltaOverride) {
+      const delta = deltaOverride !== undefined ? deltaOverride : clamp(-Kp * theta, -20, 20);
+      const servo = 90 + delta;
+      bodyG.setAttribute('transform', `rotate(${theta.toFixed(2)} 160 72)`);
+      nozG.setAttribute('transform', `rotate(${delta.toFixed(2)} 160 148)`);
+      const fmt = (n) => `${n >= 0 ? '+' : ''}${n.toFixed(1)}°`;
+      $('#tvcTiltVal').textContent = fmt(theta);
+      $('#tvcRoTheta').textContent = fmt(theta);
+      $('#tvcRoDelta').textContent = fmt(delta);
+      $('#tvcRoServo').textContent = `${servo.toFixed(1)}°`;
+    }
+
+    slider.addEventListener('input', () => {
+      cancelAnimationFrame(tvcSimAnim);
+      updateRig(Number(slider.value));
+    });
+
+    autoBtn?.addEventListener('click', () => {
+      cancelAnimationFrame(tvcSimAnim);
+      let theta = Number(slider.value);
+      if (Math.abs(theta) < 1.5) theta = 18;
+      let omega = 0;
+      const dt = 0.02;
+      const step = () => {
+        const u = clamp(-Kp * theta - 0.40 * omega, -20, 20);
+        const alpha = 14.5 * u - 3.2 * theta - 1.15 * omega;
+        omega += alpha * dt;
+        theta += omega * dt;
+        slider.value = clamp(theta, -25, 25).toFixed(1);
+        updateRig(theta, u);
+        if (Math.abs(theta) > 0.15 || Math.abs(omega) > 0.25) {
+          tvcSimAnim = requestAnimationFrame(step);
+        } else {
+          updateRig(0, 0);
+          slider.value = '0';
+        }
+      };
+      tvcSimAnim = requestAnimationFrame(step);
+    });
+
+    updateRig(Number(slider.value));
+
+    // Draw interactive telemetry chart
+    const svg = $('#tvcChartSvg');
+    const tip = $('#tvcTooltip');
+    const runs = TVC_TELEMETRY.runs || [];
+    if (!svg || !runs.length) return;
+
+    const W = 460, H = 220, PL = 38, PR = 14, PT = 14, PB = 28;
+    const cw = W - PL - PR;
+    const ch = H - PT - PB;
+    const maxT = Math.max(...runs.flatMap((r) => r.points.map((p) => p.t)), 60);
+    const minY = -28, maxY = 18;
+    const sx = (t) => PL + (t / maxT) * cw;
+    const sy = (a) => PT + ((maxY - a) / (maxY - minY)) * ch;
+
+    function renderChart(mode) {
+      let html = '';
+      // Grid lines
+      [-20, -10, 0, 10].forEach((yVal) => {
+        const y = sy(yVal);
+        html += `<line x1="${PL}" y1="${y}" x2="${W - PR}" y2="${y}" stroke="${yVal === 0 ? 'rgba(238,242,246,0.42)' : 'rgba(92,168,255,0.14)'}" stroke-dasharray="${yVal === 0 ? '4 3' : ''}" stroke-width="1"/>`;
+        html += `<text x="${PL - 6}" y="${y + 3}" fill="#8494a7" font-size="8" text-anchor="end" font-family="JetBrains Mono,monospace">${yVal}°</text>`;
+      });
+      [0, 15, 30, 45, 60].forEach((tVal) => {
+        const x = sx(tVal);
+        html += `<line x1="${x}" y1="${PT}" x2="${x}" y2="${H - PB}" stroke="rgba(92,168,255,0.1)" stroke-width="1"/>`;
+        html += `<text x="${x}" y="${H - 10}" fill="#8494a7" font-size="8" text-anchor="middle" font-family="JetBrains Mono,monospace">${tVal}s</text>`;
+      });
+
+      runs.forEach((run) => {
+        if (mode !== 'both' && mode !== run.id) return;
+        const color = run.id === 'dec23' ? '#5ca8ff' : '#f28c38';
+        const d = run.points.map((pt, i) => `${i === 0 ? 'M' : 'L'}${sx(pt.t).toFixed(1)},${sy(pt.ang).toFixed(1)}`).join(' ');
+        html += `<path d="${d}" fill="none" stroke="${color}" stroke-width="1.9" stroke-linejoin="round" opacity="${mode === 'both' && run.id === 'first' ? '0.88' : '1'}"/>`;
+      });
+
+      html += `<line id="tvcCrosshair" x1="0" y1="${PT}" x2="0" y2="${H - PB}" stroke="rgba(255,255,255,0.35)" stroke-dasharray="3 2" visibility="hidden"/>`;
+      svg.innerHTML = html;
+    }
+
+    let chartMode = 'both';
+    renderChart(chartMode);
+
+    $('#tvcRunToggles')?.querySelectorAll('.tvc-toggle-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        $('#tvcRunToggles').querySelectorAll('.tvc-toggle-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        chartMode = btn.dataset.mode;
+        renderChart(chartMode);
+      });
+    });
+
+    svg.addEventListener('mousemove', (e) => {
+      const rect = svg.getBoundingClientRect();
+      const xSvg = ((e.clientX - rect.left) / rect.width) * W;
+      const t = clamp(((xSvg - PL) / cw) * maxT, 0, maxT);
+      const chLine = $('#tvcCrosshair');
+      if (chLine) {
+        chLine.setAttribute('x1', sx(t).toFixed(1));
+        chLine.setAttribute('x2', sx(t).toFixed(1));
+        chLine.setAttribute('visibility', 'visible');
+      }
+      const lines = [`t = ${t.toFixed(1)} s`];
+      runs.forEach((run) => {
+        if (chartMode !== 'both' && chartMode !== run.id) return;
+        const closest = run.points.reduce((best, p) => Math.abs(p.t - t) < Math.abs(best.t - t) ? p : best, run.points[0]);
+        if (closest && Math.abs(closest.t - t) < 3.0) {
+          lines.push(`${run.id === 'dec23' ? 'Dec 23' : 'Initial'}: θ=${closest.ang.toFixed(1)}° | u=${closest.u.toFixed(1)}°`);
+        }
+      });
+      tip.innerHTML = lines.join('<br>');
+      tip.classList.remove('hidden');
+    });
+    svg.addEventListener('mouseleave', () => {
+      const chLine = $('#tvcCrosshair');
+      if (chLine) chLine.setAttribute('visibility', 'hidden');
+      tip.classList.add('hidden');
+    });
+  }
+
   function closeProjectModal() {
+    cancelAnimationFrame(tvcSimAnim);
     $('#projectModal').classList.add('hidden');
     document.body.classList.remove('modal-open');
     currentProjectId = null;
@@ -819,11 +1214,15 @@
   initTheme();
   initNav();
   initShowcase();
+  initCounters();
+  renderVisualMarquee();
+  renderFlagshipSpotlight();
   renderDisciplineFilters();
   renderProjectsGrid();
   initProjectControls();
   initArchiveControls();
   renderToolkit();
+  observeReveals();
   initModal();
   initLightbox();
   initKeyboard();

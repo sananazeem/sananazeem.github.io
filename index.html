@@ -7,7 +7,7 @@
   <meta name="description" content="Mechanical Engineering portfolio of Muhammad Sanan Azeem, SMME, National University of Sciences and Technology (NUST), Islamabad. CAD, FEA, CFD, Thermal-Fluids, Autonomous Systems & Control.">
   <meta name="author" content="Muhammad Sanan Azeem">
   <meta property="og:title" content="Muhammad Sanan Azeem — Mechanical Engineering Portfolio">
-  <meta property="og:description" content="16 engineering projects and 201 technical visuals across Aerospace, Autonomous Underwater Vehicles, Thermal-Fluids, FEA/CFD, Controls, and Machine Design.">
+  <meta property="og:description" content="8 focused engineering projects and 178 technical visuals featuring Team Salam AUV, AeroQuest Dart UAV, 1-DOF Gimbal TVC Rig, CFD/FEA, and Thermal-Fluids.">
   <meta property="og:type" content="website">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,6 +31,7 @@
 
       <nav class="nav-links" id="navLinks" aria-label="Primary">
         <a href="#overview" class="nav-link active">Overview</a>
+        <a href="#flagship" class="nav-link">Flagship</a>
         <a href="#projects" class="nav-link">Projects</a>
         <a href="#gallery" class="nav-link">Archive</a>
         <a href="#capabilities" class="nav-link">Toolkit</a>
@@ -68,8 +69,9 @@
 
           <p class="hero-lead">
             Mechanical Engineering student at the <strong>National University of Sciences and Technology (NUST), Islamabad</strong>,
-            from <strong>Sheikhupura District, Punjab, Pakistan</strong>. Designing, simulating, and fabricating systems across
-            aerospace structures, autonomous underwater vehicles, thermal-fluid energy cycles, closed-loop thrust vectoring control, and machine design.
+            from <strong>Sheikhupura District, Punjab, Pakistan</strong>. Focused on building and validating real hardware across
+            <strong>autonomous underwater vehicles (AUV)</strong>, <strong>fixed-wing UAVs (AeroQuest)</strong>, and
+            <strong>1-DOF gimbal thrust vectoring control (TVC)</strong>, alongside compressible flow, CFD/FEA, and thermal power cycles.
           </p>
 
           <div class="hero-meta-row">
@@ -88,8 +90,8 @@
           </div>
 
           <div class="hero-cta">
-            <a href="#projects" class="btn btn-primary">
-              Explore 16 Projects
+            <a href="#flagship" class="btn btn-primary">
+              Explore Flagship Rigs
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
             <a href="#gallery" class="btn btn-secondary">Browse Visual Archive</a>
@@ -111,11 +113,12 @@
             <h2 id="showcaseTitle">Team Salam 6-Thruster AUV</h2>
             <p id="showcaseSub">Fabricated waterproof hull, acrylic camera dome, NCNN/OpenCV gate navigation FSM, Gazebo &amp; Simulink 6-DOF control.</p>
           </div>
+          <div class="showcase-progress" aria-hidden="true"><span id="showcaseProgressBar"></span></div>
           <div class="showcase-tabs" role="tablist" aria-label="Select featured showcase">
             <button type="button" class="showcase-tab active" data-index="0" role="tab" aria-selected="true">01 AUV</button>
-            <button type="button" class="showcase-tab" data-index="1" role="tab" aria-selected="false">02 UAS FEA</button>
-            <button type="button" class="showcase-tab" data-index="2" role="tab" aria-selected="false">03 CFD Nozzle</button>
-            <button type="button" class="showcase-tab" data-index="3" role="tab" aria-selected="false">04 D2C-L2A</button>
+            <button type="button" class="showcase-tab" data-index="1" role="tab" aria-selected="false">02 AeroQuest</button>
+            <button type="button" class="showcase-tab" data-index="2" role="tab" aria-selected="false">03 1-DOF TVC</button>
+            <button type="button" class="showcase-tab" data-index="3" role="tab" aria-selected="false">04 C-D Nozzle</button>
           </div>
         </aside>
       </div>
@@ -124,47 +127,69 @@
       <div class="container">
         <div class="stats-strip" role="list" aria-label="Portfolio summary metrics">
           <div class="stat-cell" role="listitem">
-            <span class="stat-value">16</span>
-            <span class="stat-label">Engineering Projects</span>
+            <span class="stat-value" data-count="8">8</span>
+            <span class="stat-label">Curated Projects</span>
           </div>
           <div class="stat-cell" role="listitem">
-            <span class="stat-value" id="statImageCount">201</span>
+            <span class="stat-value" id="statImageCount" data-count="178">178</span>
             <span class="stat-label">Technical Visuals &amp; Renders</span>
           </div>
           <div class="stat-cell" role="listitem">
-            <span class="stat-value">5</span>
-            <span class="stat-label">Competitions &amp; Grants</span>
+            <span class="stat-value" data-count="3">3</span>
+            <span class="stat-label">Pinned Flagship Hardware Rigs</span>
           </div>
           <div class="stat-cell" role="listitem">
-            <span class="stat-value">10+</span>
+            <span class="stat-value" data-count="10" data-suffix="+">10+</span>
             <span class="stat-label">CAD / CAE / Code Platforms</span>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- Dynamic Visual Highlight Filmstrip -->
+    <div class="visual-marquee" aria-label="Hardware and simulation visual reel">
+      <div class="marquee-track" id="visualMarqueeTrack"></div>
+    </div>
+
+    <!-- Pinned Flagship Spotlight -->
+    <section class="section section-flagship" id="flagship">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-index">00 / PINNED FLAGSHIP SYSTEMS</span>
+            <h2 class="section-title">Primary Engineering Focus</h2>
+            <p class="section-desc">
+              My three core hands-on systems—spanning underwater robotics, fixed-wing aerodynamics, and real-time single-axis thrust vectoring control.
+              Select any card to inspect full telemetry, CAD, code, and interactive plots.
+            </p>
+          </div>
+        </div>
+        <div class="flagship-grid" id="flagshipGrid"></div>
+      </div>
+    </section>
+
     <!-- Projects Directory -->
-    <section class="section" id="projects">
+    <section class="section section-alt" id="projects">
       <div class="container">
         <div class="section-head">
           <div>
             <span class="section-index">01 / PROJECT INDEX</span>
-            <h2 class="section-title">Engineering Portfolio</h2>
+            <h2 class="section-title">Complete Curated Portfolio</h2>
             <p class="section-desc">
-              Every project from the workspace—documented with verified analytical calculations, simulation setups,
+              All 8 selected projects—documented with verified analytical calculations, simulation setups,
               design trade-offs, hardware telemetry, and complete visual galleries. Select any card to inspect the full case study.
             </p>
           </div>
           <div class="search-wrap">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-            <input type="search" id="projectSearch" placeholder="Search tools, equations, topics (e.g. LQR, ANSYS, Brayton)..." aria-label="Search projects">
+            <input type="search" id="projectSearch" placeholder="Search tools, equations, topics (e.g. LQR, AUV, AeroQuest, Brayton)..." aria-label="Search projects">
           </div>
         </div>
 
         <div class="filter-bar" id="disciplineFilters" role="tablist" aria-label="Filter projects by discipline"></div>
 
         <div class="results-meta">
-          <span class="mono-label" id="resultsCount">Showing 16 of 16 projects</span>
+          <span class="mono-label" id="resultsCount">Showing 8 of 8 projects</span>
           <button type="button" class="text-btn hidden" id="clearFiltersBtn">Reset filters</button>
         </div>
 
@@ -173,15 +198,15 @@
     </section>
 
     <!-- Global Visual Archive -->
-    <section class="section section-alt" id="gallery">
+    <section class="section" id="gallery">
       <div class="container">
         <div class="section-head">
           <div>
             <span class="section-index">02 / VISUAL ARCHIVE</span>
             <h2 class="section-title">Complete Picture &amp; Plot Library</h2>
             <p class="section-desc">
-              Browse all <span id="archiveTotalInline">201</span> curated hardware photographs, SolidWorks assemblies, orthographic drawings,
-              ANSYS &amp; SimScale contours, MATLAB plots, EES T-s diagrams, and P&amp;ID schematics in one filterable archive.
+              Browse all <span id="archiveTotalInline">178</span> curated hardware photographs, SolidWorks assemblies, orthographic drawings,
+              ANSYS &amp; SimScale contours, MATLAB plots, EES T-s diagrams, and control telemetry plots in one filterable archive.
             </p>
           </div>
         </div>
@@ -195,7 +220,7 @@
               <option value="all">All Projects with Visuals</option>
             </select>
           </label>
-          <span class="mono-label" id="archiveCount">Showing 24 of 201 visuals</span>
+          <span class="mono-label" id="archiveCount">Showing 24 of 178 visuals</span>
         </div>
 
         <div class="archive-grid" id="archiveGrid"></div>
@@ -208,7 +233,7 @@
     </section>
 
     <!-- Technical Toolkit / Capabilities -->
-    <section class="section" id="capabilities">
+    <section class="section section-alt" id="capabilities">
       <div class="container">
         <div class="section-head">
           <div>
@@ -240,10 +265,10 @@
             <div class="profile-col">
               <h3 class="mini-heading">Core Focus Areas</h3>
               <ul class="detail-list">
-                <li><strong>Aero &amp; Marine Design:</strong> Fixed-wing UAVs, hybrid wings, XFLR5 stability, 6-thruster AUV hulls, IP68 waterproofing.</li>
-                <li><strong>Thermal-Fluid Systems:</strong> Direct-to-Chip (D2C) liquid cooling, ASHRAE TC 9.9, Brayton power cycles (EES), C-D nozzle shock gas dynamics (MATLAB).</li>
-                <li><strong>Structures &amp; Machine Design:</strong> Static structural/modal FEA, buckling (Euler/Rankine), bolted slip-critical joints (EN 1993-1-8, RCSC), weld fatigue (Shigley/Khurmi).</li>
-                <li><strong>Controls &amp; Embedded:</strong> LQR state-feedback design, Simulink nonlinear plants, Arduino/IMU complementary filtering, OpenCV/NCNN/PyMAVLink.</li>
+                <li><strong>Autonomous Underwater Robotics (AUV):</strong> 6-thruster hulls, IP68 acrylic-dome waterproofing, buoyancy sizing, Gazebo &amp; NCNN/OpenCV gate navigation.</li>
+                <li><strong>Fixed-Wing UAVs (AeroQuest &amp; UAS):</strong> Tapered wing sizing, XFLR5 stability, SimScale/ANSYS CFD lift-drag sweeps, and structural load validation.</li>
+                <li><strong>1-DOF Thrust Vectoring Control (TVC):</strong> 50 Hz Arduino PID/LQR/LQI firmware, complementary IMU filtering, Python serial-to-Excel DAQ &amp; Simulink nonlinear plants.</li>
+                <li><strong>Thermal-Fluids &amp; Structures:</strong> Brayton power cycles (EES), C-D nozzle shock gas dynamics (MATLAB), storm-surge barrier design &amp; rainwater hydraulics.</li>
               </ul>
             </div>
           </div>
@@ -252,7 +277,7 @@
     </section>
 
     <!-- Contact Section -->
-    <section class="section section-alt" id="contact">
+    <section class="section" id="contact">
       <div class="container">
         <div class="section-head">
           <div>
@@ -352,7 +377,8 @@
         <div class="mono-label muted">Mechanical Engineering · SMME, NUST Islamabad · Sheikhupura District, Punjab</div>
       </div>
       <div class="footer-links">
-        <a href="#projects">Projects (16)</a>
+        <a href="#flagship">Flagship (3)</a>
+        <a href="#projects">Projects (8)</a>
         <a href="#gallery">Visual Archive</a>
         <a href="https://github.com/sananazeem" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         <a href="#top">Back to top ↑</a>

@@ -1,4 +1,4 @@
-// Auto-generated from verified workspace files & image-manifest.json
+// Curated portfolio data — 8 focused projects (3 pinned flagships: AUV, AeroQuest, 1-DOF TVC)
 window.PORTFOLIO_PROFILE = {
   "name": "Muhammad Sanan Azeem",
   "role": "Mechanical Engineering Student",
@@ -15,35 +15,35 @@ window.PORTFOLIO_PROFILE = {
 window.PORTFOLIO_SHOWCASE = [
   {
     "projectId": "team-salam-auv",
-    "code": "FIG 01 · SAVD-2026",
+    "code": "PINNED 01 · SAVD-2026",
     "discipline": "MARINE & ROBOTICS",
     "img": "assets/images/team-salam-auv/actual-model.webp",
     "title": "Team Salam 6-Thruster AUV",
     "sub": "Fabricated waterproof hull, acrylic camera dome, NCNN/OpenCV gate navigation FSM, Gazebo & Simulink 6-DOF control."
   },
   {
-    "projectId": "uas-challenge",
-    "code": "FIG 02 · ANSYS-2025-R2",
-    "discipline": "AEROSPACE & FEA",
-    "img": "assets/images/uas-challenge/mtow2d.webp",
-    "title": "IMechE UAS Challenge Airframe FEA",
-    "sub": "3.0 kg MTOW Cargobatic UAV validated across 7 load cases — 2.09 mm max deflection, FOS = 1.90, 3.8–5.2% vs. hand calc."
+    "projectId": "aeroquest-dart",
+    "code": "PINNED 02 · AERO-UAV",
+    "discipline": "AEROSPACE & UAV",
+    "img": "assets/images/aeroquest-dart/pressure-on-plane.webp",
+    "title": "AeroQuest Dart Fixed-Wing UAV",
+    "sub": "Aerodynamic airfoil sizing, SolidWorks assembly, SimScale/ANSYS CFD lift-drag sweeps, and structural validation."
+  },
+  {
+    "projectId": "tvc-gimbal",
+    "code": "PINNED 03 · 1-DOF TVC",
+    "discipline": "CONTROLS & EMBEDDED",
+    "img": "assets/images/tvc-gimbal/tvc-rig-front-prototype.webp",
+    "title": "1-DOF Gimbal TVC Rig",
+    "sub": "50 Hz Arduino PID / LQR / LQI thrust vectoring stand — RMS error 12.75° → 8.31° and saturation cut 65.3% → 1.7%."
   },
   {
     "projectId": "cd-nozzle-matlab",
-    "code": "FIG 03 · MATLAB-CFD",
+    "code": "FIG 04 · MATLAB-CFD",
     "discipline": "COMPRESSIBLE FLOW",
     "img": "assets/images/cd-nozzle-matlab/oblique-shock-wave.webp",
     "title": "C-D Nozzle & Oblique Shock Solver",
     "sub": "Newton-Raphson & Lagrange solver (avg 6.3 iters/node) capturing normal shocks, Prandtl-Meyer fans & oblique shocks (< 10⁻⁸ error)."
-  },
-  {
-    "projectId": "d2c-l2a-rig",
-    "code": "FIG 04 · ASHRAE-GRANT",
-    "discipline": "THERMAL & FLUIDS",
-    "img": "assets/images/d2c-l2a-rig/dtc-rig-assembly.webp",
-    "title": "D2C-L2A Liquid-Cooling Training Rig",
-    "sub": "1.0 kW PG-25 closed-loop laboratory unit with interchangeable 2×500 W TTVs & server cassette — $3,840 ASHRAE grant package."
   }
 ];
 
@@ -52,11 +52,11 @@ window.PORTFOLIO_TOOLKIT = [
     "title": "CAD & Engineering Drafting",
     "code": "CAT-01",
     "items": [
-      "SolidWorks (Parts, Assemblies, Weldments, Motion)",
+      "SolidWorks (Parts, Assemblies, Motion Studies)",
       "Third-Angle Orthographic A3 Drawings",
       "CATIA (.CATPart) & Fusion 360 Workflows",
       "STEP / IGES Neutral CAD-to-CAE Exchange",
-      "draw.io Preliminary P&ID & ISA-5.1 Tagging"
+      "3D-Printed Ducts, Gimbal Rings & Mounts"
     ]
   },
   {
@@ -67,7 +67,7 @@ window.PORTFOLIO_TOOLKIT = [
       "ANSYS Fluent & SolidWorks Flow Simulation",
       "SimScale Incompressible CFD & XPS Foam FEA",
       "XFLR5 & JavaFoil (Airfoil Polars & Stability)",
-      "EES (Brayton Cycles), MathCAD, CalculiX & Gazebo"
+      "EES (Brayton Cycles), MathCAD & Gazebo"
     ]
   },
   {
@@ -78,21 +78,23 @@ window.PORTFOLIO_TOOLKIT = [
       "Numerical Methods (Newton-Raphson, Lagrange)",
       "Python (OpenCV, NCNN, PyMAVLink, openpyxl DAQ)",
       "Arduino / C++ (MPU-6050, GY-87, ESC, MG90S)",
-      "ESP32-S3, Raspberry Pi Pico W & Proteus"
+      "1-DOF TVC PID / LQR / LQI Real-Time Firmware"
     ]
   },
   {
-    "title": "Fabrication & Standards",
+    "title": "Fabrication & Validation",
     "code": "CAT-04",
     "items": [
       "3D Printing (PETG/PLA) & Foam/Carbon Airframes",
       "IP68 Hulls, O-Ring Seals & Epoxy Waterproofing",
-      "Shigley's & Khurmi & Gupta Machine Design",
-      "EN 1993-1-8, RCSC & EN 10025-2 Joint Checks",
-      "ASHRAE TC 9.9 Thermal Guidelines & LaTeX Reports"
+      "50 Hz Serial-to-Excel Telemetry Benchmarking",
+      "Wind-Tunnel / Static Thrust Rig Instrumentation",
+      "Technical LaTeX Reports & Design Reviews"
     ]
   }
 ];
+
+window.TVC_TELEMETRY = {"runs":[{"id":"dec23","label":"Dec 23 PID Run (1750 μs)","shortLabel":"Dec 23 · 1750 μs","rows":3029,"duration":"60.57 s","rms":"8.31°","mean":"−2.50°","sat":"1.7%","color":"accent","points":[{"t":0.0,"ang":-0.03,"u":-0.08,"srv":90.08},{"t":0.5,"ang":-0.58,"u":0.22,"srv":89.78},{"t":1.0,"ang":-1.22,"u":1.41,"srv":88.59},{"t":1.5,"ang":-1.52,"u":2.07,"srv":87.93},{"t":2.0,"ang":-3.72,"u":3.05,"srv":86.95},{"t":2.5,"ang":-7.32,"u":7.99,"srv":82.01},{"t":3.0,"ang":-10.24,"u":9.64,"srv":80.36},{"t":3.5,"ang":-10.93,"u":3.64,"srv":86.36},{"t":4.0,"ang":-5.64,"u":-1.68,"srv":91.68},{"t":4.5,"ang":2.53,"u":-8.06,"srv":98.06},{"t":5.0,"ang":4.06,"u":7.03,"srv":82.97},{"t":5.5,"ang":-13.01,"u":10.04,"srv":79.96},{"t":6.0,"ang":-3.8,"u":-2.58,"srv":92.58},{"t":6.5,"ang":-0.53,"u":4.37,"srv":85.63},{"t":7.0,"ang":-11.48,"u":7.34,"srv":82.66},{"t":7.5,"ang":-13.83,"u":8.61,"srv":81.39},{"t":8.0,"ang":-14.61,"u":10.1,"srv":79.9},{"t":8.5,"ang":-17.42,"u":8.71,"srv":81.29},{"t":9.0,"ang":-12.62,"u":5.05,"srv":84.95},{"t":9.5,"ang":-5.55,"u":-4.83,"srv":94.83},{"t":10.0,"ang":10.92,"u":-20.0,"srv":110.0},{"t":10.5,"ang":5.31,"u":3.01,"srv":86.99},{"t":11.0,"ang":-10.8,"u":18.14,"srv":71.86},{"t":11.5,"ang":-12.48,"u":8.43,"srv":81.57},{"t":12.0,"ang":-7.67,"u":0.2,"srv":89.8},{"t":12.5,"ang":-3.15,"u":-3.37,"srv":93.37},{"t":13.0,"ang":5.65,"u":-8.78,"srv":98.78},{"t":13.5,"ang":1.88,"u":11.55,"srv":78.45},{"t":14.0,"ang":-10.61,"u":6.48,"srv":83.52},{"t":14.5,"ang":-1.29,"u":-8.24,"srv":98.24},{"t":15.0,"ang":9.05,"u":-14.37,"srv":104.37},{"t":15.5,"ang":1.02,"u":13.74,"srv":76.26},{"t":16.0,"ang":-12.87,"u":7.88,"srv":82.12},{"t":16.5,"ang":-4.34,"u":-2.46,"srv":92.46},{"t":17.0,"ang":1.86,"u":-7.2,"srv":97.2},{"t":17.5,"ang":10.5,"u":-11.57,"srv":101.57},{"t":18.0,"ang":5.41,"u":6.42,"srv":83.58},{"t":18.5,"ang":-10.37,"u":17.98,"srv":72.02},{"t":19.0,"ang":-16.19,"u":9.63,"srv":80.37},{"t":19.5,"ang":-7.25,"u":-0.81,"srv":90.81},{"t":20.0,"ang":-0.81,"u":-6.52,"srv":96.52},{"t":20.5,"ang":10.66,"u":-3.71,"srv":93.71},{"t":21.0,"ang":-1.84,"u":14.37,"srv":75.63},{"t":21.5,"ang":-11.89,"u":9.19,"srv":80.81},{"t":22.0,"ang":-16.32,"u":12.51,"srv":77.49},{"t":22.5,"ang":-11.72,"u":-3.48,"srv":93.48},{"t":23.0,"ang":-0.43,"u":-8.06,"srv":98.06},{"t":23.5,"ang":9.43,"u":1.25,"srv":88.75},{"t":24.0,"ang":-5.02,"u":19.3,"srv":70.7},{"t":24.5,"ang":-11.92,"u":7.69,"srv":82.31},{"t":25.0,"ang":-2.61,"u":-7.74,"srv":97.74},{"t":25.5,"ang":6.71,"u":-9.11,"srv":99.11},{"t":26.0,"ang":6.02,"u":-3.06,"srv":93.06},{"t":26.5,"ang":1.58,"u":15.64,"srv":74.36},{"t":27.0,"ang":-12.81,"u":5.84,"srv":84.16},{"t":27.5,"ang":-2.56,"u":-10.66,"srv":100.66},{"t":28.0,"ang":10.98,"u":-2.61,"srv":92.61},{"t":28.5,"ang":-0.71,"u":14.27,"srv":75.73},{"t":29.0,"ang":-12.28,"u":8.27,"srv":81.73},{"t":29.5,"ang":-4.01,"u":-4.86,"srv":94.86},{"t":30.0,"ang":2.48,"u":-7.06,"srv":97.06},{"t":30.5,"ang":9.81,"u":-8.52,"srv":98.52},{"t":31.0,"ang":1.51,"u":11.78,"srv":78.22},{"t":31.5,"ang":-10.71,"u":7.07,"srv":82.93},{"t":32.0,"ang":-3.08,"u":-7.1,"srv":97.1},{"t":32.5,"ang":3.16,"u":-2.74,"srv":92.74},{"t":33.0,"ang":2.16,"u":4.59,"srv":85.41},{"t":33.5,"ang":-10.32,"u":9.17,"srv":80.83},{"t":34.0,"ang":-7.08,"u":-2.64,"srv":92.64},{"t":34.5,"ang":3.23,"u":-6.74,"srv":96.74},{"t":35.0,"ang":3.06,"u":3.34,"srv":86.66},{"t":35.5,"ang":-9.61,"u":11.54,"srv":78.46},{"t":36.0,"ang":-5.55,"u":-1.85,"srv":91.85},{"t":36.51,"ang":0.45,"u":-4.6,"srv":94.6},{"t":37.0,"ang":4.45,"u":-4.26,"srv":94.26},{"t":37.5,"ang":-3.73,"u":16.88,"srv":73.12},{"t":38.01,"ang":-11.4,"u":1.35,"srv":88.65},{"t":38.51,"ang":-0.56,"u":-6.32,"srv":96.32},{"t":39.0,"ang":0.58,"u":9.49,"srv":80.51},{"t":39.51,"ang":-16.0,"u":8.13,"srv":81.87},{"t":40.01,"ang":-12.94,"u":8.05,"srv":81.95},{"t":40.5,"ang":-11.43,"u":6.02,"srv":83.98},{"t":41.01,"ang":-10.64,"u":5.52,"srv":84.48},{"t":41.51,"ang":-8.08,"u":3.75,"srv":86.25},{"t":42.01,"ang":-8.22,"u":4.94,"srv":85.06},{"t":42.51,"ang":-7.74,"u":2.96,"srv":87.04},{"t":43.01,"ang":-4.98,"u":2.89,"srv":87.11},{"t":43.51,"ang":-4.86,"u":1.97,"srv":88.03},{"t":44.01,"ang":-5.04,"u":3.41,"srv":86.59},{"t":44.51,"ang":1.58,"u":-12.39,"srv":102.39},{"t":45.01,"ang":7.17,"u":-3.96,"srv":93.96},{"t":45.51,"ang":6.92,"u":-3.99,"srv":93.99},{"t":46.01,"ang":-0.93,"u":12.26,"srv":77.74},{"t":46.51,"ang":-7.64,"u":1.12,"srv":88.88},{"t":47.01,"ang":-7.89,"u":8.1,"srv":81.9},{"t":47.51,"ang":-16.66,"u":20.0,"srv":70.0},{"t":48.01,"ang":-18.57,"u":8.86,"srv":81.14},{"t":48.51,"ang":-12.51,"u":5.64,"srv":84.36},{"t":49.01,"ang":-7.6,"u":-0.41,"srv":90.41},{"t":49.51,"ang":-3.29,"u":-1.03,"srv":91.03},{"t":50.01,"ang":4.15,"u":-8.6,"srv":98.6},{"t":50.51,"ang":4.67,"u":-2.7,"srv":92.7},{"t":51.01,"ang":4.22,"u":-1.81,"srv":91.81},{"t":51.51,"ang":-4.17,"u":15.6,"srv":74.4},{"t":52.01,"ang":-9.57,"u":5.17,"srv":84.83},{"t":52.51,"ang":-6.38,"u":-5.52,"srv":95.52},{"t":53.01,"ang":4.74,"u":-9.24,"srv":99.24},{"t":53.51,"ang":8.7,"u":-4.65,"srv":94.65},{"t":54.01,"ang":8.81,"u":-5.19,"srv":95.19},{"t":54.51,"ang":8.4,"u":-4.96,"srv":94.96},{"t":55.01,"ang":8.46,"u":-4.99,"srv":94.99},{"t":55.51,"ang":8.4,"u":-4.92,"srv":94.92},{"t":56.01,"ang":8.37,"u":-4.91,"srv":94.91},{"t":56.51,"ang":8.27,"u":-4.69,"srv":94.69},{"t":57.01,"ang":8.23,"u":-4.82,"srv":94.82},{"t":57.51,"ang":8.13,"u":-4.7,"srv":94.7},{"t":58.01,"ang":8.08,"u":-4.66,"srv":94.66},{"t":58.51,"ang":8.01,"u":-4.62,"srv":94.62},{"t":59.01,"ang":7.99,"u":-4.71,"srv":94.71},{"t":59.51,"ang":8.03,"u":-4.73,"srv":94.73},{"t":60.01,"ang":1.19,"u":11.23,"srv":78.77},{"t":60.51,"ang":-8.35,"u":3.6,"srv":86.4},{"t":60.57,"ang":-7.76,"u":2.09,"srv":87.91}]},{"id":"first","label":"Initial PID Run (1900 μs)","shortLabel":"Initial · 1900 μs","rows":1579,"duration":"31.56 s","rms":"12.75°","mean":"−11.62°","sat":"65.3%","color":"signal","points":[{"t":0.0,"ang":-0.05,"u":0.1},{"t":0.26,"ang":-0.29,"u":0.5},{"t":0.52,"ang":0.08,"u":-0.16},{"t":0.78,"ang":-0.25,"u":0.43},{"t":1.04,"ang":-0.12,"u":-0.01},{"t":1.3,"ang":-0.15,"u":-0.13},{"t":1.56,"ang":-0.26,"u":0.01},{"t":1.82,"ang":-0.24,"u":0.13},{"t":2.08,"ang":-0.23,"u":0.02},{"t":2.34,"ang":0.02,"u":-0.27},{"t":2.6,"ang":-1.1,"u":1.6},{"t":2.86,"ang":-3.1,"u":4.61},{"t":3.12,"ang":-4.99,"u":8.72},{"t":3.38,"ang":-9.07,"u":11.67},{"t":3.64,"ang":-10.49,"u":8.16},{"t":3.9,"ang":-10.87,"u":9.79},{"t":4.16,"ang":-11.15,"u":10.92},{"t":4.42,"ang":-11.87,"u":10.31},{"t":4.68,"ang":-10.27,"u":7.81},{"t":4.94,"ang":-9.16,"u":10.67},{"t":5.2,"ang":-8.33,"u":9.69},{"t":5.46,"ang":-8.69,"u":12.17},{"t":5.72,"ang":-7.57,"u":7.24},{"t":5.98,"ang":-7.3,"u":16.26},{"t":6.24,"ang":-12.56,"u":20.0},{"t":6.5,"ang":-15.41,"u":20.0},{"t":6.76,"ang":-17.4,"u":20.0},{"t":7.02,"ang":-17.34,"u":18.03},{"t":7.28,"ang":-15.81,"u":17.25},{"t":7.54,"ang":-13.76,"u":16.31},{"t":7.8,"ang":-12.16,"u":18.19},{"t":8.06,"ang":-11.89,"u":19.38},{"t":8.32,"ang":-12.32,"u":19.31},{"t":8.58,"ang":-10.46,"u":17.42},{"t":8.84,"ang":-10.03,"u":20.0},{"t":9.1,"ang":-11.0,"u":20.0},{"t":9.36,"ang":-13.33,"u":20.0},{"t":9.62,"ang":-13.79,"u":20.0},{"t":9.88,"ang":-15.31,"u":20.0},{"t":10.14,"ang":-15.89,"u":20.0},{"t":10.4,"ang":-15.43,"u":20.0},{"t":10.66,"ang":-14.84,"u":20.0},{"t":10.92,"ang":-14.56,"u":20.0},{"t":11.18,"ang":-14.58,"u":20.0},{"t":11.44,"ang":-14.05,"u":20.0},{"t":11.7,"ang":-12.26,"u":18.03},{"t":11.96,"ang":-9.87,"u":18.64},{"t":12.22,"ang":-9.38,"u":19.67},{"t":12.48,"ang":-8.13,"u":18.2},{"t":12.74,"ang":-6.55,"u":16.51},{"t":13.0,"ang":-5.59,"u":16.91},{"t":13.26,"ang":-6.77,"u":20.0},{"t":13.52,"ang":-15.61,"u":20.0},{"t":13.78,"ang":-21.87,"u":20.0},{"t":14.04,"ang":-22.66,"u":20.0},{"t":14.3,"ang":-24.61,"u":20.0},{"t":14.56,"ang":-25.19,"u":20.0},{"t":14.82,"ang":-24.46,"u":20.0},{"t":15.08,"ang":-23.38,"u":20.0},{"t":15.34,"ang":-19.88,"u":20.0},{"t":15.6,"ang":-19.22,"u":20.0},{"t":15.86,"ang":-18.39,"u":20.0},{"t":16.12,"ang":-15.39,"u":17.95},{"t":16.38,"ang":-10.13,"u":11.71},{"t":16.64,"ang":-3.78,"u":9.01},{"t":16.9,"ang":-0.04,"u":11.62},{"t":17.16,"ang":-2.78,"u":20.0},{"t":17.42,"ang":-13.71,"u":20.0},{"t":17.68,"ang":-17.33,"u":20.0},{"t":17.94,"ang":-15.33,"u":20.0},{"t":18.2,"ang":-15.03,"u":20.0},{"t":18.46,"ang":-14.69,"u":20.0},{"t":18.72,"ang":-14.93,"u":20.0},{"t":18.98,"ang":-14.78,"u":20.0},{"t":19.24,"ang":-13.85,"u":20.0},{"t":19.5,"ang":-13.0,"u":20.0},{"t":19.76,"ang":-13.94,"u":20.0},{"t":20.02,"ang":-13.71,"u":20.0},{"t":20.28,"ang":-13.74,"u":20.0},{"t":20.54,"ang":-13.41,"u":20.0},{"t":20.8,"ang":-13.74,"u":20.0},{"t":21.06,"ang":-13.9,"u":20.0},{"t":21.32,"ang":-13.18,"u":20.0},{"t":21.58,"ang":-12.55,"u":20.0},{"t":21.84,"ang":-12.19,"u":20.0},{"t":22.1,"ang":-12.27,"u":20.0},{"t":22.36,"ang":-12.23,"u":20.0},{"t":22.62,"ang":-11.95,"u":20.0},{"t":22.88,"ang":-12.04,"u":20.0},{"t":23.14,"ang":-11.86,"u":20.0},{"t":23.4,"ang":-11.92,"u":20.0},{"t":23.66,"ang":-11.72,"u":20.0},{"t":23.92,"ang":-11.72,"u":20.0},{"t":24.18,"ang":-11.78,"u":20.0},{"t":24.44,"ang":-11.93,"u":20.0},{"t":24.7,"ang":-12.23,"u":20.0},{"t":24.96,"ang":-12.17,"u":20.0},{"t":25.22,"ang":-12.31,"u":20.0},{"t":25.48,"ang":-12.44,"u":20.0},{"t":25.74,"ang":-12.6,"u":20.0},{"t":26.0,"ang":-12.6,"u":20.0},{"t":26.26,"ang":-12.44,"u":20.0},{"t":26.52,"ang":-12.55,"u":20.0},{"t":26.78,"ang":-12.72,"u":20.0},{"t":27.04,"ang":-12.85,"u":20.0},{"t":27.3,"ang":-12.68,"u":20.0},{"t":27.56,"ang":-12.95,"u":20.0},{"t":27.82,"ang":-12.72,"u":20.0},{"t":28.08,"ang":-12.51,"u":20.0},{"t":28.34,"ang":-12.45,"u":20.0},{"t":28.6,"ang":-12.16,"u":20.0},{"t":28.86,"ang":-11.91,"u":20.0},{"t":29.12,"ang":-11.89,"u":20.0},{"t":29.38,"ang":-12.02,"u":20.0},{"t":29.64,"ang":-11.8,"u":20.0},{"t":29.9,"ang":-11.95,"u":20.0},{"t":30.16,"ang":-12.06,"u":20.0},{"t":30.42,"ang":-11.68,"u":20.0},{"t":30.68,"ang":-11.46,"u":20.0},{"t":30.94,"ang":-11.76,"u":20.0},{"t":31.2,"ang":-10.11,"u":18.79},{"t":31.46,"ang":-9.74,"u":20.0}]}]};
 
 window.PORTFOLIO_PROJECTS = [
   {
@@ -105,7 +107,7 @@ window.PORTFOLIO_PROJECTS = [
     "role": "Team Lead (CAD, Buoyancy, Hull Design & Vision Pipeline)",
     "institution": "SAVD 2026 · UOL Chapter / NUST SMME",
     "team": "5 Members (M. Sanan Azeem, S. Fakhar Abbas, A. Moiz Bin Shahid, O. Abdullah, U. Munir Choudary)",
-    "highlight": "6× 930KV BLDC · NCNN/OpenCV FSM · IP68 Hull",
+    "highlight": "PINNED · 6× 930KV BLDC · NCNN/OpenCV FSM · IP68 Hull",
     "cover": "assets/images/team-salam-auv/actual-model.webp",
     "coverFit": "cover",
     "summary": "End-to-end 6-thruster Autonomous Underwater Vehicle engineered for the 1st National Submersible Autonomous Vehicle Design (SAVD) Competition 2026, combining a waterproof PVC/acrylic-dome hull, SolidWorks assembly, Simulink 6-DOF control, Gazebo BlueROV2 simulation, and an NCNN/OpenCV gate navigation FSM via PyMAVLink.",
@@ -362,11 +364,588 @@ window.PORTFOLIO_PROJECTS = [
         "caption": "Gazebo Sim + ArduSub MAVProxy — BlueROV2 Simulation",
         "category": "CFD & FEA"
       }
-    ]
+    ],
+    "pinned": true
+  },
+  {
+    "id": "aeroquest-dart",
+    "code": "PROJ-02",
+    "title": "AeroQuest Dart — Fixed-Wing UAV Design, CFD & FEA",
+    "subtitle": "Aerodynamic Polar Study, SimScale CFD/FEA, Payload Dropper & Prototype",
+    "discipline": "Aerospace & UAV",
+    "year": "2026",
+    "role": "Aerospace Design, CFD/FEA & Prototyping",
+    "institution": "NUST Islamabad · AeroQuest",
+    "team": "AeroQuest Project Team",
+    "highlight": "PINNED · Fixed-Wing UAV · CFD & FEA · SolidWorks",
+    "cover": "assets/images/aeroquest-dart/pressure-on-plane.webp",
+    "coverFit": "cover",
+    "summary": "Complete aircraft design and prototyping workflow for the 'AeroQuest Dart' UAV: SolidWorks airframe & A3 drawing, XFLR5 airfoil comparisons (NACA 0012/0014/2412) and stability analysis, SimScale incompressible CFD & XPS-foam structural FEA, dual-servo payload dropping mechanism, plus physical foam-wing and 3D-printed hardware fabrication.",
+    "overview": "AeroQuest Dart integrates conceptual sizing, propulsion prediction (eCalc), low-Reynolds-number airfoil polars (Re 100k–500k CSV datasets), 3D full-airframe CFD (pressure, velocity magnitude, turbulence kinetic energy), structural stress/displacement FEA, and hands-on airframe manufacturing using carbon-spar reinforced foam wings and 3D-printed fuselage components.",
+    "metrics": [
+      {
+        "value": "1.77 m",
+        "label": "CAD Wingspan (1.80 m XFLR5)"
+      },
+      {
+        "value": "0.43 m²",
+        "label": "Main Wing Area (Tail Vol 0.60)"
+      },
+      {
+        "value": "3.8 lb",
+        "label": "All-Up Weight (13×6 in Prop)"
+      },
+      {
+        "value": "28.7 ft/s",
+        "label": "Est. Rate of Climb (eCalc)"
+      },
+      {
+        "value": "17.94 m/s",
+        "label": "Peak CFD Local Flow Velocity"
+      },
+      {
+        "value": "1.009 MPa",
+        "label": "Peak FEA Von Mises Stress"
+      }
+    ],
+    "methodology": [
+      "Airframe CAD & Drawing: Tapered wing planform (1770 mm span, 1046.39 mm fuselage length, 73.16 × 78.94 mm nose/firewall) exported to an A3 SolidWorks drawing and paired with a custom dual-servo payload release bay.",
+      "Airfoil & Stability (XFLR5): Evaluated NACA 0012, NACA 0014, and NACA 2412 across Re = 100k, 130k, 160k, 200k, 300k, and 500k (saved in Polar_Graph_0/1.csv), verifying full-plane longitudinal stability with −1.5° elevator tilt and 0.72 m lever arm.",
+      "Propulsion Sizing (eCalc): Single motor driving a 13×6 in 2-blade propeller at 7,000 RPM producing ~5 lb static thrust, 22 mph best-range speed, and 15.7 ft/s vertical climb speed.",
+      "SimScale CFD & FEA: 1,000-iteration incompressible air CFD yielding surface pressure contours (−130.9 to +137.7 Pa), velocity slices, and TKE wakes; XPS Foam FEA verifying Von Mises stress, elastic strain, and deflection under distributed aerodynamic loads.",
+      "Physical Prototyping: Built taped XPS foam wing panels reinforced with a carbon-fiber spar alongside green 3D-printed cylindrical fuselage section, mounting ring, and motor firewall bracket."
+    ],
+    "equations": [
+      {
+        "name": "Tail Volume Coefficient (Horizontal)",
+        "formula": "VH = (Sh · lh) / (S · c) = 0.60   (Sh = 0.09 m², lh = 0.72 m)"
+      },
+      {
+        "name": "Reynolds Number Sweep (XFLR5)",
+        "formula": "Re ∈ [1.0×10⁵, 1.3×10⁵, 1.6×10⁵, 2.0×10⁵, 3.0×10⁵, 5.0×10⁵]"
+      }
+    ],
+    "tables": [
+      {
+        "title": "AeroQuest Dart Multi-Tool Geometry & Performance Summary",
+        "headers": [
+          "Parameter",
+          "Value",
+          "Source"
+        ],
+        "rows": [
+          [
+            "Wingspan",
+            "1,770 mm (CAD) / 1.80 m (XFLR5)",
+            "drawing img.PNG / stability analysis.PNG"
+          ],
+          [
+            "Fuselage Length",
+            "1,046.39 mm (43.31 in)",
+            "drawing img.PNG / plane performance.PNG"
+          ],
+          [
+            "Wing Area / Elevator Area",
+            "0.43 m² (683.6 in²) / 0.09 m²",
+            "XFLR5 & eCalc"
+          ],
+          [
+            "Propulsion & Thrust",
+            "13×6 in prop @ 7000 RPM → 5 lb static",
+            "eCalc"
+          ],
+          [
+            "CFD Pressure Range",
+            "−130.9 Pa to +137.7 Pa (1000 iters)",
+            "SimScale CFD Aeroquest"
+          ],
+          [
+            "FEA Material & Peak Stress",
+            "XPS Foam · 1.009×10⁶ Pa max",
+            "SimScale FEA dart"
+          ]
+        ]
+      }
+    ],
+    "tools": [
+      "SolidWorks",
+      "SimScale CFD",
+      "SimScale FEA",
+      "XFLR5",
+      "eCalc",
+      "3D Printing",
+      "Foam/Carbon Fab"
+    ],
+    "files": [
+      "AeroQuest_Report.pdf",
+      "Drawing.pdf",
+      "Polar_Graph_0.csv",
+      "Polar_Graph_1.csv",
+      "SolidWorks .SLDPRT",
+      "README.md",
+      "33 visual assets"
+    ],
+    "images": [
+      {
+        "src": "assets/images/aeroquest-dart/pressure-on-plane.webp",
+        "caption": "SimScale CFD — Surface Pressure Contour on Dart UAV",
+        "category": "CFD & FEA"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/aeroquest-dart.webp",
+        "caption": "AeroQuest Dart Orthographic Sheet Export",
+        "category": "CAD & Drawings"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/cdvscl.png",
+        "caption": "XFLR5 — Drag Polar (Cl vs. Cd) at Re 130k & 300k",
+        "category": "Plots & Analysis"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/clvsaoa.png",
+        "caption": "XFLR5 — Lift Coefficient (Cl) vs. AoA (NACA 0012 / 0014 / 2412)",
+        "category": "Plots & Analysis"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/fea-mesh.webp",
+        "caption": "SimScale FEA — Finite Element Mesh",
+        "category": "CFD & FEA"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/vonmisses.webp",
+        "caption": "SimScale FEA — Von Mises Stress Distribution (XPS Foam)",
+        "category": "CFD & FEA"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/whatsapp-image-2026-10-05-at-1-01-37-am.webp",
+        "caption": "Prototype Foam Wing Root with Carbon-Fiber Spar",
+        "category": "Hardware & Prototypes"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/whatsapp-image-2026-10-05-at-1-01-38-am.webp",
+        "caption": "3D-Printed Green Fuselage Tube, Ring & Motor Mount",
+        "category": "Hardware & Prototypes"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/whatsapp-image-2026-10-05-at-1-01-39-am.jpg",
+        "caption": "Taped XPS Foam Wing Panel & Control Surface Layup",
+        "category": "Hardware & Prototypes"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/block.webp",
+        "caption": "System Functional Block Diagram",
+        "category": "Schematics & P&ID"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/cfdmesh.webp",
+        "caption": "SimScale CFD — Flow Domain Volume Mesh",
+        "category": "CFD & FEA"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/displacement.webp",
+        "caption": "SimScale FEA — Structural Displacement Contour",
+        "category": "CFD & FEA"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/drawing-img.webp",
+        "caption": "SolidWorks A3 Engineering Drawing — 1770 mm Span",
+        "category": "CAD & Drawings"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/graph1.png",
+        "caption": "Aerodynamic Polar Comparison Graph",
+        "category": "Plots & Analysis"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/image-png-2k-20261003163222.webp",
+        "caption": "AeroQuest DART Project Emblem & Branding",
+        "category": "CAD & Drawings"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/imp-graph.png",
+        "caption": "Key Lift-to-Drag / Performance Trend Plot",
+        "category": "Plots & Analysis"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/meshcfdconvergence1.webp",
+        "caption": "CFD Solver Residual Convergence History (1)",
+        "category": "CFD & FEA"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/meshcfdconvergence2.webp",
+        "caption": "CFD Solver Residual Convergence History (2)",
+        "category": "CFD & FEA"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/meshlogfea.png",
+        "caption": "SimScale FEA — Mesh Generation Log",
+        "category": "CFD & FEA"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/meshqualitycfd.png",
+        "caption": "CFD Mesh Quality Metric Summary (1)",
+        "category": "CFD & FEA"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/meshqualitycfd2.webp",
+        "caption": "CFD Mesh Quality Metric Summary (2)",
+        "category": "CFD & FEA"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/payload-dropping-mechanism.webp",
+        "caption": "Dual-Servo Payload Dropping Mechanism CAD",
+        "category": "CAD & Drawings"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/perfomance-3.webp",
+        "caption": "Aircraft Aerodynamic Performance Curve (3)",
+        "category": "Plots & Analysis"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/performance-log.webp",
+        "caption": "Performance Calculation Log Summary",
+        "category": "Plots & Analysis"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/performance1.webp",
+        "caption": "Aircraft Aerodynamic Performance Curve (1)",
+        "category": "Plots & Analysis"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/plane-cad.webp",
+        "caption": "AeroQuest Dart Isometric SolidWorks CAD Model",
+        "category": "CAD & Drawings"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/plane-performance.webp",
+        "caption": "eCalc — Propulsion, Climb & Dynamic Airspeed Envelope",
+        "category": "Plots & Analysis"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/pressurefield.webp",
+        "caption": "SimScale CFD — External Pressure Cutting-Plane Field",
+        "category": "CFD & FEA"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/stability-analysis.webp",
+        "caption": "XFLR5 — Full-Plane Stability Setup (b=1.80 m, S=0.43 m²)",
+        "category": "Plots & Analysis"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/strain.webp",
+        "caption": "SimScale FEA — Equivalent Elastic Strain Field",
+        "category": "CFD & FEA"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/turbulence-kinetic-energy-plane.webp",
+        "caption": "SimScale CFD — Turbulence Kinetic Energy on Airframe",
+        "category": "CFD & FEA"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/turbulence-kinetic-energy.webp",
+        "caption": "SimScale CFD — Turbulence Kinetic Energy Field Slice",
+        "category": "CFD & FEA"
+      },
+      {
+        "src": "assets/images/aeroquest-dart/velocity-field.webp",
+        "caption": "SimScale CFD — Velocity Magnitude Slice (0–17.94 m/s)",
+        "category": "CFD & FEA"
+      }
+    ],
+    "pinned": true
+  },
+  {
+    "id": "tvc-gimbal",
+    "code": "PROJ-03",
+    "title": "1-DOF Gimbal Thrust Vectoring Control (TVC) Rig",
+    "subtitle": "Single-Axis PID, LQR & LQI Control · Physical Rig · 50 Hz Serial-to-Excel DAQ",
+    "discipline": "Controls & Embedded",
+    "year": "2026",
+    "role": "Controls, Embedded Firmware, CAD, Build & DAQ",
+    "institution": "NUST Islamabad · Independent / Course Rig",
+    "team": "Individual / Controls Lab Rig",
+    "highlight": "1-DOF · PID / LQR / LQI · 50 Hz · Sat Cut 65.3% → 1.7%",
+    "cover": "assets/images/tvc-gimbal/tvc-rig-front-prototype.webp",
+    "coverFit": "cover",
+    "summary": "Physical 3.0 kg single-axis (1-DOF) ducted thrust-vectoring control test stand integrating an A2212 920KV BLDC motor, MG90S gimbal servo, Arduino Uno executing locked 50 Hz PID, LQR, and LQI (integral trim) controllers, a full 801-line Python serial-to-Excel telemetry logger (logtvc.py), nonlinear Simulink plant, and 13 downloadable source, log & CAD files.",
+    "overview": "Built and iterated directly on real bench hardware as a single-axis (1-DOF) pitch/tilt gimbal rig to compare open-loop behavior, PID/PD control (PID.ino), state-feedback LQR (LQR.ino), and LQI with integral trim (updatedLQR-LQI.ino). Iterative tuning between the initial 1900 μs PID run (first PID.xlsx) and the December 23 1750 μs run (tvc_log_20261223_193642.xlsx) cut RMS tracking error from 12.75° to 8.31° (−34.8%) and reduced actuator saturation from 65.3% down to 1.7%.",
+    "metrics": [
+      {
+        "value": "3.00 kg",
+        "label": "Total Swinging Rig Mass"
+      },
+      {
+        "value": "50.0 Hz",
+        "label": "Locked Arduino Control Loop"
+      },
+      {
+        "value": "3,029 Rows",
+        "label": "Dec 23 PID Bench Run (60.6 s)"
+      },
+      {
+        "value": "8.31° RMS",
+        "label": "Improved Error (from 12.75°)"
+      },
+      {
+        "value": "1.7% Sat",
+        "label": "Down from 65.3% Saturation"
+      },
+      {
+        "value": "13 Files",
+        "label": "Code, Logs & CAD Downloads"
+      }
+    ],
+    "methodology": [
+      "Physical Rig & CAD Design: PVC cylindrical airframe with 3D-printed gimbal ring, bearing pivot, ducted lower thruster shroud, MG90S servo pushrod linkage, top-mounted Arduino Uno, breadboard, MPU-6050/GY-87 IMU, and A2212 920KV BLDC motor with 8.5-in propeller.",
+      "LQR Synthesis (LQRscript.m) & Simulink (simulation.m): Linearized state-space x = [θ; ω] discretized via ZOH at Ts = 0.02 s using Bryson's rule (Kd = [0.295, 0.570]), validated in ode23t nonlinear Simulink with servo saturation (±20°), 300°/s slew limit, and τ = 0.04 s lag.",
+      "Upgraded PID & LQI Firmware (PID.ino & updatedLQR.ino): Locked 50 Hz loop (LOOP_PERIOD_US = 20000), wrap-proof atan2(cross, dot) tilt vector, α = 0.96 complementary filter + ~2.9 Hz EMA gyro filter, 150°/s servo slew limit, conditional anti-windup (I_MAX = 6° PID / 15° LQI), ESC soft-ramp, and live serial gain tuning + emergency 'x' cutoff.",
+      "Automated Python DAQ Logger (logtvc.py — 801 lines): Non-blocking COM4 @ 115,200 baud logger emitting styled Excel workbooks (Summary KPIs, Raw_Data formulas, Events brownout check, and 2×2 XY scatter charts), live command forwarding, and automatic motor cut ('x') on Ctrl+C exit.",
+      "Bench Validation Runs: first PID.xlsx (1,579 samples, 31.56 s @ 1900 μs, mean −11.62°, 65.3% sat) vs. tvc_log_20261223_193642.xlsx (3,029 samples, 60.57 s @ 1750 μs, mean −2.50°, RMS 8.31°, only 1.7% sat)."
+    ],
+    "equations": [
+      {
+        "name": "Nonlinear 1-DOF TVC Plant Equation",
+        "formula": "J · θ̈ = T·L·sin(δ) − s·m·g·d_cm·sin(θ) − b·θ̇"
+      },
+      {
+        "name": "PID Controller (PID.ino, 50 Hz)",
+        "formula": "u = Kp·e + ∫Ki·e·dt − Kd·ω_filt   (Kp=0.60, Kd=0.40, I_max=6°)"
+      },
+      {
+        "name": "LQI Integral-Trim Law (updatedLQR.ino)",
+        "formula": "u = −(K₁·e + K₂·ω_filt) + u_I   (K₁=0.50, K₂=0.35, Ki=0.45)"
+      },
+      {
+        "name": "Complementary Filter (α = 0.96)",
+        "formula": "θ_k = 0.96·(θ_{k−1} + ω_y·Δt) + 0.04·θ_accel"
+      }
+    ],
+    "tables": [
+      {
+        "title": "Real Bench Telemetry Comparison (Measured .xlsx Runs)",
+        "headers": [
+          "Metric",
+          "first PID.xlsx (1900 μs)",
+          "tvc_log_20261223 (1750 μs)"
+        ],
+        "rows": [
+          [
+            "Logged Samples / Duration",
+            "1,579 rows / 31.56 s",
+            "3,029 rows / 60.57 s (50.0 Hz)"
+          ],
+          [
+            "Tilt Range (Min / Mean / Max)",
+            "−25.21° / −11.62° / +0.46°",
+            "−18.97° / −2.50° / +13.49°"
+          ],
+          [
+            "RMS Tracking Error",
+            "12.75°",
+            "8.31° (−34.8%)"
+          ],
+          [
+            "Actuator Saturation (|u| ≥ 20°)",
+            "1,031 samples (65.3%)",
+            "53 samples (1.7%)"
+          ],
+          [
+            "Boot / Safety Integrity",
+            "Clean single boot",
+            "Clean single boot · auto 'x' cut"
+          ]
+        ]
+      },
+      {
+        "title": "Controller Firmware Evolution & Gains",
+        "headers": [
+          "Sketch",
+          "Control Law",
+          "Key Parameters / Upgrades"
+        ],
+        "rows": [
+          [
+            "gy87.ino",
+            "Basic LQR (MPU-6050)",
+            "K₁=1.45, K₂=0.22, DLPF 44 Hz, 1850 μs"
+          ],
+          [
+            "LQR.ino",
+            "Refined LQR + Soft-Ramp",
+            "K₁=0.80, K₂=0.15, DLPF 20 Hz, I²C timeout"
+          ],
+          [
+            "PID.ino",
+            "50 Hz PID/PD + Anti-Windup",
+            "Kp=0.60, Ki=0.0, Kd=0.40, slew 150°/s, CSV"
+          ],
+          [
+            "updatedLQR.ino",
+            "50 Hz LQI (Integral Trim)",
+            "K₁=0.50, K₂=0.35, Ki=0.45, uI_max=15°, CSV"
+          ]
+        ]
+      }
+    ],
+    "downloads": [
+      {
+        "label": "logtvc.py",
+        "meta": "Python Logger · 30 KB",
+        "href": "downloads/tvc-gimbal/logtvc.py"
+      },
+      {
+        "label": "PID.ino",
+        "meta": "Arduino 50 Hz PID · 15 KB",
+        "href": "downloads/tvc-gimbal/PID.ino"
+      },
+      {
+        "label": "updatedLQR-LQI.ino",
+        "meta": "Arduino LQI Trim · 14 KB",
+        "href": "downloads/tvc-gimbal/updatedLQR-LQI.ino"
+      },
+      {
+        "label": "LQR.ino",
+        "meta": "Arduino LQR · 7.4 KB",
+        "href": "downloads/tvc-gimbal/LQR.ino"
+      },
+      {
+        "label": "gy87.ino",
+        "meta": "GY-87 IMU Sketch · 5.7 KB",
+        "href": "downloads/tvc-gimbal/gy87.ino"
+      },
+      {
+        "label": "LQRscript.m",
+        "meta": "MATLAB Bryson LQR · 3.2 KB",
+        "href": "downloads/tvc-gimbal/LQRscript.m"
+      },
+      {
+        "label": "simulation.m",
+        "meta": "Simulink Generator · 7.4 KB",
+        "href": "downloads/tvc-gimbal/simulation.m"
+      },
+      {
+        "label": "import-serial-gy87.py",
+        "meta": "GY-87 Logger · 9.2 KB",
+        "href": "downloads/tvc-gimbal/import-serial-gy87.py"
+      },
+      {
+        "label": "tvc_log_20261223_193642.xlsx",
+        "meta": "3,029-Row PID Log · 245 KB",
+        "href": "downloads/tvc-gimbal/tvc_log_20261223_193642.xlsx"
+      },
+      {
+        "label": "first-PID.xlsx",
+        "meta": "1,579-Row PID Log · 41 KB",
+        "href": "downloads/tvc-gimbal/first-PID.xlsx"
+      },
+      {
+        "label": "TVC_LQR_Analysis.xlsx",
+        "meta": "LQR Analysis · 385 KB",
+        "href": "downloads/tvc-gimbal/TVC_LQR_Analysis.xlsx"
+      },
+      {
+        "label": "MPU6050_Analysis_20261213.xlsx",
+        "meta": "IMU Baseline · 143 KB",
+        "href": "downloads/tvc-gimbal/MPU6050_Analysis_20261213_165450.xlsx"
+      },
+      {
+        "label": "TVC-SolidWorks-Assembly.rar",
+        "meta": "CAD Archive · 1.0 MB",
+        "href": "downloads/tvc-gimbal/TVC-SolidWorks-Assembly.rar"
+      }
+    ],
+    "tools": [
+      "MATLAB",
+      "Simulink",
+      "Arduino / C++",
+      "Python",
+      "openpyxl",
+      "pyserial",
+      "SolidWorks",
+      "MPU-6050 / GY-87"
+    ],
+    "files": [
+      "logtvc.py",
+      "PID/PID.ino",
+      "updatedLQR/updatedLQR.ino",
+      "LQR/LQR.ino",
+      "gy87/gy87.ino",
+      "LQRscript.m",
+      "simulation.m",
+      "import serial.py",
+      "tvc_log_20261223_193642.xlsx",
+      "first PID.xlsx",
+      "TVC_LQR_Analysis.xlsx",
+      "MPU6050_Analysis_20261213_165450.xlsx",
+      "Assembly.rar & 12 SolidWorks files"
+    ],
+    "images": [
+      {
+        "src": "assets/images/tvc-gimbal/simulink-analysis.webp",
+        "caption": "Simulink 1-DOF LQR Nonlinear Plant & Step Comparison",
+        "category": "Plots & Analysis"
+      },
+      {
+        "src": "assets/images/tvc-gimbal/assembly.webp",
+        "caption": "1-DOF Gimbal Ducted TVC SolidWorks Assembly",
+        "category": "CAD & Drawings"
+      },
+      {
+        "src": "assets/images/tvc-gimbal/real-time-data.webp",
+        "caption": "Excel Telemetry Log — Valid LQR Runs (K1=0.80, K2=0.15)",
+        "category": "Plots & Analysis"
+      },
+      {
+        "src": "assets/images/tvc-gimbal/thruster.webp",
+        "caption": "Gimbaled Thruster Shroud Ring CAD",
+        "category": "CAD & Drawings"
+      },
+      {
+        "src": "assets/images/tvc-gimbal/connector-2.webp",
+        "caption": "Gimbal Linkage Connector Part 2",
+        "category": "CAD & Drawings"
+      },
+      {
+        "src": "assets/images/tvc-gimbal/connector-3.webp",
+        "caption": "Gimbal Linkage Connector Part 3",
+        "category": "CAD & Drawings"
+      },
+      {
+        "src": "assets/images/tvc-gimbal/connector.webp",
+        "caption": "Gimbal Linkage Connector Part 1",
+        "category": "CAD & Drawings"
+      },
+      {
+        "src": "assets/images/tvc-gimbal/servo-angle.webp",
+        "caption": "Measured Servo Deflection Response Plot",
+        "category": "Plots & Analysis"
+      },
+      {
+        "src": "assets/images/tvc-gimbal/servo-motor.webp",
+        "caption": "MG90S Servo Bracket Mount CAD",
+        "category": "CAD & Drawings"
+      },
+      {
+        "src": "assets/images/tvc-gimbal/tilt-angle.webp",
+        "caption": "Measured Vehicle Tilt Angle Stabilization Plot",
+        "category": "Plots & Analysis"
+      },
+      {
+        "src": "assets/images/tvc-gimbal/tvc-rig-front-prototype.webp",
+        "caption": "Physical 1-DOF TVC Rig — Front View with Gimbal Ring & Arduino",
+        "category": "Hardware & Prototypes"
+      },
+      {
+        "src": "assets/images/tvc-gimbal/tvc-rig-tilted-prototype.webp",
+        "caption": "Physical TVC Rig — Tilted Gimbal, Servo Linkage & Ducted Shroud",
+        "category": "Hardware & Prototypes"
+      }
+    ],
+    "pinned": true
   },
   {
     "id": "uas-challenge",
-    "code": "PROJ-02",
+    "code": "PROJ-04",
     "title": "IMechE UAS Challenge — Team صیّاد Aviation",
     "subtitle": "3.0 kg MTOW Cargobatic UAV · Airframe Sizing, ANSYS FEA & Drop Mechanisms",
     "discipline": "Aerospace & UAV",
@@ -758,758 +1337,12 @@ window.PORTFOLIO_PROJECTS = [
         "caption": "Arduino + Servo Mechanism Reference Photo (2)",
         "category": "Hardware & Prototypes"
       }
-    ]
-  },
-  {
-    "id": "aeroquest-dart",
-    "code": "PROJ-03",
-    "title": "AeroQuest Dart — Fixed-Wing UAV Design, CFD & FEA",
-    "subtitle": "Aerodynamic Polar Study, SimScale CFD/FEA, Payload Dropper & Prototype",
-    "discipline": "Aerospace & UAV",
-    "year": "2026",
-    "role": "Aerospace Design, CFD/FEA & Prototyping",
-    "institution": "NUST Islamabad · AeroQuest",
-    "team": "AeroQuest Project Team",
-    "highlight": "1.77 m Span · Peak Stress 1.01 MPa · 5 lb Static Thrust",
-    "cover": "assets/images/aeroquest-dart/pressure-on-plane.webp",
-    "coverFit": "cover",
-    "summary": "Complete aircraft design and prototyping workflow for the 'AeroQuest Dart' UAV: SolidWorks airframe & A3 drawing, XFLR5 airfoil comparisons (NACA 0012/0014/2412) and stability analysis, SimScale incompressible CFD & XPS-foam structural FEA, dual-servo payload dropping mechanism, plus physical foam-wing and 3D-printed hardware fabrication.",
-    "overview": "AeroQuest Dart integrates conceptual sizing, propulsion prediction (eCalc), low-Reynolds-number airfoil polars (Re 100k–500k CSV datasets), 3D full-airframe CFD (pressure, velocity magnitude, turbulence kinetic energy), structural stress/displacement FEA, and hands-on airframe manufacturing using carbon-spar reinforced foam wings and 3D-printed fuselage components.",
-    "metrics": [
-      {
-        "value": "1.77 m",
-        "label": "CAD Wingspan (1.80 m XFLR5)"
-      },
-      {
-        "value": "0.43 m²",
-        "label": "Main Wing Area (Tail Vol 0.60)"
-      },
-      {
-        "value": "3.8 lb",
-        "label": "All-Up Weight (13×6 in Prop)"
-      },
-      {
-        "value": "28.7 ft/s",
-        "label": "Est. Rate of Climb (eCalc)"
-      },
-      {
-        "value": "17.94 m/s",
-        "label": "Peak CFD Local Flow Velocity"
-      },
-      {
-        "value": "1.009 MPa",
-        "label": "Peak FEA Von Mises Stress"
-      }
     ],
-    "methodology": [
-      "Airframe CAD & Drawing: Tapered wing planform (1770 mm span, 1046.39 mm fuselage length, 73.16 × 78.94 mm nose/firewall) exported to an A3 SolidWorks drawing and paired with a custom dual-servo payload release bay.",
-      "Airfoil & Stability (XFLR5): Evaluated NACA 0012, NACA 0014, and NACA 2412 across Re = 100k, 130k, 160k, 200k, 300k, and 500k (saved in Polar_Graph_0/1.csv), verifying full-plane longitudinal stability with −1.5° elevator tilt and 0.72 m lever arm.",
-      "Propulsion Sizing (eCalc): Single motor driving a 13×6 in 2-blade propeller at 7,000 RPM producing ~5 lb static thrust, 22 mph best-range speed, and 15.7 ft/s vertical climb speed.",
-      "SimScale CFD & FEA: 1,000-iteration incompressible air CFD yielding surface pressure contours (−130.9 to +137.7 Pa), velocity slices, and TKE wakes; XPS Foam FEA verifying Von Mises stress, elastic strain, and deflection under distributed aerodynamic loads.",
-      "Physical Prototyping: Built taped XPS foam wing panels reinforced with a carbon-fiber spar alongside green 3D-printed cylindrical fuselage section, mounting ring, and motor firewall bracket."
-    ],
-    "equations": [
-      {
-        "name": "Tail Volume Coefficient (Horizontal)",
-        "formula": "VH = (Sh · lh) / (S · c) = 0.60   (Sh = 0.09 m², lh = 0.72 m)"
-      },
-      {
-        "name": "Reynolds Number Sweep (XFLR5)",
-        "formula": "Re ∈ [1.0×10⁵, 1.3×10⁵, 1.6×10⁵, 2.0×10⁵, 3.0×10⁵, 5.0×10⁵]"
-      }
-    ],
-    "tables": [
-      {
-        "title": "AeroQuest Dart Multi-Tool Geometry & Performance Summary",
-        "headers": [
-          "Parameter",
-          "Value",
-          "Source"
-        ],
-        "rows": [
-          [
-            "Wingspan",
-            "1,770 mm (CAD) / 1.80 m (XFLR5)",
-            "drawing img.PNG / stability analysis.PNG"
-          ],
-          [
-            "Fuselage Length",
-            "1,046.39 mm (43.31 in)",
-            "drawing img.PNG / plane performance.PNG"
-          ],
-          [
-            "Wing Area / Elevator Area",
-            "0.43 m² (683.6 in²) / 0.09 m²",
-            "XFLR5 & eCalc"
-          ],
-          [
-            "Propulsion & Thrust",
-            "13×6 in prop @ 7000 RPM → 5 lb static",
-            "eCalc"
-          ],
-          [
-            "CFD Pressure Range",
-            "−130.9 Pa to +137.7 Pa (1000 iters)",
-            "SimScale CFD Aeroquest"
-          ],
-          [
-            "FEA Material & Peak Stress",
-            "XPS Foam · 1.009×10⁶ Pa max",
-            "SimScale FEA dart"
-          ]
-        ]
-      }
-    ],
-    "tools": [
-      "SolidWorks",
-      "SimScale CFD",
-      "SimScale FEA",
-      "XFLR5",
-      "eCalc",
-      "3D Printing",
-      "Foam/Carbon Fab"
-    ],
-    "files": [
-      "AeroQuest_Report.pdf",
-      "Drawing.pdf",
-      "Polar_Graph_0.csv",
-      "Polar_Graph_1.csv",
-      "SolidWorks .SLDPRT",
-      "README.md",
-      "33 visual assets"
-    ],
-    "images": [
-      {
-        "src": "assets/images/aeroquest-dart/pressure-on-plane.webp",
-        "caption": "SimScale CFD — Surface Pressure Contour on Dart UAV",
-        "category": "CFD & FEA"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/aeroquest-dart.webp",
-        "caption": "AeroQuest Dart Orthographic Sheet Export",
-        "category": "CAD & Drawings"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/cdvscl.png",
-        "caption": "XFLR5 — Drag Polar (Cl vs. Cd) at Re 130k & 300k",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/clvsaoa.png",
-        "caption": "XFLR5 — Lift Coefficient (Cl) vs. AoA (NACA 0012 / 0014 / 2412)",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/fea-mesh.webp",
-        "caption": "SimScale FEA — Finite Element Mesh",
-        "category": "CFD & FEA"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/vonmisses.webp",
-        "caption": "SimScale FEA — Von Mises Stress Distribution (XPS Foam)",
-        "category": "CFD & FEA"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/whatsapp-image-2026-10-05-at-1-01-37-am.webp",
-        "caption": "Prototype Foam Wing Root with Carbon-Fiber Spar",
-        "category": "Hardware & Prototypes"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/whatsapp-image-2026-10-05-at-1-01-38-am.webp",
-        "caption": "3D-Printed Green Fuselage Tube, Ring & Motor Mount",
-        "category": "Hardware & Prototypes"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/whatsapp-image-2026-10-05-at-1-01-39-am.jpg",
-        "caption": "Taped XPS Foam Wing Panel & Control Surface Layup",
-        "category": "Hardware & Prototypes"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/block.webp",
-        "caption": "System Functional Block Diagram",
-        "category": "Schematics & P&ID"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/cfdmesh.webp",
-        "caption": "SimScale CFD — Flow Domain Volume Mesh",
-        "category": "CFD & FEA"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/displacement.webp",
-        "caption": "SimScale FEA — Structural Displacement Contour",
-        "category": "CFD & FEA"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/drawing-img.webp",
-        "caption": "SolidWorks A3 Engineering Drawing — 1770 mm Span",
-        "category": "CAD & Drawings"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/graph1.png",
-        "caption": "Aerodynamic Polar Comparison Graph",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/image-png-2k-20261003163222.webp",
-        "caption": "AeroQuest DART Project Emblem & Branding",
-        "category": "CAD & Drawings"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/imp-graph.png",
-        "caption": "Key Lift-to-Drag / Performance Trend Plot",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/meshcfdconvergence1.webp",
-        "caption": "CFD Solver Residual Convergence History (1)",
-        "category": "CFD & FEA"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/meshcfdconvergence2.webp",
-        "caption": "CFD Solver Residual Convergence History (2)",
-        "category": "CFD & FEA"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/meshlogfea.png",
-        "caption": "SimScale FEA — Mesh Generation Log",
-        "category": "CFD & FEA"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/meshqualitycfd.png",
-        "caption": "CFD Mesh Quality Metric Summary (1)",
-        "category": "CFD & FEA"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/meshqualitycfd2.webp",
-        "caption": "CFD Mesh Quality Metric Summary (2)",
-        "category": "CFD & FEA"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/payload-dropping-mechanism.webp",
-        "caption": "Dual-Servo Payload Dropping Mechanism CAD",
-        "category": "CAD & Drawings"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/perfomance-3.webp",
-        "caption": "Aircraft Aerodynamic Performance Curve (3)",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/performance-log.webp",
-        "caption": "Performance Calculation Log Summary",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/performance1.webp",
-        "caption": "Aircraft Aerodynamic Performance Curve (1)",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/plane-cad.webp",
-        "caption": "AeroQuest Dart Isometric SolidWorks CAD Model",
-        "category": "CAD & Drawings"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/plane-performance.webp",
-        "caption": "eCalc — Propulsion, Climb & Dynamic Airspeed Envelope",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/pressurefield.webp",
-        "caption": "SimScale CFD — External Pressure Cutting-Plane Field",
-        "category": "CFD & FEA"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/stability-analysis.webp",
-        "caption": "XFLR5 — Full-Plane Stability Setup (b=1.80 m, S=0.43 m²)",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/strain.webp",
-        "caption": "SimScale FEA — Equivalent Elastic Strain Field",
-        "category": "CFD & FEA"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/turbulence-kinetic-energy-plane.webp",
-        "caption": "SimScale CFD — Turbulence Kinetic Energy on Airframe",
-        "category": "CFD & FEA"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/turbulence-kinetic-energy.webp",
-        "caption": "SimScale CFD — Turbulence Kinetic Energy Field Slice",
-        "category": "CFD & FEA"
-      },
-      {
-        "src": "assets/images/aeroquest-dart/velocity-field.webp",
-        "caption": "SimScale CFD — Velocity Magnitude Slice (0–17.94 m/s)",
-        "category": "CFD & FEA"
-      }
-    ]
-  },
-  {
-    "id": "d2c-l2a-rig",
-    "code": "PROJ-04",
-    "title": "D2C-L2A Modular Liquid-Cooling Retrofit Training Rig",
-    "subtitle": "ASHRAE Undergraduate Equipment Grant Proposal · FYP Thermal-Fluids Apparatus",
-    "discipline": "Thermal & Fluids",
-    "year": "2026",
-    "role": "Proposal & Systems Design Author",
-    "institution": "NUST SMME · ASHRAE Grant Proposal (Advisor: Dr. Tauseef Nasir)",
-    "team": "ASHRAE NUST Student Branch / FYP Team",
-    "highlight": "1.0 kW PG-25 · $3,840 Grant Request · Rth = 0.034 K/W",
-    "cover": "assets/images/d2c-l2a-rig/dtc-rig-assembly.webp",
-    "coverFit": "contain",
-    "summary": "Proposal-level engineering design package for NUST SMME's first hands-on Direct-to-Chip (D2C) Liquid-to-Air (L2A) data-center cooling retrofit laboratory unit. Aligned with ASHRAE TC 9.9 (W27–W45) and the 2026–2027 Presidential Theme 'Retrofitting for Resilience', featuring interchangeable 2×500 W Thermal Test Vehicles and actual-server payload interfaces.",
-    "overview": "As AI and high-density processors push rack heat fluxes beyond forced-air limits, undergraduates lack reusable benchtop hardware to investigate liquid cooling. This preliminary design defines a modular, nominally 1.0 kW closed-loop PG-25 (25% propylene glycol / 75% water) test rig with FD83-style dripless quick-disconnects, 360×120 mm finned radiator, PWM axial fans, ISA-tagged instrumentation, safety interlocks, and a 10+ year curriculum plan impacting ~150 students annually.",
-    "metrics": [
-      {
-        "value": "1.0 kW",
-        "label": "Thermal Load (2 × 500 W TTVs)"
-      },
-      {
-        "value": "2.96 LPM",
-        "label": "Nominal PG-25 Flow (1–6 LPM)"
-      },
-      {
-        "value": "30 → 35 °C",
-        "label": "Supply / Return Target (ΔT = 5 K)"
-      },
-      {
-        "value": "47.0 °C",
-        "label": "Predicted Peak Tcase (vs. 70 °C OCP)"
-      },
-      {
-        "value": "$3,840",
-        "label": "ASHRAE Grant Request (+40k PKR)"
-      },
-      {
-        "value": "1,400+",
-        "label": "Students Over 10-Year Life"
-      }
-    ],
-    "methodology": [
-      "Architecture Evolution: Simplified from an earlier dual-loop plate heat exchanger concept to a resilient single-loop baseline (M-00 through M-05), reserving physical space and interfaces for a future M-06 PHE second-loop expansion.",
-      "Thermo-Hydraulic Sizing: Sized for 1,000 W with inhibited PG-25 (ρ = 1,025 kg/m³, cp = 3,950 J/kg·K), yielding 0.0506 kg/s (2.96 LPM) in 3/8-in (9.52 mm) ID EPDM hose (0.69 m/s velocity), 30–50 kPa estimated ΔP, and a 24V BLDC PWM pump (10–15 LPM max, 4.5 m head).",
-      "Airside Heat Rejection: 178 CFM nominal airflow (22 °C SAT → 32 °C RAT, ATD = 8.0 °C, ε = 0.75–0.83) via a 360×120 mm finned radiator with 3×120 mm high-static-pressure PWM axial fans (240–300 CFM free-air).",
-      "Instrumentation & Safety: Type-T thermocouples / Class A PT100 RTDs (±0.2 °C), differential pressure transducers (±1 kPa), in-line turbine/ultrasonic flow meter (±0.3%), plus hardwired E-stop, low-flow interlock, manual-reset thermal cutout, and drip-tray leak relay.",
-      "Commissioning & Financial Plan: Mandatory bypass flushing before installing microchannel cold plates, itemized ASHRAE budget ($3,840 grant + $144 / 40,000 PKR NUST co-funding, $0 industry/chapter)."
-    ],
-    "equations": [
-      {
-        "name": "Coolant Energy Balance (PG-25)",
-        "formula": "ṁ = Q / (cp · ΔT) = 1000 / (3950 × 5.0) = 0.0506 kg/s ≈ 2.96 LPM"
-      },
-      {
-        "name": "Cold Plate Case Temperature",
-        "formula": "Tcase = Tin + Qchip · Rth = 30 + (500 × 0.034) = 47.0 °C"
-      },
-      {
-        "name": "Partial Power Usage Effectiveness",
-        "formula": "pPUE = (P_cooling + P_ITE) / P_ITE"
-      },
-      {
-        "name": "Heat Exchanger Effectiveness",
-        "formula": "ε = q_CDU / [Cmin · (T_RFT − T_SAT)]   (0.75–0.83)"
-      }
-    ],
-    "tables": [
-      {
-        "title": "Preliminary Engineering Design Basis",
-        "headers": [
-          "Parameter",
-          "Design Value",
-          "Notes / Standard"
-        ],
-        "rows": [
-          [
-            "Working Fluid",
-            "Inhibited PG-25",
-            "Corrosion & bio protection"
-          ],
-          [
-            "Thermal Payload",
-            "2 × 500 W TTV (or server cassette)",
-            "Interchangeable M-01 module"
-          ],
-          [
-            "Supply → Return Temp",
-            "30.0 °C → 35.0 °C",
-            "ASHRAE TC 9.9 (W27–W45)"
-          ],
-          [
-            "Cold Plate Rth",
-            "0.034 K/W",
-            "4.6–8.8× lower than forced air"
-          ],
-          [
-            "Loop Pressure Drop",
-            "30–50 kPa (4.35–7.25 psi)",
-            "Hydraulic pumping ~1.98 W"
-          ],
-          [
-            "Radiator / Fans",
-            "360×120 mm, 3×120 mm PWM",
-            "Cap ≤ 85% duty for acoustics"
-          ]
-        ]
-      },
-      {
-        "title": "ASHRAE Section 3.5 Budget Summary (USD)",
-        "headers": [
-          "Funding Column",
-          "Amount ($ USD)",
-          "Share / Source"
-        ],
-        "rows": [
-          [
-            "Column A — ASHRAE Grant Request",
-            "$3,840",
-            "Below $5,000 cap"
-          ],
-          [
-            "Column B — Industry Contribution",
-            "$0",
-            "None assumed"
-          ],
-          [
-            "Column C — Local Chapter",
-            "$0",
-            "None assumed"
-          ],
-          [
-            "Column D — School Co-Funding",
-            "$144 (40,000 PKR)",
-            "Power supply & framing offset"
-          ],
-          [
-            "Total Eligible Project Budget",
-            "$3,984",
-            "In-house assembly & lab DAQ"
-          ]
-        ]
-      }
-    ],
-    "tools": [
-      "draw.io P&ID",
-      "SolidWorks CAD",
-      "ASHRAE TC 9.9",
-      "ISA-5.1 Tagging",
-      "Thermo-Hydraulics",
-      "Excel Budgeting"
-    ],
-    "files": [
-      "README.md (619 lines)",
-      "ashrae-d2c-l2a-grant-application.md",
-      "Project Proposal.pptx (14 slides)",
-      "ASHRAE_Combined_Budget_4850 (1).xlsx",
-      "diagram (2).pdf",
-      "new with changes.drawio.pdf",
-      "ashrae (1).pdf"
-    ],
-    "images": [
-      {
-        "src": "assets/images/d2c-l2a-rig/dtc-rig-assembly.webp",
-        "caption": "D2C-L2A Training Rig — Orthographic & Isometric CAD Sheet (DTC-L2A-01)",
-        "category": "CAD & Drawings"
-      },
-      {
-        "src": "assets/images/d2c-l2a-rig/d2c-l2a-pid-schematic.webp",
-        "caption": "Preliminary P&ID — Direct-to-Chip PG-25 Closed Loop & Airside Path",
-        "category": "Schematics & P&ID"
-      }
-    ]
-  },
-  {
-    "id": "tvc-gimbal",
-    "code": "PROJ-05",
-    "title": "2D / 1-DOF Gimbal Thrust Vectoring Control (TVC) Rig",
-    "subtitle": "Arduino PID, LQR & LQI Control · Physical Rig · 50 Hz Serial-to-Excel DAQ",
-    "discipline": "Controls & Embedded",
-    "year": "2026",
-    "role": "Controls, Embedded Firmware, CAD, Build & DAQ",
-    "institution": "NUST Islamabad · Independent / Course Rig",
-    "team": "Individual / Controls Lab Rig",
-    "highlight": "PID / LQR / LQI · 50 Hz · Sat Cut 65.3% → 1.7%",
-    "cover": "assets/images/tvc-gimbal/simulink-analysis.webp",
-    "coverFit": "contain",
-    "summary": "Physical 3.0 kg ducted thrust-vectoring control test stand integrating an A2212 920KV BLDC motor, MG90S gimbal servo, Arduino Uno executing locked 50 Hz PID, LQR, and LQI (integral trim) controllers, a full 801-line Python serial-to-Excel telemetry logger (logtvc.py), nonlinear Simulink plant, and downloadable source/log/CAD files.",
-    "overview": "Built and iterated directly on real bench hardware to compare open-loop behavior, PID/PD control (PID.ino), state-feedback LQR (LQR.ino), and LQI with integral trim (updatedLQR.ino). Iterative tuning between the initial 1900 μs PID run (first PID.xlsx) and the December 23 1750 μs run (tvc_log_20261223_193642.xlsx) cut RMS tracking error from 12.75° to 8.31° (−35%) and reduced actuator saturation from 65.3% down to 1.7%.",
-    "metrics": [
-      {
-        "value": "3.00 kg",
-        "label": "Total Swinging Rig Mass"
-      },
-      {
-        "value": "50.0 Hz",
-        "label": "Locked Arduino Control Loop"
-      },
-      {
-        "value": "3,029 Rows",
-        "label": "Dec 23 PID Bench Run (60.6 s)"
-      },
-      {
-        "value": "8.31° RMS",
-        "label": "Improved Error (from 12.75°)"
-      },
-      {
-        "value": "1.7% Sat",
-        "label": "Down from 65.3% Saturation"
-      },
-      {
-        "value": "13 Files",
-        "label": "Code, Logs & CAD Downloads"
-      }
-    ],
-    "methodology": [
-      "Physical Rig & CAD Design: PVC cylindrical airframe with 3D-printed gimbal ring, bearing pivot, ducted lower thruster shroud, MG90S servo pushrod linkage, top-mounted Arduino Uno, breadboard, MPU-6050/GY-87 IMU, and A2212 920KV BLDC motor with 8.5-in propeller.",
-      "LQR Synthesis (LQRscript.m) & Simulink (simulation.m): Linearized state-space x = [θ; ω] discretized via ZOH at Ts = 0.02 s using Bryson's rule (Kd = [0.295, 0.570]), validated in ode23t nonlinear Simulink with servo saturation (±20°), 300°/s slew limit, and τ = 0.04 s lag.",
-      "Upgraded PID & LQI Firmware (PID.ino & updatedLQR.ino): Locked 50 Hz loop (LOOP_PERIOD_US = 20000), wrap-proof atan2(cross, dot) tilt vector, α = 0.96 complementary filter + ~2.9 Hz EMA gyro filter, 150°/s servo slew limit, conditional anti-windup (I_MAX = 6° PID / 15° LQI), ESC soft-ramp, and live serial gain tuning + emergency 'x' cutoff.",
-      "Automated Python DAQ Logger (logtvc.py — 801 lines): Non-blocking COM4 @ 115,200 baud logger emitting styled Excel workbooks (Summary KPIs, Raw_Data formulas, Events brownout check, and 2×2 XY scatter charts), live command forwarding, and automatic motor cut ('x') on Ctrl+C exit.",
-      "Bench Validation Runs: first PID.xlsx (1,579 samples, 31.56 s @ 1900 μs, mean −11.62°, 65.3% sat) vs. tvc_log_20261223_193642.xlsx (3,029 samples, 60.57 s @ 1750 μs, mean −2.50°, RMS 8.31°, only 1.7% sat)."
-    ],
-    "equations": [
-      {
-        "name": "Nonlinear 1-DOF TVC Plant Equation",
-        "formula": "J · θ̈ = T·L·sin(δ) − s·m·g·d_cm·sin(θ) − b·θ̇"
-      },
-      {
-        "name": "PID Controller (PID.ino, 50 Hz)",
-        "formula": "u = Kp·e + ∫Ki·e·dt − Kd·ω_filt   (Kp=0.60, Kd=0.40, I_max=6°)"
-      },
-      {
-        "name": "LQI Integral-Trim Law (updatedLQR.ino)",
-        "formula": "u = −(K₁·e + K₂·ω_filt) + u_I   (K₁=0.50, K₂=0.35, Ki=0.45)"
-      },
-      {
-        "name": "Complementary Filter (α = 0.96)",
-        "formula": "θ_k = 0.96·(θ_{k−1} + ω_y·Δt) + 0.04·θ_accel"
-      }
-    ],
-    "tables": [
-      {
-        "title": "Real Bench Telemetry Comparison (Measured .xlsx Runs)",
-        "headers": [
-          "Metric",
-          "first PID.xlsx (1900 μs)",
-          "tvc_log_20261223 (1750 μs)"
-        ],
-        "rows": [
-          [
-            "Logged Samples / Duration",
-            "1,579 rows / 31.56 s",
-            "3,029 rows / 60.57 s (50.0 Hz)"
-          ],
-          [
-            "Tilt Range (Min / Mean / Max)",
-            "−25.21° / −11.62° / +0.46°",
-            "−18.97° / −2.50° / +13.49°"
-          ],
-          [
-            "RMS Tracking Error",
-            "12.75°",
-            "8.31° (−34.8%)"
-          ],
-          [
-            "Actuator Saturation (|u| ≥ 20°)",
-            "1,031 samples (65.3%)",
-            "53 samples (1.7%)"
-          ],
-          [
-            "Boot / Safety Integrity",
-            "Clean single boot",
-            "Clean single boot · auto 'x' cut"
-          ]
-        ]
-      },
-      {
-        "title": "Controller Firmware Evolution & Gains",
-        "headers": [
-          "Sketch",
-          "Control Law",
-          "Key Parameters / Upgrades"
-        ],
-        "rows": [
-          [
-            "gy87.ino",
-            "Basic LQR (MPU-6050)",
-            "K₁=1.45, K₂=0.22, DLPF 44 Hz, 1850 μs"
-          ],
-          [
-            "LQR.ino",
-            "Refined LQR + Soft-Ramp",
-            "K₁=0.80, K₂=0.15, DLPF 20 Hz, I²C timeout"
-          ],
-          [
-            "PID.ino",
-            "50 Hz PID/PD + Anti-Windup",
-            "Kp=0.60, Ki=0.0, Kd=0.40, slew 150°/s, CSV"
-          ],
-          [
-            "updatedLQR.ino",
-            "50 Hz LQI (Integral Trim)",
-            "K₁=0.50, K₂=0.35, Ki=0.45, uI_max=15°, CSV"
-          ]
-        ]
-      }
-    ],
-    "downloads": [
-      {
-        "label": "logtvc.py",
-        "meta": "Python Logger · 30 KB",
-        "href": "downloads/tvc-gimbal/logtvc.py"
-      },
-      {
-        "label": "PID.ino",
-        "meta": "Arduino 50 Hz PID · 15 KB",
-        "href": "downloads/tvc-gimbal/PID.ino"
-      },
-      {
-        "label": "updatedLQR-LQI.ino",
-        "meta": "Arduino LQI Trim · 14 KB",
-        "href": "downloads/tvc-gimbal/updatedLQR-LQI.ino"
-      },
-      {
-        "label": "LQR.ino",
-        "meta": "Arduino LQR · 7.4 KB",
-        "href": "downloads/tvc-gimbal/LQR.ino"
-      },
-      {
-        "label": "gy87.ino",
-        "meta": "GY-87 IMU Sketch · 5.7 KB",
-        "href": "downloads/tvc-gimbal/gy87.ino"
-      },
-      {
-        "label": "LQRscript.m",
-        "meta": "MATLAB Bryson LQR · 3.2 KB",
-        "href": "downloads/tvc-gimbal/LQRscript.m"
-      },
-      {
-        "label": "simulation.m",
-        "meta": "Simulink Generator · 7.4 KB",
-        "href": "downloads/tvc-gimbal/simulation.m"
-      },
-      {
-        "label": "import-serial-gy87.py",
-        "meta": "GY-87 Logger · 9.2 KB",
-        "href": "downloads/tvc-gimbal/import-serial-gy87.py"
-      },
-      {
-        "label": "tvc_log_20261223_193642.xlsx",
-        "meta": "3,029-Row PID Log · 245 KB",
-        "href": "downloads/tvc-gimbal/tvc_log_20261223_193642.xlsx"
-      },
-      {
-        "label": "first-PID.xlsx",
-        "meta": "1,579-Row PID Log · 41 KB",
-        "href": "downloads/tvc-gimbal/first-PID.xlsx"
-      },
-      {
-        "label": "TVC_LQR_Analysis.xlsx",
-        "meta": "LQR Analysis · 385 KB",
-        "href": "downloads/tvc-gimbal/TVC_LQR_Analysis.xlsx"
-      },
-      {
-        "label": "MPU6050_Analysis_20261213.xlsx",
-        "meta": "IMU Baseline · 143 KB",
-        "href": "downloads/tvc-gimbal/MPU6050_Analysis_20261213_165450.xlsx"
-      },
-      {
-        "label": "TVC-SolidWorks-Assembly.rar",
-        "meta": "CAD Archive · 1.0 MB",
-        "href": "downloads/tvc-gimbal/TVC-SolidWorks-Assembly.rar"
-      }
-    ],
-    "tools": [
-      "MATLAB",
-      "Simulink",
-      "Arduino / C++",
-      "Python",
-      "openpyxl",
-      "pyserial",
-      "SolidWorks",
-      "MPU-6050 / GY-87"
-    ],
-    "files": [
-      "logtvc.py",
-      "PID/PID.ino",
-      "updatedLQR/updatedLQR.ino",
-      "LQR/LQR.ino",
-      "gy87/gy87.ino",
-      "LQRscript.m",
-      "simulation.m",
-      "import serial.py",
-      "tvc_log_20261223_193642.xlsx",
-      "first PID.xlsx",
-      "TVC_LQR_Analysis.xlsx",
-      "MPU6050_Analysis_20261213_165450.xlsx",
-      "Assembly.rar & 12 SolidWorks files"
-    ],
-    "images": [
-      {
-        "src": "assets/images/tvc-gimbal/simulink-analysis.webp",
-        "caption": "Simulink 1-DOF LQR Nonlinear Plant & Step Comparison",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/tvc-gimbal/assembly.webp",
-        "caption": "2D Gimbal Ducted TVC SolidWorks Assembly",
-        "category": "CAD & Drawings"
-      },
-      {
-        "src": "assets/images/tvc-gimbal/real-time-data.webp",
-        "caption": "Excel Telemetry Log — Valid LQR Runs (K1=0.80, K2=0.15)",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/tvc-gimbal/thruster.webp",
-        "caption": "Gimbaled Thruster Shroud Ring CAD",
-        "category": "CAD & Drawings"
-      },
-      {
-        "src": "assets/images/tvc-gimbal/connector-2.webp",
-        "caption": "Gimbal Linkage Connector Part 2",
-        "category": "CAD & Drawings"
-      },
-      {
-        "src": "assets/images/tvc-gimbal/connector-3.webp",
-        "caption": "Gimbal Linkage Connector Part 3",
-        "category": "CAD & Drawings"
-      },
-      {
-        "src": "assets/images/tvc-gimbal/connector.webp",
-        "caption": "Gimbal Linkage Connector Part 1",
-        "category": "CAD & Drawings"
-      },
-      {
-        "src": "assets/images/tvc-gimbal/servo-angle.webp",
-        "caption": "Measured Servo Deflection Response Plot",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/tvc-gimbal/servo-motor.webp",
-        "caption": "MG90S Servo Bracket Mount CAD",
-        "category": "CAD & Drawings"
-      },
-      {
-        "src": "assets/images/tvc-gimbal/tilt-angle.webp",
-        "caption": "Measured Vehicle Tilt Angle Stabilization Plot",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/tvc-gimbal/tvc-rig-front-prototype.webp",
-        "caption": "Physical 1-DOF / 2D TVC Rig — Front View with Gimbal Ring & Arduino",
-        "category": "Hardware & Prototypes"
-      },
-      {
-        "src": "assets/images/tvc-gimbal/tvc-rig-tilted-prototype.webp",
-        "caption": "Physical TVC Rig — Tilted Gimbal, Servo Linkage & Ducted Shroud",
-        "category": "Hardware & Prototypes"
-      }
-    ]
+    "pinned": false
   },
   {
     "id": "cd-nozzle-matlab",
-    "code": "PROJ-06",
+    "code": "PROJ-05",
     "title": "Compressible C-D Nozzle Flow, Shocks & Plume Solver",
     "subtitle": "MATLAB Numerical Analysis · Newton-Raphson, Lagrange Interpolation & Gas Dynamics",
     "discipline": "Thermal & Fluids",
@@ -1778,11 +1611,12 @@ window.PORTFOLIO_PROJECTS = [
         "caption": "Theoretical Area–Mach Relation (Subsonic & Supersonic Branches)",
         "category": "Plots & Analysis"
       }
-    ]
+    ],
+    "pinned": false
   },
   {
     "id": "brayton-cycle",
-    "code": "PROJ-07",
+    "code": "PROJ-06",
     "title": "Two-Stage Regenerative Brayton Cycle Power Plant",
     "subtitle": "EES Thermodynamic Modeling (17.54 MW) & Commercial Load Distribution",
     "discipline": "Thermal & Fluids",
@@ -2063,11 +1897,12 @@ window.PORTFOLIO_PROJECTS = [
         "caption": "Net Specific Work Derivation Snapshot",
         "category": "Plots & Analysis"
       }
-    ]
+    ],
+    "pinned": false
   },
   {
     "id": "mom-storm-surge",
-    "code": "PROJ-08",
+    "code": "PROJ-07",
     "title": "ME-212 Static Sector-Gate Storm Surge Barrier",
     "subtitle": "Head of System Engineering (Sheikh Consultants) · Balsa K-Truss & Buckling Design",
     "discipline": "Structures & FEA",
@@ -2230,404 +2065,12 @@ window.PORTFOLIO_PROJECTS = [
         "caption": "Warren Truss Candidate — CAD Drawing Iteration",
         "category": "CAD & Drawings"
       }
-    ]
-  },
-  {
-    "id": "md-p5-bolted-bracket",
-    "code": "PROJ-09",
-    "title": "ME-307 P-5: Eccentrically Loaded Bolted Bracket",
-    "subtitle": "Bearing-Type vs. Slip-Critical Joints · EN 1993-1-8, RCSC & Sensitivity Study",
-    "discipline": "Machine Design",
-    "year": "2026",
-    "role": "Machine Design Analysis, CAD & Decision Study",
-    "institution": "NUST SMME · ME-307 Machine Design-I (Fall 2026)",
-    "team": "ME-307 Group Design Evaluation",
-    "highlight": "Config C: 3.68 / 5.00 · n_EC3 = 1.34 · P = 36 kN (R = 0)",
-    "cover": "assets/images/md-project/selected-model-cad.webp",
-    "coverFit": "contain",
-    "summary": "Comparative design evaluation of three bolted-joint configurations for an S275 structural steel cantilever bracket (15 mm plate on 20 mm flange) carrying a repeated 36 kN pulsating load (R = 0) at 350 mm eccentricity (M = 12.60 kN·m). Grounded in Shigley, Khurmi & Gupta, EN 1993-1-8, RCSC, and documented bolt fatigue failure case studies.",
-    "overview": "Evaluates Config A (4×M20 Class 8.8 bearing), Config B (6×M16 Class 8.8 bearing), and Config C (4×M20 Class 10.9 slip-critical). Shows why minimum plate height (160 mm) nearly yields in net-section bending (250.9 MPa, n = 1.10 → requires h ≥ 200 mm) and establishes exact friction (μ) and torque-scatter thresholds where Config C flips to Config B.",
-    "metrics": [
-      {
-        "value": "36 kN",
-        "label": "Repeated Load (R = 0, e = 350 mm)"
-      },
-      {
-        "value": "12.60 kN·m",
-        "label": "Eccentric Moment (M = P·e)"
-      },
-      {
-        "value": "51.31 kN",
-        "label": "Max Bolt Shear (A & C; B: 32.85 kN)"
-      },
-      {
-        "value": "3.68 / 5.00",
-        "label": "Config C Weighted Score (#1)"
-      },
-      {
-        "value": "μ ≥ 0.374",
-        "label": "EN 1993-1-8 Slip Break-Even"
-      },
-      {
-        "value": "h ≥ 200 mm",
-        "label": "Min Safe Bracket Height (n = 2.12)"
-      }
     ],
-    "methodology": [
-      "Elastic Vector Superposition (Shigley Sec. 8-12): Separated primary direct shear (F' = P/n) and secondary rotational shear (F'' = Mr/Σr²). Critical right-hand bolts carry 51.31 kN (A & C) vs. 32.85 kN (B).",
-      "Static Checks & Bearing Stress: Both A & B achieve identical Distortion-Energy bolt shear safety factors (n_DE = 2.33 shank, 1.67 root), while B reduces S275 bracket bearing stress by 20% (136.89 MPa vs. 171.03 MPa).",
-      "Slip-Critical Design & EN 1993-1-8 Cross-Check: Class 10.9 proof load Fp = 203.35 kN, preload Fi = 152.51 kN (0.75 Fp, T = 610 N·m at K = 0.20) to 183.01 kN (0.90 Fp); paired with Class A blast-cleaned surface (μ = 0.50), yields n_EC3 = 1.34 (ULS γM3 = 1.25) and n_Shigley = 1.49, plus n_DE = 3.32 post-slip backup.",
-      "Failure Case Study Grounding: Referenced CTL Engineering overhead-crane bolt fatigue fractography and Zhou et al. railway truss bridge bolt failures to justify weighting repeated-load performance highest (30%).",
-      "Sensitivity & Flip Conditions: Unlubricated −2σ (−30%) preload scatter drops Fi to 106.76 kN (requiring μ ≥ 0.481); if μ ≤ 0.30 (Class C mill scale) or fatigue weight drops below 11.1%, recommendation flips to Config B."
-    ],
-    "equations": [
-      {
-        "name": "Resultant Bolt Shear Force",
-        "formula": "F_i = √(F'² + F_i''² + 2 F' F_i'' cos θ_i)   (F' = P/n,  F_i'' = M r_i / Σr²)"
-      },
-      {
-        "name": "EN 1993-1-8 Design Slip Resistance",
-        "formula": "F_{s,Rd} = k_s · n · μ · F_{p,C} / γ_{M3} = 68.60 kN  (Class A, μ = 0.50)"
-      },
-      {
-        "name": "Tightening Torque Formula",
-        "formula": "T = K · F_i · d = 0.20 × 152.5 kN × 0.020 m = 610 N·m"
-      }
-    ],
-    "tables": [
-      {
-        "title": "Side-by-Side Comparison: Config A vs. B vs. C (Identical Criteria)",
-        "headers": [
-          "Criterion",
-          "A: 4×M20 8.8 Bearing",
-          "B: 6×M16 8.8 Bearing",
-          "C: 4×M20 10.9 Slip-Crit."
-        ],
-        "rows": [
-          [
-            "Max Bolt Shear (kN)",
-            "51.31",
-            "32.85",
-            "51.31 (via friction)"
-          ],
-          [
-            "Shear FoS (DE) Shank / Root",
-            "2.33 / 1.67",
-            "2.33 / 1.67",
-            "3.32 / 2.38 (backup)"
-          ],
-          [
-            "Bracket Bearing Stress / FoS",
-            "171.03 MPa (1.61)",
-            "136.89 MPa (2.01)",
-            "0 until slip (1.61 backup)"
-          ],
-          [
-            "Slip Resistance (μ = 0.50)",
-            "None",
-            "None",
-            "76.26 kN (EC3: 68.60 kN)"
-          ],
-          [
-            "Net-Section Stress (rec. h)",
-            "129.8 MPa (n=2.12)",
-            "140.0 MPa (n=1.96)",
-            "129.8 MPa (n=2.12)"
-          ],
-          [
-            "Weighted Decision Score",
-            "3.18 / 5.00 (#3)",
-            "3.25 / 5.00 (#2)",
-            "3.68 / 5.00 (#1)"
-          ]
-        ]
-      },
-      {
-        "title": "EN 1993-1-8 Surface Slip-Class Check (γM3 = 1.25 Fatigue)",
-        "headers": [
-          "Surface Class",
-          "μ",
-          "F_s,Rd (kN)",
-          "n vs. 51.31 kN",
-          "Outcome"
-        ],
-        "rows": [
-          [
-            "Class A / RCSC B (Blasted)",
-            "0.50",
-            "68.60",
-            "1.34",
-            "PASS"
-          ],
-          [
-            "Class B (Zn-Silicate Paint)",
-            "0.40",
-            "54.88",
-            "1.07",
-            "Marginal"
-          ],
-          [
-            "Class C / RCSC A (Mill Scale)",
-            "0.30",
-            "41.16",
-            "0.80",
-            "Slips"
-          ],
-          [
-            "Class D (Untreated)",
-            "0.20",
-            "27.44",
-            "0.53",
-            "Slips"
-          ]
-        ]
-      }
-    ],
-    "tools": [
-      "Shigley Ch. 8",
-      "Khurmi & Gupta",
-      "EN 1993-1-8",
-      "RCSC",
-      "SolidWorks",
-      "MATLAB Plots"
-    ],
-    "files": [
-      "Selected Model CAD.JPG",
-      "Bracket Part.SLDPRT",
-      "9× P-5 analysis & CAD figures",
-      "P5_README_final.md"
-    ],
-    "images": [
-      {
-        "src": "assets/images/md-project/selected-model-cad.webp",
-        "caption": "Selected Cantilever Bracket SolidWorks CAD Model (4×M20 Pattern)",
-        "category": "CAD & Drawings"
-      },
-      {
-        "src": "assets/images/md-project/config-c-slip-resistance-preload-scatter-sensitivity.webp",
-        "caption": "Config C Slip Resistance & Preload-Scatter Sensitivity (μ vs. Fi)",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/md-project/decision-matrix-cost-weight-sensitivity.webp",
-        "caption": "Decision Matrix Cost-Weight Sensitivity Plot",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/md-project/decision-matrix-weight-sensitivity.webp",
-        "caption": "Decision Matrix Fatigue-Weight Sensitivity (16.0% / 11.1% Thresholds)",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/md-project/decision-matrix.webp",
-        "caption": "Weighted Decision Matrix — Config C Ranks 1st (3.68 / 5.00)",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/md-project/repeated-pulstaing-load-history.webp",
-        "caption": "Repeated Zero-to-Max Pulsating Load History (P = 36 kN, R = 0)",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/md-project/sfcomparison.webp",
-        "caption": "Safety Factor Comparison Across Configurations A, B & C",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/md-project/servicestresscomparison.webp",
-        "caption": "Service Stress Comparison vs. S275 Yield (275 MPa)",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/md-project/internet1.webp",
-        "caption": "Industrial Eccentrically Loaded Bolted Bracket Reference",
-        "category": "CAD & Drawings"
-      }
-    ]
-  },
-  {
-    "id": "md-p3-lighting-pole",
-    "code": "PROJ-10",
-    "title": "ME-307 P-3: Lighting Pole Base Joint Wind Fatigue",
-    "subtitle": "Infinite-Life (>10⁸ Cycles) Weld Configuration Evaluation & Gusset Paradox",
-    "discipline": "Machine Design",
-    "year": "2026",
-    "role": "Weld Fatigue Analysis & Decision Evaluation",
-    "institution": "NUST SMME · ME-307 Machine Design-I (Fall 2026)",
-    "team": "ME-307 Group Design Evaluation",
-    "highlight": "Config B Recommended · Gussets Hit 65–66 MPa (Kfs=2.7)",
-    "cover": "assets/images/md-project/selected-p3.webp",
-    "coverFit": "cover",
-    "summary": "High-cycle wind fatigue evaluation (>10⁸ vortex-shedding cycles) for a 9 m tubular steel lighting pole (168.3 mm OD × 6 mm wall) bolted to a 25 mm base plate under M = 4 ± 3 kN·m. Proves why adding four triangular stiffener gussets (Config C) degrades fatigue life compared to flush full-penetration groove welds (Config B).",
-    "overview": "Engineers often assume adding triangular gussets automatically strengthens a pole base. Using Shigley Ch. 9 and Khurmi & Gupta Ch. 10 weld-throat mechanics and fatigue stress-concentration factors (Kfs), this study quantifies the exact hotspot shift: parallel gusset weld terminations amplify stress by Kfs = 2.7, creating 65–66 MPa peak alternating stress—more than double Config A (26.48 MPa) or Config B (25.03–30.03 MPa).",
-    "metrics": [
-      {
-        "value": "> 10⁸",
-        "label": "Target Wind Fatigue Cycles"
-      },
-      {
-        "value": "4 ± 3 kN·m",
-        "label": "Bending Load (R = 1/7)"
-      },
-      {
-        "value": "119,869 mm³",
-        "label": "Pole Section Modulus (Z)"
-      },
-      {
-        "value": "Kfs = 2.7",
-        "label": "Gusset Tip Concentration (C)"
-      },
-      {
-        "value": "65–66 MPa",
-        "label": "Config C Peak Alt. Stress"
-      },
-      {
-        "value": "25.03 MPa",
-        "label": "Config B Flush Ground Alt. Stress"
-      }
-    ],
-    "methodology": [
-      "Section Properties & Nominal Stress: Computed tubular pole A = 3,059.3 mm², I = 1.009×10⁷ mm⁴, Z = 119,869 mm³, giving σm = 33.37 MPa, σa = 25.03 MPa, and σmax = 58.40 MPa in the 6 mm wall.",
-      "Config A — Double Socket Fillets (h = 6 mm): Combined Iu = π(ro³ + ri³) = 3.371×10⁶ mm³, nominal τmax = 41.19 MPa (τa = 17.65 MPa). With Kfs = 1.5, peak alternating stress is 26.48 MPa; upgrading to h = 8 mm cuts τa to 13.24 MPa.",
-      "Config B — Full-Penetration Groove Weld + Backing Ring: Full 6 mm wall load path with Kfs = 1.2 reinforced (30.03 MPa) or 1.0 ground flush (25.03 MPa); ultrasonic testing (UT) inspectable if backing ring root is properly fused.",
-      "Config C — Socket + 4 Triangular Gussets: Abrupt longitudinal weld ends occur at height where M is still ~97% of base moment. Applying Kfs = 2.7 creates ~65–66 MPa alternating stress in the thin pole shell HAZ, plus crowded weld toes blocking NDT.",
-      "Weighted Matrix & Recommendation: Weighted 40% high-cycle fatigue, 20% NDT inspectability, 15% static margin, 15% cost, 10% durability. Recommended Config B (ground flush + 100% UT + preheat), with 8 mm Config A as fallback if UT is unavailable."
-    ],
-    "equations": [
-      {
-        "name": "Circular Double Fillet Moment of Inertia",
-        "formula": "I = 0.707 · h · π (ro³ + ri³) = 1.430 × 10⁷ mm⁴   (h = 6 mm)"
-      },
-      {
-        "name": "Khurmi & Gupta / Shigley Equivalence",
-        "formula": "σ_b,max = 5.66 M / (π s d²) ≡ M r / (0.707 π h r³)"
-      },
-      {
-        "name": "Peak Amplified Alternating Stress",
-        "formula": "σ_a,local = Kfs · σ_a   (B: 25–30 | A: 26.5 | C: 65–66 MPa)"
-      }
-    ],
-    "tables": [
-      {
-        "title": "Side-by-Side Comparison of Lighting Pole Base Weld Configurations",
-        "headers": [
-          "Criterion",
-          "Config A (Socket 6 mm)",
-          "Config B (Full-Pen Groove)",
-          "Config C (Socket + 4 Gussets)"
-        ],
-        "rows": [
-          [
-            "Nominal Max Stress",
-            "41.19 MPa (shear)",
-            "58.40 MPa (normal)",
-            "< 41.2 base; ~24 alt. at tip"
-          ],
-          [
-            "Governing Kfs",
-            "1.5 (transverse toe)",
-            "1.2 (1.0 ground flush)",
-            "2.7 (parallel weld end)"
-          ],
-          [
-            "Peak Alt. Stress Kfs·σa",
-            "26.48 MPa",
-            "30.03 MPa (25.03 flush)",
-            "≈ 65–66 MPa (HOTSPOT)"
-          ],
-          [
-            "Infinite-Life Fatigue (>10⁸)",
-            "Moderate–Good",
-            "Good–High (Recommended)",
-            "POOR (crack starter)"
-          ],
-          [
-            "NDT Inspectability",
-            "Moderate (blind inside)",
-            "UT-inspectable",
-            "Poor (crowded toes)"
-          ]
-        ]
-      }
-    ],
-    "tools": [
-      "Shigley Ch. 9",
-      "Khurmi & Gupta Ch. 10",
-      "AASHTO Fatigue",
-      "SolidWorks",
-      "MATLAB Plots"
-    ],
-    "files": [
-      "Selected P3.JPG",
-      "12× P-3 weld schematics & sensitivity charts",
-      "P3_README.md"
-    ],
-    "images": [
-      {
-        "src": "assets/images/md-project/selected-p3.webp",
-        "caption": "Selected Pole-to-Base-Plate SolidWorks CAD Concept",
-        "category": "CAD & Drawings"
-      },
-      {
-        "src": "assets/images/md-project/config-a-socket-joint-in-out-fillets.webp",
-        "caption": "Config A — Socket Joint with Inside & Outside Fillet Welds",
-        "category": "CAD & Drawings"
-      },
-      {
-        "src": "assets/images/md-project/config-a.webp",
-        "caption": "Config A — Geometric & Weld Cross-Section Schematic",
-        "category": "CAD & Drawings"
-      },
-      {
-        "src": "assets/images/md-project/config-b-full-pen-groove-backing-ring.webp",
-        "caption": "Config B — Full-Penetration Groove Weld with Backing Ring",
-        "category": "CAD & Drawings"
-      },
-      {
-        "src": "assets/images/md-project/config-b.webp",
-        "caption": "Config B — Groove Weld Cross-Section Schematic",
-        "category": "CAD & Drawings"
-      },
-      {
-        "src": "assets/images/md-project/config-c-gusset-tip-sensitivity.webp",
-        "caption": "Config C — Gusset Height & Tip Kfs Sensitivity Analysis",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/md-project/config-c-socket-and-4-triangular-gussets.webp",
-        "caption": "Config C — Socket Joint with 4 Triangular Stiffener Gussets",
-        "category": "CAD & Drawings"
-      },
-      {
-        "src": "assets/images/md-project/config-c.webp",
-        "caption": "Config C — Gusseted Joint Schematic & Stress Hotspot",
-        "category": "CAD & Drawings"
-      },
-      {
-        "src": "assets/images/md-project/infinte-life-fatigue-safety-factors.webp",
-        "caption": "Infinite-Life Fatigue Safety Factors Comparison (>10⁸ Cycles)",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/md-project/local-peak-alternating-stress.webp",
-        "caption": "Local Peak Alternating Stress (Kfs · σa) — A vs. B vs. C",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/md-project/weighted-decision-matrix-p3.webp",
-        "caption": "ME-307 P-3 Weighted Decision Matrix Results",
-        "category": "Plots & Analysis"
-      },
-      {
-        "src": "assets/images/md-project/fluctuating-wind-bending-history.webp",
-        "caption": "Fluctuating Wind Bending Moment History (M = 4 ± 3 kN·m, R = 1/7)",
-        "category": "Plots & Analysis"
-      }
-    ]
+    "pinned": false
   },
   {
     "id": "fluid-mech-rainwater",
-    "code": "PROJ-11",
+    "code": "PROJ-08",
     "title": "Modular Rainwater Harvesting & Flood Gate System",
     "subtitle": "SolidWorks CAD, Hydrostatic Gate Analysis & Bernoulli Free-Jet MATLAB Study",
     "discipline": "Thermal & Fluids",
@@ -2780,415 +2223,7 @@ window.PORTFOLIO_PROJECTS = [
         "caption": "System Parameter Snapshot",
         "category": "Plots & Analysis"
       }
-    ]
-  },
-  {
-    "id": "bicycle-crank-fea",
-    "code": "PROJ-12",
-    "title": "Bicycle Crank Arm CAD & Multi-Material FEA",
-    "subtitle": "SolidWorks 3D Modeling & 3 Iterative ANSYS Workbench Structural Studies",
-    "discipline": "Structures & FEA",
-    "year": "2025",
-    "role": "CAD Modeling & Structural FEA",
-    "institution": "NUST SMME",
-    "team": "Individual Study",
-    "highlight": "3 ANSYS Iterations · AL 6061-T6 / Steel / 2024-T6",
-    "cover": null,
-    "blueprint": {
-      "kind": "crank-arm",
-      "label": "SOLIDWORKS + ANSYS WORKBENCH PACKAGE",
-      "spec1": "MAT 1: AL 6061-T6",
-      "spec2": "MAT 2: STRUCT. STEEL",
-      "spec3": "MAT 3: AL 2024-T6"
-    },
-    "summary": "Parametric SolidWorks 3D bicycle crank arm evaluated across three iterative ANSYS Workbench static structural projects comparing Structural Steel, Aluminum 6061-T6, and wrought Aluminum 2024-T6 material definitions.",
-    "overview": "This CAD/CAE repository tracks progressive finite-element setup refinement rather than static screenshots—containing the native SolidWorks part file alongside three complete ANSYS Workbench (.wbpj) databases, engineering MatML material XMLs, solver journals, and structural result files.",
-    "metrics": [
-      {
-        "value": "3 Studies",
-        "label": "Iterative ANSYS .wbpj Projects"
-      },
-      {
-        "value": "AL 6061-T6",
-        "label": "Iteration 1 Alloy"
-      },
-      {
-        "value": "Struct. Steel",
-        "label": "Iteration 2 Baseline"
-      },
-      {
-        "value": "AL 2024-T6",
-        "label": "Iteration 3 High-Strength Alloy"
-      }
     ],
-    "methodology": [
-      "Parametric CAD Geometry: Modeled crank arm spindle eye, tapered beam body, weight-relief geometry, and pedal boss in SolidWorks (Bicycle Crank Arm.SLDPRT).",
-      "Iterative Material Benchmarking: Extracted MatML material definitions directly from SYS.engd across all three ANSYS simulations to compare strength-to-weight response between AL 6061-T6, Structural Steel, and wrought AL 2024-T6.",
-      "Reproducible Workbench Archives: Preserved session journals (.wbjn), engineering data XMLs, and solver logs inside organized dp0 directories."
-    ],
-    "equations": [],
-    "tables": [
-      {
-        "title": "ANSYS Workbench Iteration Matrix (Verified from .engd Files)",
-        "headers": [
-          "Project File",
-          "Assigned Material",
-          "Artifacts Included"
-        ],
-        "rows": [
-          [
-            "Bicycle crank arm first simulation.wbpj",
-            "AL 6061-T6 & Structural Steel",
-            ".mechdb, .engd, .wbjn, .rst"
-          ],
-          [
-            "Bicycle crank arm second simulation.wbpj",
-            "Structural Steel",
-            ".mechdb, .engd, .wbjn, .rst"
-          ],
-          [
-            "Crank Arm Third Simulation.wbpj",
-            "Wrought Aluminum 2024-T6",
-            ".mechdb, .engd, .wbjn, .rst"
-          ]
-        ]
-      }
-    ],
-    "tools": [
-      "SolidWorks",
-      "ANSYS Workbench",
-      "ANSYS Mechanical",
-      "MatML / XML"
-    ],
-    "files": [
-      "Bicycle Crank Arm.SLDPRT",
-      "Bicycle crank arm first simulation.wbpj",
-      "Bicycle crank arm second simulation.wbpj",
-      "Crank Arm Third Simulation.wbpj",
-      "README.md"
-    ],
-    "images": []
-  },
-  {
-    "id": "cfd-simulations-suite",
-    "code": "PROJ-13",
-    "title": "ANSYS CFD Suite, CalculiX & Numerical Root Solver",
-    "subtitle": "CD Nozzle, Pipe Thermal & Entrance CFD, Thin-Walled Research + MATLAB Tool",
-    "discipline": "Thermal & Fluids",
-    "year": "2026",
-    "role": "CFD Setup, Research Modeling & Solver Coding",
-    "institution": "NUST SMME",
-    "team": "Individual Repository",
-    "highlight": "4 ANSYS Projects · CalculiX Suite · 604-Line MATLAB Solver",
-    "cover": null,
-    "blueprint": {
-      "kind": "cfd-suite",
-      "label": "ANSYS FLUENT / CCX / MATLAB SUITE",
-      "spec1": "CD NOZZLE + PIPE CFD",
-      "spec2": "THIN-WALLED AL PAPER",
-      "spec3": "5-METHOD ROOT SOLVER"
-    },
-    "summary": "Consolidated CFD and numerical methods toolkit containing four ANSYS Workbench projects (Convergent-Divergent Nozzle, CFD Pipe Thermal, Pipe Entrance Flow, and Thin-Walled Structures Research Paper), the CalculiX 2.10 verification deck suite, laminar flow handouts, and a 604-line interactive MATLAB root-finding solver.",
-    "overview": "Serves as a reusable simulation and numerical verification workspace combining commercial CAE workflows (ANSYS Fluent, DesignModeler, Mechanical) with open-source FEA benchmarks (CalculiX ccx_2.10_tests) and custom MATLAB scripting for Newton, Secant, Bisection, Fixed-Point, and False-Position algorithms.",
-    "metrics": [
-      {
-        "value": "4 Projects",
-        "label": "ANSYS Workbench (.wbpj)"
-      },
-      {
-        "value": "5 Methods",
-        "label": "Interactive Root-Finding Solver"
-      },
-      {
-        "value": "604 Lines",
-        "label": "NumericalSolver.m CLI Tool"
-      },
-      {
-        "value": "700+ Files",
-        "label": "CalculiX ccx_2.10 Test Decks"
-      }
-    ],
-    "methodology": [
-      "Compressible & Internal Pipe CFD: Configured CD nozzle compressible flow, thermal conjugate/pipe heat-transfer (CFD pipe thermal.wbpj), and hydrodynamic entrance-region flow (pipe entrance.wbpj) in ANSYS Workbench with journaled workflows.",
-      "Thin-Walled Structures Study: Modeled a custom Aluminum Alloy Table 1 structural assembly inside Thin Walled Structures Research Paper.wbpj.",
-      "Interactive MATLAB Solver (NumericalSolver.m): Parses arbitrary user equations f(x), uses central-difference numerical derivatives (h = 1e-7), outputs formatted iteration tables, flags convergence/divergence, and runs all 5 root-finding methods side-by-side."
-    ],
-    "equations": [
-      {
-        "name": "Numerical Derivative (Central Difference)",
-        "formula": "f'(x) ≈ [f(x + h) − f(x − h)] / (2h),   h = 10⁻⁷"
-      },
-      {
-        "name": "Newton's Iteration",
-        "formula": "x_{n+1} = x_n − f(x_n) / f'(x_n)"
-      }
-    ],
-    "tables": [
-      {
-        "title": "Repository Contents & Verified Modules",
-        "headers": [
-          "Module",
-          "Platform",
-          "Focus"
-        ],
-        "rows": [
-          [
-            "CD nozzle.wbpj",
-            "ANSYS Fluent / WB",
-            "Convergent-divergent nozzle CFD"
-          ],
-          [
-            "CFD pipe thermal.wbpj",
-            "ANSYS Fluent / WB",
-            "Thermal fluid flow in pipes"
-          ],
-          [
-            "pipe entrance.wbpj",
-            "ANSYS Fluent / WB",
-            "Laminar/developing pipe entrance flow"
-          ],
-          [
-            "Thin Walled Structures Research Paper.wbpj",
-            "ANSYS Mechanical",
-            "Aluminum Alloy Table 1 structural model"
-          ],
-          [
-            "NumericalSolver.m",
-            "MATLAB (604 lines)",
-            "Newton, Secant, Bisection, Fixed-Point, Regula Falsi"
-          ],
-          [
-            "ccx_2.10_tests/",
-            "CalculiX (ccx)",
-            "Reference FEA .inp / .ref verification decks"
-          ]
-        ]
-      }
-    ],
-    "tools": [
-      "ANSYS Fluent",
-      "ANSYS Mechanical",
-      "DesignModeler",
-      "CalculiX (ccx)",
-      "MATLAB"
-    ],
-    "files": [
-      "CD nozzle.wbpj",
-      "CFD pipe thermal.wbpj",
-      "pipe entrance.wbpj",
-      "Thin Walled Structures Research Paper.wbpj",
-      "NumericalSolver.m",
-      "Handout_4.3_Laminar_*.pdf",
-      "ccx_2.10_tests/"
-    ],
-    "images": []
-  },
-  {
-    "id": "robotic-arm-cad",
-    "code": "PROJ-14",
-    "title": "Articulated Robotic Arm SolidWorks Assembly",
-    "subtitle": "Multi-Part 3D Manipulator Mechanism, Links, Joints & End Effector",
-    "discipline": "Marine & Robotics",
-    "year": "2025",
-    "role": "Mechanical CAD Designer",
-    "institution": "NUST SMME",
-    "team": "Individual CAD Package",
-    "highlight": "7 Engineered Parts · Full Top-Level .SLDASM",
-    "cover": null,
-    "blueprint": {
-      "kind": "robot-arm",
-      "label": "SOLIDWORKS MULTI-PART ASSEMBLY",
-      "spec1": "ASM: Assembly.SLDASM",
-      "spec2": "7 STRUCTURAL PARTS",
-      "spec3": "BASE · LINKS · GRIPPER"
-    },
-    "summary": "Complete multi-part SolidWorks CAD assembly of an articulated robotic arm manipulator comprising a rigid foundation base, dual structural arm links, motor mounting housing, actuation rod, joint connector, and end-effector hand mechanism.",
-    "overview": "Built natively in SolidWorks as an articulated mechanical assembly with mated joints, enabling clearance inspection, motion study preparation, and downstream 3D printing or machining.",
-    "metrics": [
-      {
-        "value": "1 .SLDASM",
-        "label": "Top-Level Mated Assembly"
-      },
-      {
-        "value": "7 .SLDPRT",
-        "label": "Unique Mechanical Parts"
-      },
-      {
-        "value": "2 Links",
-        "label": "Primary Articulated Arm Links"
-      },
-      {
-        "value": "End Effector",
-        "label": "Arm_hand.SLDPRT Mechanism"
-      }
-    ],
-    "methodology": [
-      "Structured Part Breakdown: Base foundation, Link1 and Link2 arm segments, Linkmotor housing, motorrod actuation shaft, joint connector hardware, and Arm_hand end-effector.",
-      "Top-Level Mating: Integrated all parts into Assembly.SLDASM to preserve relative degrees of freedom across base, shoulder, elbow, and wrist joints."
-    ],
-    "equations": [],
-    "tables": [
-      {
-        "title": "SolidWorks Bill of Parts",
-        "headers": [
-          "Part File",
-          "Mechanical Role"
-        ],
-        "rows": [
-          [
-            "Base.SLDPRT",
-            "Stationary foundation / mounting base"
-          ],
-          [
-            "Link1.SLDPRT / link2.SLDPRT",
-            "Primary articulated structural links"
-          ],
-          [
-            "Linkmotor.SLDPRT / motorrod.SLDPRT",
-            "Actuator mount & transmission rod"
-          ],
-          [
-            "connector.SLDPRT",
-            "Articulating joint / pivot connector"
-          ],
-          [
-            "Arm_hand.SLDPRT",
-            "End-effector / manipulator hand"
-          ],
-          [
-            "Assembly.SLDASM",
-            "Top-level mated robotic arm assembly"
-          ]
-        ]
-      }
-    ],
-    "tools": [
-      "SolidWorks",
-      "3D Assemblies",
-      "Mechanism Design"
-    ],
-    "files": [
-      "Assembly.SLDASM",
-      "Base.SLDPRT",
-      "Link1.SLDPRT",
-      "link2.SLDPRT",
-      "Linkmotor.SLDPRT",
-      "motorrod.SLDPRT",
-      "connector.SLDPRT",
-      "Arm_hand.SLDPRT"
-    ],
-    "images": []
-  },
-  {
-    "id": "team-95-chassis",
-    "code": "PROJ-15",
-    "title": "Team 95 Space-Frame Roll Cage Weldment",
-    "subtitle": "Tubular Automotive Chassis CAD · SolidWorks Weldments Submission",
-    "discipline": "Structures & FEA",
-    "year": "2025",
-    "role": "Chassis CAD & Weldments",
-    "institution": "NUST SMME · Team 95",
-    "team": "Team 95",
-    "highlight": "2.76 MB Single-Model Weldment .SLDPRT",
-    "cover": null,
-    "blueprint": {
-      "kind": "roll-cage",
-      "label": "SOLIDWORKS WELDMENTS CHASSIS",
-      "spec1": "TYPE: SPACE-FRAME",
-      "spec2": "FILE: 2.76 MB .SLDPRT",
-      "spec3": "SUBMITTED WELDMENT"
-    },
-    "summary": "Final tubular space-frame roll-cage chassis designed using SolidWorks Weldments for Team 95, consolidating triangulated structural members, cockpit protection hoops, and mounting interfaces into a single submission-ready CAD file.",
-    "overview": "Captures the finalized 2.76 MB SolidWorks weldment part ready for FEA impact/torsional checks, cut-list generation, and tube-bending manufacturing drawings.",
-    "metrics": [
-      {
-        "value": "2.76 MB",
-        "label": "Weldment CAD File Size"
-      },
-      {
-        "value": "SolidWorks",
-        "label": "3D Sketch & Weldment Profile"
-      },
-      {
-        "value": "Final Rev",
-        "label": "Submission-Ready Geometry"
-      }
-    ],
-    "methodology": [
-      "3D Tubular Framing: Built interconnected roll hoops, diagonal bracing, and side-impact members using SolidWorks 3D sketching and Weldment structural member profiles for accurate miter/cope trimming."
-    ],
-    "equations": [],
-    "tables": [],
-    "tools": [
-      "SolidWorks Weldments",
-      "3D Sketching",
-      "Chassis Design"
-    ],
-    "files": [
-      "Roll Cage Final-FINAL-final to submit new weldment.SLDPRT (2.76 MB)",
-      "README.md"
-    ],
-    "images": []
-  },
-  {
-    "id": "i-beam-fea",
-    "code": "PROJ-16",
-    "title": "I-Beam Structural FEA Workspace",
-    "subtitle": "STEP Geometry Exchange & ANSYS Workbench Structural Steel Analysis",
-    "discipline": "Structures & FEA",
-    "year": "2025",
-    "role": "CAD Prep & Structural FEA",
-    "institution": "NUST SMME",
-    "team": "Individual Study",
-    "highlight": "Neutral .STEP + ANSYS Structural Steel .wbpj",
-    "cover": null,
-    "blueprint": {
-      "kind": "i-beam",
-      "label": "STEP + ANSYS STRUCTURAL FEA",
-      "spec1": "GEOM: I Beam FEA.STEP",
-      "spec2": "MAT: STRUCT. STEEL",
-      "spec3": "SOLVER: ANSYS MECH."
-    },
-    "summary": "Finite element analysis workspace pairing a neutral STEP I-beam structural profile with ANSYS Workbench Mechanical (Structural Steel), alongside a companion SolidWorks crank-arm geometry for comparative bending studies.",
-    "overview": "Demonstrates neutral CAD-to-CAE geometry transfer (.STEP → ANSYS DesignModeler/Mechanical), material assignment from Engineering Data, solver setup, and design-point management.",
-    "metrics": [
-      {
-        "value": "STEP",
-        "label": "Neutral CAD Exchange Format"
-      },
-      {
-        "value": "Struct. Steel",
-        "label": "ANSYS Engineering Data"
-      },
-      {
-        "value": ".rst / .out",
-        "label": "Solver Result Archives"
-      }
-    ],
-    "methodology": [
-      "Geometry Exchange: Prepared I Beam FEA.STEP for platform-independent import into ANSYS Workbench.",
-      "Structural Setup: Assigned Structural Steel properties inside Engineering Data (SYS.engd) and archived full solution caches (.rst, .out, .dsp, .err) for post-processing."
-    ],
-    "equations": [
-      {
-        "name": "Euler–Bernoulli Flexure Formula",
-        "formula": "σ = M · y / I   (I-beam section bending verification)"
-      }
-    ],
-    "tables": [],
-    "tools": [
-      "ANSYS Workbench",
-      "SolidWorks",
-      "STEP / CAD Exchange",
-      "Structural Steel"
-    ],
-    "files": [
-      "I Beam FEA.STEP",
-      "I beam analysis not good.wbpj",
-      "Bicycle Crank Arm.SLDPRT",
-      "SYS.engd & solver outputs",
-      "README.md"
-    ],
-    "images": []
+    "pinned": false
   }
 ];
