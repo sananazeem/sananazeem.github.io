@@ -2485,3 +2485,139 @@ button, input, select, textarea {
   .video-proof-grid { grid-template-columns: 1fr; }
   .video-card-wide { grid-column: span 1; }
 }
+
+/* ==========================================================================
+   AUDIT POLISH: ACCESSIBILITY, TYPOGRAPHY, BALANCED GRIDS & VIDEO FRAMING
+   ========================================================================== */
+
+/* Visible keyboard focus rings */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Urdu / Arabic font fallback */
+.ur-text {
+  font-family: 'Noto Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+  font-weight: 600;
+  unicode-bidi: isolate;
+}
+
+/* Prevent badge wrapping on CAT-01 / CAT-02 / CAT-03 etc. */
+.tool-card-head .mono-label,
+.sheet-tag,
+.card-code,
+.card-cat,
+.pill-count {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* Faster, crisp scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Relax truncation on Flagship descriptions & Archive captions */
+.flagship-summary {
+  display: block;
+  overflow: visible;
+  -webkit-line-clamp: unset;
+}
+.archive-tile-title {
+  white-space: normal;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+/* Marquee label WCAG AA contrast over bright CAD/plot images */
+.marquee-label {
+  inset: auto 6px 6px 6px;
+  padding: 0.32rem 0.55rem;
+  background: rgba(11, 16, 23, 0.88);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 3px;
+  color: #f4f7fb;
+  text-shadow: none;
+}
+
+/* Balanced 2-column desktop project grid (8 projects = 4 even rows) */
+.projects-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* Archive diagram/plot framing (never clip charts or schematics) */
+.archive-thumb.is-diagram {
+  background: #0d1624;
+  padding: 0.35rem;
+}
+.archive-thumb.is-diagram img {
+  object-fit: contain;
+  background: #ffffff;
+  border-radius: 2px;
+}
+
+/* Grouped video proof layouts (zero orphan cards, zero pillarboxes) */
+.video-group {
+  margin-bottom: 1.75rem;
+}
+.video-group:last-child {
+  margin-bottom: 0;
+}
+.video-group-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.45rem 0 0.7rem;
+  margin-bottom: 0.8rem;
+  border-bottom: 1px solid var(--line);
+}
+.video-row {
+  display: grid;
+  gap: 1.1rem;
+  align-items: start;
+}
+.video-row-mixed {
+  grid-template-columns: minmax(250px, 320px) minmax(0, 1fr);
+}
+.video-row-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.video-row-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.video-frame.is-portrait {
+  aspect-ratio: 9 / 16;
+  max-height: 520px;
+  background: #0b1017;
+}
+.video-frame.is-portrait video {
+  object-fit: cover;
+}
+.video-frame.is-landscape {
+  aspect-ratio: 16 / 9;
+  background: #0b1017;
+}
+.video-frame.is-landscape video {
+  object-fit: contain;
+}
+
+@media (max-width: 1120px) {
+  .video-row-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 900px) {
+  .video-row-mixed { grid-template-columns: 1fr; }
+  .video-row-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .video-frame.is-portrait { max-height: 460px; }
+}
+@media (max-width: 680px) {
+  .projects-grid,
+  .video-row-3,
+  .video-row-4 { grid-template-columns: 1fr; }
+  .video-frame.is-portrait { max-height: 540px; }
+}

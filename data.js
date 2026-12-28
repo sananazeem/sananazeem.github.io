@@ -1692,7 +1692,7 @@ window.PORTFOLIO_PROJECTS = [
     "institution": "NUST SMME · ME-16(C) · December 16, 2025",
     "team": "4 Members (M. Sanan Azeem, A. Moiz Bin Shahid, U. Munir, A. Amir)",
     "highlight": "ηth: 29.58% → 44.90% · ~40% Heat Loss Cut",
-    "cover": "assets/images/brayton-cycle/gemini-generated-image-yt30d1yt30d1yt30.webp",
+    "cover": "assets/images/brayton-cycle/brayton-plant-overview.webp",
     "coverFit": "contain",
     "summary": "Two-stage regenerative Brayton cycle modeled in EES with intercooling, reheating, and turbine/compressor efficiency sensitivity sweeps.",
     "overview": "Going beyond textbook air-standard idealizations, this Thermodynamics project explicitly incorporates variable specific heats, compressor/turbine isentropic efficiencies (ηc = ηt = 0.72), pressure ratios (rp = 16 across 150 → 600 → 2400 kPa), and a regenerator (ε = 0.50) to recover turbine exhaust heat—raising actual thermal efficiency by +15.3 percentage points without increasing Tmax = 1500 K.",
@@ -1860,7 +1860,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "images": [
       {
-        "src": "assets/images/brayton-cycle/gemini-generated-image-yt30d1yt30d1yt30.webp",
+        "src": "assets/images/brayton-cycle/brayton-plant-overview.webp",
         "caption": "Two-Stage Regenerative Brayton Cycle Schematic (States 1–10)",
         "category": "Schematics & P&ID"
       },

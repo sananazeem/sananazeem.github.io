@@ -9,10 +9,14 @@
   <meta property="og:title" content="Muhammad Sanan Azeem — Mechanical Engineering Portfolio">
   <meta property="og:description" content="8 focused engineering projects and 178 technical visuals featuring Team Salam AUV, AeroQuest Dart UAV, 1-DOF Gimbal TVC Rig, CFD/FEA, and Thermal-Fluids.">
   <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Muhammad Sanan Azeem — Mechanical Engineering Portfolio">
+  <meta name="twitter:description" content="Robotics, autonomous systems, thermal-fluids, and embedded controls at SMME, NUST Islamabad.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230b1017'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%235ca8ff' font-family='monospace' font-weight='700' font-size='24'%3EMSA%3C/text%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Arabic:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -80,32 +84,29 @@
             <h1 class="hero-greeting">Hey, I'm Sanan.</h1>
 
             <p class="hero-p">
-              I'm <strong>Muhammad Sanan Azeem</strong>, a Mechanical Engineering student at <strong>NUST Islamabad</strong>.
-              At <strong>RISE Lab, SMME, NUST</strong>, I worked on embedded systems and controls for a
-              <em>Single Actuator Driven Two-Fold Symmetric Mechanism</em> (a double-wheeled tumbling robot for versatile dynamic locomotion).
-              I'm currently interning at the <strong>Thermal Engineering Lab, USPCAS-E, NUST</strong>.
+              I'm <strong>Muhammad Sanan Azeem</strong>, a Mechanical Engineering student at <strong>SMME, NUST Islamabad</strong>
+              working across robotics, autonomous systems, thermal-fluids, and embedded controls.
+              I build, test, and instrument real hardware—grounding simulation in bench telemetry and disciplined failure analysis.
             </p>
 
             <p class="hero-p">
-              I lead <button type="button" class="inline-proj-link" data-open-project="team-salam-auv">Team Salam</button>,
-              a 6-DOF underwater vehicle that has passed wet testing as we continue developing the AUV, trading positive buoyancy against thruster load.
-              On the aero side, <button type="button" class="inline-proj-link" data-open-project="aeroquest-dart">AeroQuest Dart</button>
-              crashed in flight from a high launch angle of attack and poor CG placement that missed the 25% mean chord rule.
+              Currently, I intern at the <strong>Thermal Engineering Lab, USPCAS-E</strong> on UAV engine design and Li-ion battery thermal management,
+              following a research internship at <strong>RISE Lab, SMME</strong> building embedded controls for a biomimetic tumbling robot.
             </p>
 
             <p class="hero-p">
-              On the controls bench, our <button type="button" class="inline-proj-link" data-open-project="tvc-gimbal">1-DOF Gimbal TVC Rig</button>
-              tilts off-center due to an inherently unstable CG selection and low thrust from the BLDC 930KV motor, which lacks enough restoring torque
-              to hold its optimal centralized position. With minor manual interference we cut saturation from <strong>65.3% to 1.7%</strong>
-              and RMS error from <strong>12.75° to 8.31°</strong>, and are now redesigning the rig around a new CG position.
+              My flagship builds include <button type="button" class="inline-proj-link" data-open-project="team-salam-auv">Team Salam (6-DOF AUV)</button>,
+              <button type="button" class="inline-proj-link" data-open-project="aeroquest-dart">AeroQuest Dart (UAV)</button>, and a
+              <button type="button" class="inline-proj-link" data-open-project="tvc-gimbal">1-DOF Gimbal TVC Rig</button>.
+              Select any project to inspect CAD, telemetry, engineering tradeoffs, and post-test lessons.
             </p>
 
             <div class="hero-cta hero-cta-compact">
               <a href="#flagship" class="btn btn-primary">
-                Flagship Rigs &amp; Tradeoffs
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                Flagship Systems
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </a>
-              <a href="#gallery" class="btn btn-secondary">Visual Archive</a>
+              <a href="#" id="heroCvBtn" class="btn btn-secondary" download>Download CV (PDF)</a>
               <a href="https://github.com/sananazeem" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
             </div>
           </div>
@@ -143,7 +144,7 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-index">00 / PINNED FLAGSHIP SYSTEMS</span>
+            <span class="section-index">01 / PINNED FLAGSHIP SYSTEMS</span>
             <h2 class="section-title">Primary Engineering Focus</h2>
             <p class="section-desc">
               My three core hands-on systems—spanning underwater robotics, fixed-wing aerodynamics, and real-time single-axis thrust vectoring control.
@@ -160,132 +161,153 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-index">00.5 / VISUAL PROOF &amp; BENCH DEMOS</span>
+            <span class="section-index">02 / VISUAL PROOF &amp; BENCH DEMOS</span>
             <h2 class="section-title">Real Hardware &amp; Simulation Videos</h2>
             <p class="section-desc">
-              Unedited lab demos, ground checks, and live simulation runs documenting the RISE Lab double-wheeled tumbling robot,
-              Team Salam AUV simulator, and AeroQuest Dart airframe.
+              Unedited lab demos, ground checks, and live simulation runs grouped by platform. Aspect ratios auto-match each clip's natural orientation with crisp poster frames.
             </p>
           </div>
         </div>
 
-        <div class="video-proof-grid">
-          <article class="video-card video-card-wide">
-            <div class="video-frame">
-              <video controls preload="metadata" playsinline>
-                <source src="assets/videos/rise-lab-tumbling-robot.mp4" type="video/mp4">
-              </video>
-            </div>
-            <div class="video-meta">
-              <span class="flagship-disc">RISE LAB · SMME, NUST INTERNSHIP</span>
-              <h3>Single-Actuator Double-Wheeled Tumbling Robot</h3>
-              <p>Embedded systems and controls bench demo of a single actuator driven two-fold symmetric mechanism for versatile dynamic locomotion.</p>
-            </div>
-          </article>
+        <div class="video-group">
+          <div class="video-group-head">
+            <span class="mono-label">GROUP A · LAB &amp; SIMULATION</span>
+            <span class="sheet-tag">2 CLIPS</span>
+          </div>
+          <div class="video-row video-row-mixed">
+            <article class="video-card">
+              <div class="video-frame is-portrait">
+                <video controls preload="metadata" playsinline poster="assets/videos/posters/rise-lab-tumbling-robot.webp">
+                  <source src="assets/videos/rise-lab-tumbling-robot.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="video-meta">
+                <span class="flagship-disc">RISE LAB · SMME, NUST INTERNSHIP</span>
+                <h3>Single-Actuator Double-Wheeled Tumbling Robot</h3>
+                <p>Embedded systems and controls bench demo of a single actuator driven two-fold symmetric mechanism for versatile dynamic locomotion.</p>
+              </div>
+            </article>
 
-          <article class="video-card">
-            <div class="video-frame">
-              <video controls preload="metadata" playsinline>
-                <source src="assets/videos/auv-simulator-proof.mp4" type="video/mp4">
-              </video>
-            </div>
-            <div class="video-meta">
-              <span class="flagship-disc">TEAM SALAM · 6-DOF AUV</span>
-              <h3>AUV Physics &amp; Depth Simulator Run</h3>
-              <p>Live 6-DOF simulator with altitude, heading HUD, and Bullet3 OpenGL rigid-body visualization.</p>
-            </div>
-          </article>
+            <article class="video-card">
+              <div class="video-frame is-landscape">
+                <video controls preload="metadata" playsinline poster="assets/videos/posters/auv-simulator-proof.webp">
+                  <source src="assets/videos/auv-simulator-proof.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="video-meta">
+                <span class="flagship-disc">TEAM SALAM · 6-DOF AUV</span>
+                <h3>AUV Physics &amp; Depth Simulator Run</h3>
+                <p>Live 6-DOF simulator with altitude, heading HUD, and Bullet3 OpenGL rigid-body visualization.</p>
+              </div>
+            </article>
+          </div>
+        </div>
 
-          <article class="video-card">
-            <div class="video-frame">
-              <video controls preload="metadata" playsinline>
-                <source src="assets/videos/aeroquest-ground-test.mp4" type="video/mp4">
-              </video>
-            </div>
-            <div class="video-meta">
-              <span class="flagship-disc">AEROQUEST DART · UAV</span>
-              <h3>Pre-Flight Ground &amp; Gear Check</h3>
-              <p>Full-scale built airframe handling, landing gear stance, and control surface verification prior to flight.</p>
-            </div>
-          </article>
+        <div class="video-group">
+          <div class="video-group-head">
+            <span class="mono-label">GROUP B · AEROQUEST DART UAV</span>
+            <span class="sheet-tag">3 CLIPS</span>
+          </div>
+          <div class="video-row video-row-3">
+            <article class="video-card">
+              <div class="video-frame is-portrait">
+                <video controls preload="metadata" playsinline poster="assets/videos/posters/aeroquest-ground-test.webp">
+                  <source src="assets/videos/aeroquest-ground-test.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="video-meta">
+                <span class="flagship-disc">AEROQUEST DART · CHECK 01</span>
+                <h3>Pre-Flight Ground &amp; Gear Check</h3>
+                <p>Full-scale built airframe handling, landing gear stance, and control surface verification prior to flight.</p>
+              </div>
+            </article>
 
-          <article class="video-card">
-            <div class="video-frame">
-              <video controls preload="metadata" playsinline>
-                <source src="assets/videos/aeroquest-top-walkaround.mp4" type="video/mp4">
-              </video>
-            </div>
-            <div class="video-meta">
-              <span class="flagship-disc">AEROQUEST DART · UAV</span>
-              <h3>Wing Planform &amp; Tail Assembly</h3>
-              <p>Overhead inspection of the wing, fuselage bay, and tail surfaces (pre-crash build).</p>
-            </div>
-          </article>
+            <article class="video-card">
+              <div class="video-frame is-portrait">
+                <video controls preload="metadata" playsinline poster="assets/videos/posters/aeroquest-top-walkaround.webp">
+                  <source src="assets/videos/aeroquest-top-walkaround.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="video-meta">
+                <span class="flagship-disc">AEROQUEST DART · CHECK 02</span>
+                <h3>Wing Planform &amp; Tail Assembly</h3>
+                <p>Overhead inspection of the wing, fuselage bay, and tail surfaces (pre-crash build).</p>
+              </div>
+            </article>
 
-          <article class="video-card">
-            <div class="video-frame">
-              <video controls preload="metadata" playsinline>
-                <source src="assets/videos/aeroquest-airframe-closeup.mp4" type="video/mp4">
-              </video>
-            </div>
-            <div class="video-meta">
-              <span class="flagship-disc">AEROQUEST DART · UAV</span>
-              <h3>Airframe Close-Up Inspection</h3>
-              <p>Closer walkaround of the foam-composite fuselage, wing-root junction, and empennage.</p>
-            </div>
-          </article>
+            <article class="video-card">
+              <div class="video-frame is-portrait">
+                <video controls preload="metadata" playsinline poster="assets/videos/posters/aeroquest-airframe-closeup.webp">
+                  <source src="assets/videos/aeroquest-airframe-closeup.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="video-meta">
+                <span class="flagship-disc">AEROQUEST DART · CHECK 03</span>
+                <h3>Airframe Close-Up Inspection</h3>
+                <p>Closer walkaround of the foam-composite fuselage, wing-root junction, and empennage.</p>
+              </div>
+            </article>
+          </div>
+        </div>
 
-          <article class="video-card">
-            <div class="video-frame">
-              <video controls preload="metadata" playsinline>
-                <source src="assets/videos/tvc-bench-run-1.mp4" type="video/mp4">
-              </video>
-            </div>
-            <div class="video-meta">
-              <span class="flagship-disc">1-DOF TVC RIG · PROOF 01</span>
-              <h3>Gimbal Bench Test Run 1</h3>
-              <p>Tilts off-center due to inherently unstable CG selection and low BLDC 930KV thrust margin.</p>
-            </div>
-          </article>
+        <div class="video-group">
+          <div class="video-group-head">
+            <span class="mono-label">GROUP C · 1-DOF GIMBAL TVC RIG</span>
+            <span class="sheet-tag">4 CLIPS</span>
+          </div>
+          <div class="video-row video-row-4">
+            <article class="video-card">
+              <div class="video-frame is-portrait">
+                <video controls preload="metadata" playsinline poster="assets/videos/posters/tvc-bench-run-1.webp">
+                  <source src="assets/videos/tvc-bench-run-1.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="video-meta">
+                <span class="flagship-disc">1-DOF TVC · PROOF 01</span>
+                <h3>Bench Test Run 1</h3>
+                <p>Tilts off-center due to unstable CG selection and low BLDC 930KV thrust margin.</p>
+              </div>
+            </article>
 
-          <article class="video-card">
-            <div class="video-frame">
-              <video controls preload="metadata" playsinline>
-                <source src="assets/videos/tvc-bench-run-2.mp4" type="video/mp4">
-              </video>
-            </div>
-            <div class="video-meta">
-              <span class="flagship-disc">1-DOF TVC RIG · PROOF 02</span>
-              <h3>Gimbal Bench Test Run 2</h3>
-              <p>Active servo deflection fighting gravity torque while 930KV thrust remains below self-centering margin.</p>
-            </div>
-          </article>
+            <article class="video-card">
+              <div class="video-frame is-portrait">
+                <video controls preload="metadata" playsinline poster="assets/videos/posters/tvc-bench-run-2.webp">
+                  <source src="assets/videos/tvc-bench-run-2.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="video-meta">
+                <span class="flagship-disc">1-DOF TVC · PROOF 02</span>
+                <h3>Bench Test Run 2</h3>
+                <p>Active servo deflection fighting gravity torque below self-centering thrust.</p>
+              </div>
+            </article>
 
-          <article class="video-card">
-            <div class="video-frame">
-              <video controls preload="metadata" playsinline>
-                <source src="assets/videos/tvc-bench-run-3.mp4" type="video/mp4">
-              </video>
-            </div>
-            <div class="video-meta">
-              <span class="flagship-disc">1-DOF TVC RIG · PROOF 03</span>
-              <h3>Gimbal Bench Test Run 3</h3>
-              <p>Closed-loop 50 Hz response showing why minor manual assist was needed before the CG redesign.</p>
-            </div>
-          </article>
+            <article class="video-card">
+              <div class="video-frame is-portrait">
+                <video controls preload="metadata" playsinline poster="assets/videos/posters/tvc-bench-run-3.webp">
+                  <source src="assets/videos/tvc-bench-run-3.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="video-meta">
+                <span class="flagship-disc">1-DOF TVC · PROOF 03</span>
+                <h3>Bench Test Run 3</h3>
+                <p>50 Hz closed-loop response showing why minor manual assist was needed.</p>
+              </div>
+            </article>
 
-          <article class="video-card">
-            <div class="video-frame">
-              <video controls preload="metadata" playsinline>
-                <source src="assets/videos/tvc-bench-run-4.mp4" type="video/mp4">
-              </video>
-            </div>
-            <div class="video-meta">
-              <span class="flagship-disc">1-DOF TVC RIG · PROOF 04</span>
-              <h3>Gimbal Bench Test Run 4</h3>
-              <p>Compact proof clip documenting tilt behavior driving our updated CG and higher-thrust redesign.</p>
-            </div>
-          </article>
+            <article class="video-card">
+              <div class="video-frame is-portrait">
+                <video controls preload="metadata" playsinline poster="assets/videos/posters/tvc-bench-run-4.webp">
+                  <source src="assets/videos/tvc-bench-run-4.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="video-meta">
+                <span class="flagship-disc">1-DOF TVC · PROOF 04</span>
+                <h3>Bench Test Run 4</h3>
+                <p>Compact proof clip driving our updated CG and higher-thrust redesign.</p>
+              </div>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -295,7 +317,7 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-index">01 / PROJECT INDEX</span>
+            <span class="section-index">03 / PROJECT INDEX</span>
             <h2 class="section-title">Complete Curated Portfolio</h2>
             <p class="section-desc">
               All 8 selected projects—documented with verified analytical calculations, simulation setups,
@@ -304,7 +326,7 @@
           </div>
           <div class="search-wrap">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-            <input type="search" id="projectSearch" placeholder="Search tools, equations, topics (e.g. LQR, AUV, AeroQuest, Brayton)..." aria-label="Search projects">
+            <input type="search" id="projectSearch" placeholder="Search tools, topics (LQR, CFD, ANSYS)..." aria-label="Search projects">
           </div>
         </div>
 
@@ -324,7 +346,7 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-index">02 / VISUAL ARCHIVE</span>
+            <span class="section-index">04 / VISUAL ARCHIVE</span>
             <h2 class="section-title">Complete Picture &amp; Plot Library</h2>
             <p class="section-desc">
               Browse all <span id="archiveTotalInline">178</span> curated hardware photographs, SolidWorks assemblies, orthographic drawings,
@@ -359,7 +381,7 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-index">03 / CAPABILITIES &amp; TOOLKIT</span>
+            <span class="section-index">05 / CAPABILITIES &amp; TOOLKIT</span>
             <h2 class="section-title">Engineering Methods &amp; Stack</h2>
             <p class="section-desc">
               Tools, analytical frameworks, and prototyping workflows demonstrated directly across the portfolio projects above.
@@ -378,12 +400,13 @@
             <div class="profile-col">
               <h3 class="mini-heading">Academic &amp; Leadership</h3>
               <ul class="detail-list">
-                <li><strong>Intern, Thermal Engineering Lab (USPCAS-E, NUST)</strong> — Currently interning on thermal engineering systems and experimental lab testing.</li>
-                <li><strong>Former Intern, RISE Lab (SMME, NUST)</strong> — Embedded systems and controls for <em>A Single Actuator Driven Two-Fold Symmetric Mechanism for Versatile Dynamic Locomotion</em> (double-wheeled tumbling robot).</li>
+                <li><strong>Intern, Thermal Engineering Lab — USPCAS-E, NUST (Dec 2026–Present)</strong> — Supervised by Dr. Majid Ali (HoD, Thermal Energy Engineering); focused on UAV/drone engine design and lithium-ion battery thermal management.</li>
+                <li><strong>Hybrid Mechanical / CAD Engineering Role (Sept 2026–Present)</strong> — Ongoing mechanical design &amp; CAD work (customize bullet with specific deliverables).</li>
+                <li><strong>Former Intern, RISE Lab — SMME, NUST (Jul–Aug 2026, 6 weeks)</strong> — Supervised by Dr. Hamza Asif Nizami; controls and embedded systems (24V DC motor control, Arduino, DRV8838/L298N drivers, MPU6050) for a single-actuator two-fold symmetric biomimetic locomotion robot.</li>
                 <li><strong>B.E. Mechanical Engineering (UG 2024)</strong> — School of Mechanical and Manufacturing Engineering (SMME), NUST Islamabad.</li>
                 <li><strong>Team Lead — Team Salam (SAVD 2026)</strong> — CAD, buoyancy, hull design &amp; autonomous gate vision pipeline for the 1st National Submersible Autonomous Vehicle Design Competition (UOL Chapter).</li>
                 <li><strong>Head of System Engineering — Sheikh Consultants (ME-212)</strong> — K-truss storm surge barrier design, MathCAD verification &amp; prototyping.</li>
-                <li><strong>Design Team — Team صیّاد Aviation (IMechE UAS Challenge)</strong> — Wing sizing, Cargobatic airfoil strategy, ANSYS FEA validation &amp; payload drop mechanisms.</li>
+                <li><strong>Design Team — Team <span lang="ur" dir="rtl" class="ur-text">صیّاد</span> (Sayyad) Aviation (IMechE UAS Challenge)</strong> — Wing sizing, Cargobatic airfoil strategy, ANSYS FEA validation &amp; payload drop mechanisms.</li>
               </ul>
             </div>
             <div class="profile-col">
@@ -405,7 +428,7 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-index">04 / CONTACT &amp; LINKS</span>
+            <span class="section-index">06 / CONTACT &amp; LINKS</span>
             <h2 class="section-title">Get in Touch</h2>
             <p class="section-desc">
               Open to research collaborations, competition partnerships, mechanical/controls engineering internships, and technical discussions.
@@ -423,10 +446,10 @@
 
             <div class="contact-card">
               <span class="contact-kicker">PHONE / WHATSAPP</span>
-              <a class="contact-val contact-link" href="tel:+923251519191">+92 325 1519191</a>
+              <div class="contact-val" id="phoneMasked">Hidden for privacy</div>
+              <div class="contact-sub">Click below to reveal or use the email composer.</div>
               <div class="contact-actions">
-                <a class="mini-btn" href="tel:+923251519191">Call</a>
-                <button class="mini-btn copy-btn" type="button" data-copy="+923251519191">Copy Number</button>
+                <button class="mini-btn" type="button" id="revealPhoneBtn">Reveal Number</button>
               </div>
             </div>
 
@@ -449,12 +472,13 @@
             </div>
 
             <div class="contact-card contact-card-wide">
-              <span class="contact-kicker">GITHUB REPOSITORIES</span>
+              <span class="contact-kicker">GITHUB &amp; LINKEDIN</span>
               <a class="contact-val contact-link" href="https://github.com/sananazeem" target="_blank" rel="noopener noreferrer">github.com/sananazeem ↗</a>
               <div class="contact-sub">Source code, CAD repositories, ANSYS setups, MATLAB scripts &amp; documentation for projects featured here.</div>
               <div class="contact-actions">
-                <a class="mini-btn primary" href="https://github.com/sananazeem" target="_blank" rel="noopener noreferrer">Open GitHub Profile ↗</a>
-                <button class="mini-btn copy-btn" type="button" data-copy="https://github.com/sananazeem">Copy URL</button>
+                <a class="mini-btn primary" href="https://github.com/sananazeem" target="_blank" rel="noopener noreferrer">Open GitHub ↗</a>
+                <a class="mini-btn" id="linkedinLink" href="#" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                <button class="mini-btn copy-btn" type="button" data-copy="https://github.com/sananazeem">Copy GitHub URL</button>
               </div>
             </div>
           </div>
@@ -547,7 +571,7 @@
     </div>
     <button type="button" class="lb-nav lb-prev" id="lbPrevBtn" aria-label="Previous image">‹</button>
     <div class="lightbox-stage" id="lightboxStage">
-      <img id="lightboxImg" src="" alt="">
+      <img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Selected engineering visual">
     </div>
     <button type="button" class="lb-nav lb-next" id="lbNextBtn" aria-label="Next image">›</button>
     <div class="lightbox-caption">

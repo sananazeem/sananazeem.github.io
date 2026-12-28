@@ -11,6 +11,12 @@
   const PROJECTS = window.PORTFOLIO_PROJECTS || [];
   const TVC_TELEMETRY = window.TVC_TELEMETRY || { runs: [] };
 
+  // =========================================================================
+  // MANUAL CONFIG — Plug in your exact CV PDF path & LinkedIn URL here
+  // =========================================================================
+  const CV_URL = '';       // TODO: e.g. 'downloads/Muhammad_Sanan_Azeem_CV.pdf'
+  const LINKEDIN_URL = ''; // TODO: e.g. 'https://www.linkedin.com/in/your-handle/'
+
   const DISCIPLINES = [
     'All',
     'Marine & Robotics',
@@ -70,7 +76,8 @@
       .replace(/</g, '&lt;')
       .replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;')
-      .replace(/'/g, '&#39;');
+      .replace(/'/g, '&#39;')
+      .replace(/صیّاد/g, '<span lang="ur" dir="rtl" class="ur-text">صیّاد</span> (Sayyad)');
   }
 
   // Toast feedback
@@ -118,7 +125,7 @@
       });
     });
 
-    const sections = ['overview', 'flagship', 'projects', 'gallery', 'capabilities', 'contact']
+    const sections = ['overview', 'flagship', 'videos', 'projects', 'gallery', 'capabilities', 'contact']
       .map((id) => document.getElementById(id))
       .filter(Boolean);
 
@@ -255,6 +262,7 @@
       targets.forEach((el) => el.classList.add('is-visible'));
       return;
     }
+    const vh = window.innerHeight || document.documentElement.clientHeight;
     const obs = new IntersectionObserver((entries) => {
       entries.forEach((e) => {
         if (e.isIntersecting) {
@@ -262,8 +270,16 @@
           obs.unobserve(e.target);
         }
       });
-    }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
-    targets.forEach((el) => obs.observe(el));
+    }, { threshold: 0.02, rootMargin: '80px 0px 80px 0px' });
+
+    targets.forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < vh + 80 && rect.bottom > -80) {
+        el.classList.add('is-visible');
+      } else {
+        obs.observe(el);
+      }
+    });
   }
 
   // =========================================================================
@@ -615,9 +631,10 @@
     $('#archiveCount').textContent = `Showing ${visible.length} of ${list.length} visuals`;
     const grid = $('#archiveGrid');
 
+    const DIAGRAM_CATS = new Set(['CAD & Drawings', 'Plots & Analysis', 'Schematics & P&ID']);
     grid.innerHTML = visible.map((m, idx) => `
       <button type="button" class="archive-tile" data-idx="${idx}">
-        <div class="archive-thumb">
+        <div class="archive-thumb ${DIAGRAM_CATS.has(m.category) ? 'is-diagram' : ''}">
           <img src="${esc(m.src)}" alt="${esc(m.caption)}" loading="lazy" decoding="async">
         </div>
         <div class="archive-tile-meta">
@@ -1188,6 +1205,57 @@
   // CONTACT COPY & MAILTO DRAFT
   // =========================================================================
   function initContact() {
+    // Wire CV & LinkedIn hooks safely (no fabricated URLs)
+    const cvBtn = $('#heroCvBtn');
+    if (cvBtn) {
+      if (CV_URL) {
+        cvBtn.href = CV_URL;
+      } else {
+        cvBtn.removeAttribute('download');
+        cvBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+          showToast('CV PDF path not yet configured — set CV_URL in app.js');
+        });
+      }
+    }
+    const liBtn = $('#linkedinLink');
+    if (liBtn) {
+      if (LINKEDIN_URL) {
+        liBtn.href = LINKEDIN_URL;
+      } else {
+        liBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+          showToast('LinkedIn URL not yet configured — set LINKEDIN_URL in app.js');
+        });
+      }
+    }
+
+    // Phone click-to-reveal (reduces bot scraping)
+    const revealBtn = $('#revealPhoneBtn');
+    if (revealBtn) {
+      revealBtn.addEventListener('click', () => {
+        const masked = $('#phoneMasked');
+        const num = ['+92', '325', '1519191'].join(' ');
+        if (masked) masked.textContent = num;
+        revealBtn.textContent = 'Copy Number';
+        revealBtn.onclick = async () => {
+          try { await navigator.clipboard.writeText('+923251519191'); } catch {}
+          showToast('Copied: +923251519191');
+        };
+      });
+    }
+
+    // Auto-match video frame orientation once metadata loads
+    $$('.video-frame video').forEach((vid) => {
+      vid.addEventListener('loadedmetadata', () => {
+        const frame = vid.closest('.video-frame');
+        if (!frame || !vid.videoWidth || !vid.videoHeight) return;
+        const portrait = vid.videoHeight > vid.videoWidth;
+        frame.classList.toggle('is-portrait', portrait);
+        frame.classList.toggle('is-landscape', !portrait);
+      });
+    });
+
     $$('.copy-btn').forEach((btn) => {
       btn.addEventListener('click', async () => {
         const val = btn.dataset.copy;
