@@ -18,7 +18,7 @@ The root `.nojekyll` file is present and must stay at the published site root. I
 
 ## Owner-supplied assets still needed
 
-- CV PDF: the requested `D:\Mechanical Engineering\Certificates\SananCV.pdf` was not present when checked. Several differently named CV PDFs exist in that directory, so none was selected or published. `academic.js` keeps `CV_PDF_URL` empty pending confirmation of the intended file.
+- CV PDF: the requested filename `SananCV.pdf` was not present in the supplied directory; the closest matching file, `Sanan CV.pdf`, was copied to `assets/docs/SananCV.pdf` for the public download link.
 - PDF slide deck. `PDF_SLIDE_DECK_URL` remains empty until supplied.
 - Project-specific 1200×630 JPG/PNG social preview images. Current page metadata points to existing project WebP images (under 1 MB) at their actual dimensions; no image was upscaled or mislabeled as a 1200×630 JPG/PNG.
 - D2C-L2A project visuals and a public paper/report URL. Its project page accurately describes the existing material as preliminary proposal/design development, not as a completed build.
