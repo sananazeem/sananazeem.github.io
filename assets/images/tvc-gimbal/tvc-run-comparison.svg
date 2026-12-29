@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">TVC bench-run comparison</title>
+  <desc id="desc">Two separately recorded runs: RMS angle error was 12.75 degrees for the initial 1900 microsecond run and 8.31 degrees for the later 1750 microsecond run. Actuator saturation was 65.3 percent and 1.7 percent, respectively.</desc>
+  <rect width="1200" height="560" rx="18" fill="#f3f5f7"/>
+  <text x="56" y="64" fill="#17212b" font-family="Arial, sans-serif" font-size="30" font-weight="700">Recorded TVC bench-run comparison</text>
+  <text x="56" y="98" fill="#526171" font-family="Arial, sans-serif" font-size="17">Initial PID run vs. later logged run · separate test conditions</text>
+  <g font-family="Arial, sans-serif">
+    <text x="56" y="164" fill="#17212b" font-size="20" font-weight="700">RMS tracking error</text>
+    <text x="56" y="203" fill="#526171" font-size="16">Initial · 1900 μs</text>
+    <rect x="270" y="181" width="460" height="30" rx="5" fill="#d9e0e6"/>
+    <rect x="270" y="181" width="460" height="30" rx="5" fill="#b45b2a"/>
+    <text x="750" y="203" fill="#17212b" font-size="18" font-weight="700">12.75°</text>
+    <text x="56" y="251" fill="#526171" font-size="16">Later · 1750 μs</text>
+    <rect x="270" y="229" width="460" height="30" rx="5" fill="#d9e0e6"/>
+    <rect x="270" y="229" width="300" height="30" rx="5" fill="#174e78"/>
+    <text x="590" y="251" fill="#17212b" font-size="18" font-weight="700">8.31°</text>
+
+    <text x="56" y="334" fill="#17212b" font-size="20" font-weight="700">Actuator saturation</text>
+    <text x="56" y="373" fill="#526171" font-size="16">Initial · 1900 μs</text>
+    <rect x="270" y="351" width="460" height="30" rx="5" fill="#d9e0e6"/>
+    <rect x="270" y="351" width="460" height="30" rx="5" fill="#b45b2a"/>
+    <text x="750" y="373" fill="#17212b" font-size="18" font-weight="700">65.3%</text>
+    <text x="56" y="421" fill="#526171" font-size="16">Later · 1750 μs</text>
+    <rect x="270" y="399" width="460" height="30" rx="5" fill="#d9e0e6"/>
+    <rect x="270" y="399" width="12" height="30" rx="5" fill="#174e78"/>
+    <text x="300" y="421" fill="#17212b" font-size="18" font-weight="700">1.7%</text>
+  </g>
+  <line x1="56" y1="470" x2="1144" y2="470" stroke="#cbd4dc"/>
+  <text x="56" y="505" fill="#526171" font-family="Arial, sans-serif" font-size="15">Recorded run-to-run comparison; not attributed to a single controller change.</text>
+  <text x="56" y="530" fill="#526171" font-family="Arial, sans-serif" font-size="13">Source: project telemetry summary · saturation threshold |u| ≥ 20°</text>
+</svg>
