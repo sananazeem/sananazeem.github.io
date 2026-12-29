@@ -1,589 +1,99 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" data-theme="light">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Muhammad Sanan Azeem — Mechanical Engineering Portfolio | NUST Islamabad</title>
-  <meta name="description" content="Mechanical Engineering portfolio of Muhammad Sanan Azeem, SMME, National University of Sciences and Technology (NUST), Islamabad. CAD, FEA, CFD, Thermal-Fluids, Autonomous Systems & Control.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muhammad Sanan Azeem | Mechanical Engineering</title>
+  <meta name="description" content="Muhammad Sanan Azeem is a mechanical engineering student at NUST focused on thermal-fluids, direct-to-chip liquid cooling, and controls.">
   <meta name="author" content="Muhammad Sanan Azeem">
-  <meta property="og:title" content="Muhammad Sanan Azeem — Mechanical Engineering Portfolio">
-  <meta property="og:description" content="8 focused engineering projects and 178 technical visuals featuring Team Salam AUV, AeroQuest Dart UAV, 1-DOF Gimbal TVC Rig, CFD/FEA, and Thermal-Fluids.">
   <meta property="og:type" content="website">
+  <meta property="og:title" content="Muhammad Sanan Azeem | Mechanical Engineering">
+  <meta property="og:description" content="Thermal-fluids, direct-to-chip liquid cooling, and controls at NUST Islamabad.">
+  <meta property="og:url" content="https://sananazeem.github.io/">
+  <meta property="og:image" content="https://sananazeem.github.io/assets/images/profile-sanan.webp">
+  <meta property="og:image:width" content="960">
+  <meta property="og:image:height" content="960">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Muhammad Sanan Azeem — Mechanical Engineering Portfolio">
-  <meta name="twitter:description" content="Robotics, autonomous systems, thermal-fluids, and embedded controls at SMME, NUST Islamabad.">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230b1017'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%235ca8ff' font-family='monospace' font-weight='700' font-size='24'%3EMSA%3C/text%3E%3C/svg%3E">
-
+  <meta name="twitter:title" content="Muhammad Sanan Azeem | Mechanical Engineering">
+  <meta name="twitter:description" content="Thermal-fluids, direct-to-chip liquid cooling, and controls at NUST Islamabad.">
+  <meta name="twitter:image" content="https://sananazeem.github.io/assets/images/profile-sanan.webp">
+  <meta name="theme-color" content="#f3f5f7">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Arabic:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="academic.css">
+  <script src="academic.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#projects">Skip to projects</a>
-
-  <!-- Top Navigation -->
-  <header class="site-header" id="top">
-    <div class="container nav-inner">
-      <a href="#top" class="brand" aria-label="Muhammad Sanan Azeem Home">
-        <span class="brand-mark" aria-hidden="true">MSA</span>
-        <span class="brand-text">
-          <span class="brand-name">Muhammad Sanan Azeem</span>
-          <span class="brand-sub">ME · SMME · NUST</span>
-        </span>
-      </a>
-
-      <nav class="nav-links" id="navLinks" aria-label="Primary">
-        <a href="#overview" class="nav-link active">Overview</a>
-        <a href="#flagship" class="nav-link">Flagship</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#gallery" class="nav-link">Archive</a>
-        <a href="#capabilities" class="nav-link">Toolkit</a>
-        <a href="#contact" class="nav-link">Contact</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav-wrap">
+      <a class="wordmark" href="./" aria-label="Sanan Azeem home"><span class="brand-mark">SA</span><span>Sanan Azeem<span class="wordmark-sub">MECHANICAL ENGINEERING · NUST</span></span></a>
+      <nav class="primary-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#about">About</a><a href="projects/">Research &amp; Projects</a><a href="archive/">Archive</a>
+        <a href="mailto:asnanazeem131@gmail.com?subject=Request%20for%20CV" title="Request a CV by email">CV</a><a href="#contact">Contact</a>
       </nav>
-
-      <div class="nav-actions">
-        <a href="https://github.com/sananazeem" target="_blank" rel="noopener noreferrer" class="btn-icon-label desktop-only" title="GitHub Profile">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.93c-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.26 5.67.42.36.78 1.07.78 2.15v3.19c0 .31.21.66.79.55C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5z"/></svg>
-          <span>GitHub</span>
-        </a>
-        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme" title="Switch light / dark drafting theme">
-          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        </button>
-        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-        </button>
-      </div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" title="Toggle light and dark theme"><span aria-hidden="true">◐</span></button>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="main-nav">Menu</button>
     </div>
   </header>
-
-  <main>
-    <!-- Hero: Editorial Portrait-Left / Punchy Engineering Intro-Right -->
-    <section class="hero hero-editorial" id="overview">
-      <div class="drafting-grid" aria-hidden="true"></div>
-      <div class="container">
-        <div class="hero-split">
-          <!-- Left: Portrait with subtle machined drafting ticks -->
-          <figure class="hero-portrait-frame">
-            <img src="assets/images/profile-sanan.webp" alt="Muhammad Sanan Azeem — Mechanical Engineering Student at NUST Islamabad" class="hero-portrait" loading="eager">
-            <span class="tick tick-tl" aria-hidden="true"></span>
-            <span class="tick tick-tr" aria-hidden="true"></span>
-            <span class="tick tick-bl" aria-hidden="true"></span>
-            <span class="tick tick-br" aria-hidden="true"></span>
-            <figcaption class="portrait-tag mono-label">FIG 00 · SMME / NUST · PK</figcaption>
-          </figure>
-
-          <!-- Right: Clean, compact, punchy introduction with direct project links -->
-          <div class="hero-intro">
-            <div class="hero-eyebrow">
-              <span class="pulse-dot" aria-hidden="true"></span>
-              <span>MECHANICAL ENGINEERING · NUST ISLAMABAD</span>
-            </div>
-
-            <h1 class="hero-greeting">Hey, I'm Sanan.</h1>
-
-            <p class="hero-p">
-              I'm <strong>Muhammad Sanan Azeem</strong>, a Mechanical Engineering student at <strong>SMME, NUST Islamabad</strong>
-              working across robotics, autonomous systems, thermal-fluids, and embedded controls.
-              I build, test, and instrument real hardware—grounding simulation in bench telemetry and disciplined failure analysis.
-            </p>
-
-            <p class="hero-p">
-              Currently, I intern at the <strong>Thermal Engineering Lab, USPCAS-E</strong> on UAV engine design and Li-ion battery thermal management,
-              following a research internship at <strong>RISE Lab, SMME</strong> building embedded controls for a biomimetic tumbling robot.
-            </p>
-
-            <p class="hero-p">
-              My flagship builds include <button type="button" class="inline-proj-link" data-open-project="team-salam-auv">Team Salam (6-DOF AUV)</button>,
-              <button type="button" class="inline-proj-link" data-open-project="aeroquest-dart">AeroQuest Dart (UAV)</button>, and a
-              <button type="button" class="inline-proj-link" data-open-project="tvc-gimbal">1-DOF Gimbal TVC Rig</button>.
-              Select any project to inspect CAD, telemetry, engineering tradeoffs, and post-test lessons.
-            </p>
-
-            <div class="hero-cta hero-cta-compact">
-              <a href="#flagship" class="btn btn-primary">
-                Flagship Systems
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </a>
-              <a href="#" id="heroCvBtn" class="btn btn-secondary" download>Download CV (PDF)</a>
-              <a href="https://github.com/sananazeem" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
-            </div>
-          </div>
+  <main id="main">
+    <section class="hero wrap" id="about">
+      <div class="hero-copy">
+        <p class="eyebrow">MECHANICAL ENGINEERING · SMME, NUST ISLAMABAD</p>
+        <h1>Research-minded engineering, built from first principles.</h1>
+        <p class="lede">I’m Muhammad Sanan Azeem, a mechanical engineering student at NUST focused on thermal-fluids, direct-to-chip liquid cooling, and controls. I connect engineering analysis with simulation, hardware, and measured bench data.</p>
+        <p class="lede secondary">My current experience is at the Thermal Engineering Lab, USPCAS-E, working on UAV engine design and lithium-ion battery thermal management. Previously, I worked on embedded controls at RISE Lab, SMME.</p>
+        <div class="hero-links" aria-label="Contact and profiles">
+          <a class="button primary" href="mailto:asnanazeem131@gmail.com?subject=Request%20for%20CV">Request CV</a>
+          <a class="button" href="https://github.com/sananazeem" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a class="button" href="https://www.linkedin.com/in/muhammad-sanan-azeem-ab496218b/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="mailto:asnanazeem131@gmail.com">Email</a>
         </div>
+        <!-- TODO(CV_PDF_URL): Add the verified CV PDF before exposing a download link. -->
+        <!-- TODO(PDF_SLIDE_DECK_URL): Add a verified slide-deck file before exposing a link. -->
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/images/profile-sanan.webp" alt="Muhammad Sanan Azeem" width="960" height="960" fetchpriority="high">
+        <figcaption>ME · SMME · NUST</figcaption>
+      </figure>
+      <div class="blueprint-rule" aria-hidden="true"><span>THERMAL-FLUIDS · CONTROLS</span><span>PK / ISB</span></div>
+    </section>
 
-        <!-- Quantitative Strip -->
-        <div class="stats-strip" role="list" aria-label="Portfolio summary metrics">
-          <div class="stat-cell" role="listitem">
-            <span class="stat-value" data-count="8">8</span>
-            <span class="stat-label">Curated Projects</span>
-          </div>
-          <div class="stat-cell" role="listitem">
-            <span class="stat-value" id="statImageCount" data-count="178">178</span>
-            <span class="stat-label">Technical Visuals</span>
-          </div>
-          <div class="stat-cell" role="listitem">
-            <span class="stat-value" data-count="3">3</span>
-            <span class="stat-label">Pinned Flagship Rigs</span>
-          </div>
-          <div class="stat-cell" role="listitem">
-            <span class="stat-value" data-count="10" data-suffix="+">10+</span>
-            <span class="stat-label">CAD / CAE / Code Tools</span>
-          </div>
-        </div>
+    <section class="experience-strip wrap" aria-labelledby="experience-title">
+      <div class="section-label"><span class="eyebrow">LAB EXPERIENCE</span><h2 id="experience-title">Professional Experience</h2></div>
+      <div class="experience-list">
+        <article class="experience-item"><time datetime="2026-12">Dec 2026–Present</time><div><h3>Thermal Engineering Lab · USPCAS-E, NUST</h3><p>Internship focused on UAV engine design and lithium-ion battery thermal management.</p></div></article>
+        <article class="experience-item"><time datetime="2026-07">Jul–Aug 2026 · 6 weeks</time><div><h3>RISE Lab · SMME, NUST</h3><p>Research internship on controls and embedded systems for a single-actuator biomimetic tumbling robot.</p></div></article>
       </div>
     </section>
 
-    <!-- Dynamic Visual Highlight Filmstrip -->
-    <div class="visual-marquee" aria-label="Hardware and simulation visual reel">
-      <div class="marquee-track" id="visualMarqueeTrack"></div>
-    </div>
-
-    <!-- Pinned Flagship Spotlight -->
-    <section class="section section-flagship" id="flagship">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="section-index">01 / PINNED FLAGSHIP SYSTEMS</span>
-            <h2 class="section-title">Primary Engineering Focus</h2>
-            <p class="section-desc">
-              My three core hands-on systems—spanning underwater robotics, fixed-wing aerodynamics, and real-time single-axis thrust vectoring control.
-              Select any card to inspect full telemetry, CAD, code, and interactive plots.
-            </p>
-          </div>
-        </div>
-        <div class="flagship-grid" id="flagshipGrid"></div>
+    <section class="section wrap" id="flagship" aria-labelledby="projects-title">
+      <div class="section-heading"><div><p class="eyebrow">THERMAL-FLUIDS · CONTROLS</p><h2 id="projects-title">Research &amp; Projects</h2></div><a class="text-link" href="projects/">View all projects <span aria-hidden="true">→</span></a></div>
+      <div class="project-grid">
+        <article class="project-card project-card-proposal">
+          <div class="proposal-mark" aria-hidden="true"><span>D2C</span><span>L2A</span><span>DESIGN STUDY</span></div>
+          <div class="project-copy"><p class="eyebrow">THERMAL-FLUIDS · PRELIMINARY DESIGN</p><h3><a href="projects/d2c-liquid-cooling/">Direct-to-Chip Liquid Cooling</a></h3><p class="outcome">A modular liquid-cooling training-rig proposal in preliminary design development.</p><p>The proposed concept couples a cold-plate thermal payload to liquid-to-air heat rejection. It is not a completed or validated build; system values remain design assumptions.</p><div class="metrics"><span>Proposal stage</span><span>Single-loop baseline</span></div><div class="pills"><a href="projects/d2c-liquid-cooling/">Project status</a></div></div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="projects/tvc-rig/" aria-label="Read the TVC rig case study"><img src="assets/images/tvc-gimbal/tvc-rig-front-prototype.webp" alt="Single-axis thrust-vector-control bench rig" width="720" height="1280" loading="lazy"></a>
+          <div class="project-copy"><p class="eyebrow">CONTROLS · EMBEDDED · BENCH TEST</p><h3><a href="projects/tvc-rig/">1-DOF Thrust-Vectoring Rig</a></h3><p class="outcome">Recorded run comparison: RMS error 12.75° → 8.31°; saturation 65.3% → 1.7%.</p><p>Built and instrumented a 3.00 kg rig around a 50 Hz Arduino PID/LQR/LQI loop. Bench observations exposed CG placement and thrust margin as mechanical constraints; the comparison is run-to-run, not a single-change causal claim.</p><div class="metrics"><span>50 Hz loop</span><span>3,029 samples</span><span>60.57 s run</span></div><div class="pills"><a href="projects/tvc-rig/">Case study</a><a href="https://github.com/sananazeem" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a><a href="assets/videos/tvc-bench-run-4.mp4">Video</a></div></div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="projects/cd-nozzle-solver/" aria-label="Read the compressible-flow solver case study"><img src="assets/images/cd-nozzle-matlab/oblique-shock-wave.webp" alt="Computed oblique-shock field for a convergent-divergent nozzle" width="1600" height="583" loading="lazy"></a>
+          <div class="project-copy"><p class="eyebrow">THERMAL-FLUIDS · NUMERICAL METHODS</p><h3><a href="projects/cd-nozzle-solver/">C-D Nozzle &amp; Shock Solver</a></h3><p class="outcome">The project record reports 6.3 iterations per node and an exit Mach number of 2.082.*</p><p>Role: numerical modeling and report author. Implemented nozzle geometry and interpolation, Newton–Raphson calculations, and compressible-flow visualizations.</p><div class="metrics"><span>Normal &amp; oblique shocks</span><span>Prandtl–Meyer expansion</span><span>MATLAB</span></div><div class="pills"><a href="projects/cd-nozzle-solver/">Case study</a><a href="https://github.com/sananazeem/matlab" target="_blank" rel="noopener noreferrer">Code ↗</a></div><small>* Existing project-record figures; methods and reported values are not independently revalidated here.</small></div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="projects/brayton-cycle/" aria-label="Read the regenerative Brayton-cycle case study"><img src="assets/images/brayton-cycle/brayton-plant-overview.webp" alt="Two-stage regenerative Brayton-cycle plant overview" width="1600" height="1027" loading="lazy"></a>
+          <div class="project-copy"><p class="eyebrow">THERMAL-FLUIDS · THERMODYNAMIC MODELING</p><h3><a href="projects/brayton-cycle/">Regenerative Brayton Cycle</a></h3><p class="outcome">EES model reports actual thermal efficiency rising from 29.58% to 44.90% with regeneration.</p><p>Role: thermodynamics modeling and load analysis. Compared ideal and actual cycle cases and evaluated a regenerative configuration with turbomachinery efficiency assumptions.</p><div class="metrics"><span>17.54 MW target</span><span>44.90% modeled efficiency</span><span>EES</span></div><div class="pills"><a href="projects/brayton-cycle/">Case study</a><a href="archive/">Visual archive</a></div><small>Values are reproduced from the project record; this summary does not independently validate the model.</small></div>
+        </article>
       </div>
     </section>
 
-    <!-- Visual Proof Video Demos -->
-    <section class="section" id="videos">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="section-index">02 / VISUAL PROOF &amp; BENCH DEMOS</span>
-            <h2 class="section-title">Real Hardware &amp; Simulation Videos</h2>
-            <p class="section-desc">
-              Unedited lab demos, ground checks, and live simulation runs grouped by platform. Aspect ratios auto-match each clip's natural orientation with crisp poster frames.
-            </p>
-          </div>
-        </div>
-
-        <div class="video-group">
-          <div class="video-group-head">
-            <span class="mono-label">GROUP A · LAB &amp; SIMULATION</span>
-            <span class="sheet-tag">2 CLIPS</span>
-          </div>
-          <div class="video-row video-row-mixed">
-            <article class="video-card">
-              <div class="video-frame is-portrait">
-                <video controls preload="metadata" playsinline poster="assets/videos/posters/rise-lab-tumbling-robot.webp">
-                  <source src="assets/videos/rise-lab-tumbling-robot.mp4" type="video/mp4">
-                </video>
-              </div>
-              <div class="video-meta">
-                <span class="flagship-disc">RISE LAB · SMME, NUST INTERNSHIP</span>
-                <h3>Single-Actuator Double-Wheeled Tumbling Robot</h3>
-                <p>Embedded systems and controls bench demo of a single actuator driven two-fold symmetric mechanism for versatile dynamic locomotion.</p>
-              </div>
-            </article>
-
-            <article class="video-card">
-              <div class="video-frame is-landscape">
-                <video controls preload="metadata" playsinline poster="assets/videos/posters/auv-simulator-proof.webp">
-                  <source src="assets/videos/auv-simulator-proof.mp4" type="video/mp4">
-                </video>
-              </div>
-              <div class="video-meta">
-                <span class="flagship-disc">TEAM SALAM · 6-DOF AUV</span>
-                <h3>AUV Physics &amp; Depth Simulator Run</h3>
-                <p>Live 6-DOF simulator with altitude, heading HUD, and Bullet3 OpenGL rigid-body visualization.</p>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <div class="video-group">
-          <div class="video-group-head">
-            <span class="mono-label">GROUP B · AEROQUEST DART UAV</span>
-            <span class="sheet-tag">3 CLIPS</span>
-          </div>
-          <div class="video-row video-row-3">
-            <article class="video-card">
-              <div class="video-frame is-portrait">
-                <video controls preload="metadata" playsinline poster="assets/videos/posters/aeroquest-ground-test.webp">
-                  <source src="assets/videos/aeroquest-ground-test.mp4" type="video/mp4">
-                </video>
-              </div>
-              <div class="video-meta">
-                <span class="flagship-disc">AEROQUEST DART · CHECK 01</span>
-                <h3>Pre-Flight Ground &amp; Gear Check</h3>
-                <p>Full-scale built airframe handling, landing gear stance, and control surface verification prior to flight.</p>
-              </div>
-            </article>
-
-            <article class="video-card">
-              <div class="video-frame is-portrait">
-                <video controls preload="metadata" playsinline poster="assets/videos/posters/aeroquest-top-walkaround.webp">
-                  <source src="assets/videos/aeroquest-top-walkaround.mp4" type="video/mp4">
-                </video>
-              </div>
-              <div class="video-meta">
-                <span class="flagship-disc">AEROQUEST DART · CHECK 02</span>
-                <h3>Wing Planform &amp; Tail Assembly</h3>
-                <p>Overhead inspection of the wing, fuselage bay, and tail surfaces (pre-crash build).</p>
-              </div>
-            </article>
-
-            <article class="video-card">
-              <div class="video-frame is-portrait">
-                <video controls preload="metadata" playsinline poster="assets/videos/posters/aeroquest-airframe-closeup.webp">
-                  <source src="assets/videos/aeroquest-airframe-closeup.mp4" type="video/mp4">
-                </video>
-              </div>
-              <div class="video-meta">
-                <span class="flagship-disc">AEROQUEST DART · CHECK 03</span>
-                <h3>Airframe Close-Up Inspection</h3>
-                <p>Closer walkaround of the foam-composite fuselage, wing-root junction, and empennage.</p>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <div class="video-group">
-          <div class="video-group-head">
-            <span class="mono-label">GROUP C · 1-DOF GIMBAL TVC RIG</span>
-            <span class="sheet-tag">4 CLIPS</span>
-          </div>
-          <div class="video-row video-row-4">
-            <article class="video-card">
-              <div class="video-frame is-portrait">
-                <video controls preload="metadata" playsinline poster="assets/videos/posters/tvc-bench-run-1.webp">
-                  <source src="assets/videos/tvc-bench-run-1.mp4" type="video/mp4">
-                </video>
-              </div>
-              <div class="video-meta">
-                <span class="flagship-disc">1-DOF TVC · PROOF 01</span>
-                <h3>Bench Test Run 1</h3>
-                <p>Tilts off-center due to unstable CG selection and low BLDC 930KV thrust margin.</p>
-              </div>
-            </article>
-
-            <article class="video-card">
-              <div class="video-frame is-portrait">
-                <video controls preload="metadata" playsinline poster="assets/videos/posters/tvc-bench-run-2.webp">
-                  <source src="assets/videos/tvc-bench-run-2.mp4" type="video/mp4">
-                </video>
-              </div>
-              <div class="video-meta">
-                <span class="flagship-disc">1-DOF TVC · PROOF 02</span>
-                <h3>Bench Test Run 2</h3>
-                <p>Active servo deflection fighting gravity torque below self-centering thrust.</p>
-              </div>
-            </article>
-
-            <article class="video-card">
-              <div class="video-frame is-portrait">
-                <video controls preload="metadata" playsinline poster="assets/videos/posters/tvc-bench-run-3.webp">
-                  <source src="assets/videos/tvc-bench-run-3.mp4" type="video/mp4">
-                </video>
-              </div>
-              <div class="video-meta">
-                <span class="flagship-disc">1-DOF TVC · PROOF 03</span>
-                <h3>Bench Test Run 3</h3>
-                <p>50 Hz closed-loop response showing why minor manual assist was needed.</p>
-              </div>
-            </article>
-
-            <article class="video-card">
-              <div class="video-frame is-portrait">
-                <video controls preload="metadata" playsinline poster="assets/videos/posters/tvc-bench-run-4.webp">
-                  <source src="assets/videos/tvc-bench-run-4.mp4" type="video/mp4">
-                </video>
-              </div>
-              <div class="video-meta">
-                <span class="flagship-disc">1-DOF TVC · PROOF 04</span>
-                <h3>Bench Test Run 4</h3>
-                <p>Compact proof clip driving our updated CG and higher-thrust redesign.</p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects Directory -->
-    <section class="section section-alt" id="projects">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="section-index">03 / PROJECT INDEX</span>
-            <h2 class="section-title">Complete Curated Portfolio</h2>
-            <p class="section-desc">
-              All 8 selected projects—documented with verified analytical calculations, simulation setups,
-              design trade-offs, hardware telemetry, and complete visual galleries. Select any card to inspect the full case study.
-            </p>
-          </div>
-          <div class="search-wrap">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-            <input type="search" id="projectSearch" placeholder="Search tools, topics (LQR, CFD, ANSYS)..." aria-label="Search projects">
-          </div>
-        </div>
-
-        <div class="filter-bar" id="disciplineFilters" role="tablist" aria-label="Filter projects by discipline"></div>
-
-        <div class="results-meta">
-          <span class="mono-label" id="resultsCount">Showing 8 of 8 projects</span>
-          <button type="button" class="text-btn hidden" id="clearFiltersBtn">Reset filters</button>
-        </div>
-
-        <div class="projects-grid" id="projectsGrid" aria-live="polite"></div>
-      </div>
-    </section>
-
-    <!-- Global Visual Archive -->
-    <section class="section" id="gallery">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="section-index">04 / VISUAL ARCHIVE</span>
-            <h2 class="section-title">Complete Picture &amp; Plot Library</h2>
-            <p class="section-desc">
-              Browse all <span id="archiveTotalInline">178</span> curated hardware photographs, SolidWorks assemblies, orthographic drawings,
-              ANSYS &amp; SimScale contours, MATLAB plots, EES T-s diagrams, and control telemetry plots in one filterable archive.
-            </p>
-          </div>
-        </div>
-
-        <div class="filter-bar archive-filters" id="archiveCategoryFilters" role="tablist" aria-label="Filter archive by visual type"></div>
-
-        <div class="archive-subbar">
-          <label class="select-label">
-            <span class="mono-label">PROJECT:</span>
-            <select id="archiveProjectSelect" aria-label="Filter archive by project">
-              <option value="all">All Projects with Visuals</option>
-            </select>
-          </label>
-          <span class="mono-label" id="archiveCount">Showing 24 of 178 visuals</span>
-        </div>
-
-        <div class="archive-grid" id="archiveGrid"></div>
-
-        <div class="archive-load-wrap">
-          <button type="button" class="btn btn-secondary" id="loadMoreArchiveBtn">Load more visuals</button>
-          <button type="button" class="btn btn-ghost" id="showAllArchiveBtn">Show all matching</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- Technical Toolkit / Capabilities -->
-    <section class="section section-alt" id="capabilities">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="section-index">05 / CAPABILITIES &amp; TOOLKIT</span>
-            <h2 class="section-title">Engineering Methods &amp; Stack</h2>
-            <p class="section-desc">
-              Tools, analytical frameworks, and prototyping workflows demonstrated directly across the portfolio projects above.
-            </p>
-          </div>
-        </div>
-
-        <div class="toolkit-grid" id="toolkitGrid"></div>
-
-        <div class="timeline-card">
-          <div class="sheet-bar">
-            <span class="mono-label">DWG REV · PROFILE SUMMARY</span>
-            <span class="sheet-tag">NUST · SMME · ME-16(C)</span>
-          </div>
-          <div class="profile-columns">
-            <div class="profile-col">
-              <h3 class="mini-heading">Academic &amp; Leadership</h3>
-              <ul class="detail-list">
-                <li><strong>Intern, Thermal Engineering Lab — USPCAS-E, NUST (Dec 2026–Present)</strong> — Supervised by Dr. Majid Ali (HoD, Thermal Energy Engineering); focused on UAV/drone engine design and lithium-ion battery thermal management.</li>
-                <li><strong>Hybrid Mechanical / CAD Engineering Role (Sept 2026–Present)</strong> — Ongoing mechanical design &amp; CAD work (customize bullet with specific deliverables).</li>
-                <li><strong>Former Intern, RISE Lab — SMME, NUST (Jul–Aug 2026, 6 weeks)</strong> — Supervised by Dr. Hamza Asif Nizami; controls and embedded systems (24V DC motor control, Arduino, DRV8838/L298N drivers, MPU6050) for a single-actuator two-fold symmetric biomimetic locomotion robot.</li>
-                <li><strong>B.E. Mechanical Engineering (UG 2024)</strong> — School of Mechanical and Manufacturing Engineering (SMME), NUST Islamabad.</li>
-                <li><strong>Team Lead — Team Salam (SAVD 2026)</strong> — CAD, buoyancy, hull design &amp; autonomous gate vision pipeline for the 1st National Submersible Autonomous Vehicle Design Competition (UOL Chapter).</li>
-                <li><strong>Head of System Engineering — Sheikh Consultants (ME-212)</strong> — K-truss storm surge barrier design, MathCAD verification &amp; prototyping.</li>
-                <li><strong>Design Team — Team <span lang="ur" dir="rtl" class="ur-text">صیّاد</span> (Sayyad) Aviation (IMechE UAS Challenge)</strong> — Wing sizing, Cargobatic airfoil strategy, ANSYS FEA validation &amp; payload drop mechanisms.</li>
-              </ul>
-            </div>
-            <div class="profile-col">
-              <h3 class="mini-heading">Core Focus Areas</h3>
-              <ul class="detail-list">
-                <li><strong>Autonomous Underwater Robotics (AUV):</strong> 6-thruster hulls, IP68 acrylic-dome waterproofing, buoyancy sizing, Gazebo &amp; NCNN/OpenCV gate navigation.</li>
-                <li><strong>Fixed-Wing UAVs (AeroQuest &amp; UAS):</strong> Tapered wing sizing, XFLR5 stability, SimScale/ANSYS CFD lift-drag sweeps, and structural load validation.</li>
-                <li><strong>1-DOF Thrust Vectoring Control (TVC):</strong> 50 Hz Arduino PID/LQR/LQI firmware, complementary IMU filtering, Python serial-to-Excel DAQ &amp; Simulink nonlinear plants.</li>
-                <li><strong>Thermal-Fluids &amp; Structures:</strong> Brayton power cycles (EES), C-D nozzle shock gas dynamics (MATLAB), storm-surge barrier design &amp; rainwater hydraulics.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="section-index">06 / CONTACT &amp; LINKS</span>
-            <h2 class="section-title">Get in Touch</h2>
-            <p class="section-desc">
-              Open to research collaborations, competition partnerships, mechanical/controls engineering internships, and technical discussions.
-            </p>
-          </div>
-        </div>
-
-        <div class="contact-grid">
-          <div class="contact-cards">
-            <div class="contact-card">
-              <span class="contact-kicker">IDENTITY &amp; RESIDENCE</span>
-              <div class="contact-val">Muhammad Sanan Azeem</div>
-              <div class="contact-sub">Mechanical Engineering Student · NUST Islamabad<br>Resident of Sheikhupura District, Punjab, Pakistan</div>
-            </div>
-
-            <div class="contact-card">
-              <span class="contact-kicker">PHONE / WHATSAPP</span>
-              <div class="contact-val" id="phoneMasked">Hidden for privacy</div>
-              <div class="contact-sub">Click below to reveal or use the email composer.</div>
-              <div class="contact-actions">
-                <button class="mini-btn" type="button" id="revealPhoneBtn">Reveal Number</button>
-              </div>
-            </div>
-
-            <div class="contact-card">
-              <span class="contact-kicker">PERSONAL EMAIL</span>
-              <a class="contact-val contact-link mono-small" href="mailto:asnanazeem131@gmail.com">asnanazeem131@gmail.com</a>
-              <div class="contact-actions">
-                <a class="mini-btn" href="mailto:asnanazeem131@gmail.com">Email</a>
-                <button class="mini-btn copy-btn" type="button" data-copy="asnanazeem131@gmail.com">Copy</button>
-              </div>
-            </div>
-
-            <div class="contact-card">
-              <span class="contact-kicker">NUST STUDENT EMAIL</span>
-              <a class="contact-val contact-link mono-small" href="mailto:mazeem.ug24smme@student.nust.edu.pk">mazeem.ug24smme@student.nust.edu.pk</a>
-              <div class="contact-actions">
-                <a class="mini-btn" href="mailto:mazeem.ug24smme@student.nust.edu.pk">Email</a>
-                <button class="mini-btn copy-btn" type="button" data-copy="mazeem.ug24smme@student.nust.edu.pk">Copy</button>
-              </div>
-            </div>
-
-            <div class="contact-card contact-card-wide">
-              <span class="contact-kicker">GITHUB &amp; LINKEDIN</span>
-              <a class="contact-val contact-link" href="https://github.com/sananazeem" target="_blank" rel="noopener noreferrer">github.com/sananazeem ↗</a>
-              <div class="contact-sub">Source code, CAD repositories, ANSYS setups, MATLAB scripts &amp; documentation for projects featured here.</div>
-              <div class="contact-actions">
-                <a class="mini-btn primary" href="https://github.com/sananazeem" target="_blank" rel="noopener noreferrer">Open GitHub ↗</a>
-                <a class="mini-btn" id="linkedinLink" href="#" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-                <button class="mini-btn copy-btn" type="button" data-copy="https://github.com/sananazeem">Copy GitHub URL</button>
-              </div>
-            </div>
-          </div>
-
-          <form class="draft-card" id="emailDraftForm">
-            <div class="sheet-bar">
-              <span class="mono-label">QUICK MESSAGE DRAFT</span>
-              <span class="sheet-tag">MAILTO COMPOSER</span>
-            </div>
-            <p class="draft-note">Compose a message directly in your default email client—no data is sent to any third-party server.</p>
-
-            <label class="field">
-              <span>Send to</span>
-              <select id="draftRecipient">
-                <option value="asnanazeem131@gmail.com">Personal — asnanazeem131@gmail.com</option>
-                <option value="mazeem.ug24smme@student.nust.edu.pk">NUST — mazeem.ug24smme@student.nust.edu.pk</option>
-              </select>
-            </label>
-
-            <label class="field">
-              <span>Subject</span>
-              <input type="text" id="draftSubject" placeholder="e.g., Collaboration / Internship Inquiry — Mechanical Engineering" required>
-            </label>
-
-            <label class="field">
-              <span>Message</span>
-              <textarea id="draftBody" rows="5" placeholder="Hi Muhammad Sanan, I came across your NUST Mechanical Engineering portfolio and..." required></textarea>
-            </label>
-
-            <button type="submit" class="btn btn-primary full-width">
-              Open in Email Client ↗
-            </button>
-          </form>
-        </div>
-      </div>
+    <section class="section wrap" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel"><div><p class="eyebrow">CONTACT</p><h2 id="contact-title">Let’s talk engineering.</h2><p>For research, collaboration, and project questions.</p></div><div class="contact-links"><a href="mailto:asnanazeem131@gmail.com">Personal email ↗</a><a href="mailto:mazeem.ug24smme@student.nust.edu.pk">NUST email ↗</a><a href="https://www.linkedin.com/in/muhammad-sanan-azeem-ab496218b/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div>
     </section>
   </main>
-
-  <!-- Footer Title Block -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-left">
-        <div class="brand-name">Muhammad Sanan Azeem</div>
-        <div class="mono-label muted">Mechanical Engineering · SMME, NUST Islamabad · Sheikhupura District, Punjab</div>
-      </div>
-      <div class="footer-links">
-        <a href="#flagship">Flagship (3)</a>
-        <a href="#projects">Projects (8)</a>
-        <a href="#gallery">Visual Archive</a>
-        <a href="https://github.com/sananazeem" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        <a href="#top">Back to top ↑</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Full-Screen Project Case Study Modal -->
-  <div class="modal-backdrop hidden" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-panel">
-      <div class="modal-topbar">
-        <div class="modal-topbar-meta">
-          <span class="mono-label" id="modalCode">PROJ-01</span>
-          <span class="sheet-tag" id="modalDiscipline">DISCIPLINE</span>
-          <span class="mono-label muted" id="modalYear">2026</span>
-        </div>
-        <div class="modal-topbar-actions">
-          <button type="button" class="nav-step-btn" id="prevProjectBtn" title="Previous project">← Prev</button>
-          <button type="button" class="nav-step-btn" id="nextProjectBtn" title="Next project">Next →</button>
-          <button type="button" class="modal-close-btn" id="closeModalBtn" aria-label="Close project details">✕</button>
-        </div>
-      </div>
-
-      <div class="modal-body" id="modalBody">
-        <!-- Dynamically rendered by app.js -->
-      </div>
-    </div>
-  </div>
-
-  <!-- Full-Screen Image Lightbox -->
-  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
-    <div class="lightbox-topbar">
-      <div class="lightbox-meta">
-        <span class="mono-label" id="lightboxCounter">1 / 1</span>
-        <span class="lightbox-project" id="lightboxProject"></span>
-      </div>
-      <div class="lightbox-actions">
-        <button type="button" class="lb-btn" id="lbZoomBtn" title="Toggle zoom">Zoom</button>
-        <button type="button" class="lb-btn" id="lbOpenProjectBtn" title="Open project">Project ↗</button>
-        <button type="button" class="lb-btn" id="lbCloseBtn" aria-label="Close image viewer">✕</button>
-      </div>
-    </div>
-    <button type="button" class="lb-nav lb-prev" id="lbPrevBtn" aria-label="Previous image">‹</button>
-    <div class="lightbox-stage" id="lightboxStage">
-      <img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Selected engineering visual">
-    </div>
-    <button type="button" class="lb-nav lb-next" id="lbNextBtn" aria-label="Next image">›</button>
-    <div class="lightbox-caption">
-      <span id="lightboxCaptionText"></span>
-      <span class="mono-label muted" id="lightboxTag"></span>
-    </div>
-  </div>
-
-  <!-- Toast notification -->
-  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
-
-  <script src="data.js"></script>
-  <script src="app.js"></script>
+  <footer class="site-footer"><div class="wrap footer-inner"><span>Muhammad Sanan Azeem · SMME, NUST Islamabad</span><span>Last updated: <time datetime="2026-12-29">2026-12-29</time></span><a href=".nojekyll">GitHub Pages · .nojekyll</a></div></footer>
 </body>
 </html>
